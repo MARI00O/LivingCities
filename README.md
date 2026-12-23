@@ -9,6 +9,7 @@
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
 [![Multiplayer](https://img.shields.io/badge/LAN-2--4%20Players-3498DB?style=for-the-badge)](#running-and-building)
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MARI00O/LivingCities/releases/latest)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-C0392B?style=for-the-badge)](LICENSE)
 
 *Explore generated cities with scheduled residents, banking, smartphones, real estate, businesses, cafés, and interactive retail.*
 
@@ -145,5 +146,6 @@ flowchart LR
 - **[docs/ROADMAP.md](docs/ROADMAP.md)** — Planned milestones (Social Life, City Look, Transport, Smartphone, Economy, Events).
 - **[docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md)** — Architecture notes and technical constraints.
 - **[docs/releases/](docs/releases/)** — Detailed release guides and per-version file changelogs (`Stage 14` – `R41`).
+- **[LICENSE](LICENSE)** — All Rights Reserved (`Copyright (c) 2026 MARI00O`).
 - **Releases** — Built `.jar` files and archived legacy builds are hosted under GitHub **Releases** to keep git history fast and lightweight.
 
