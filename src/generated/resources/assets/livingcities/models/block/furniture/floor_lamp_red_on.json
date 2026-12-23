@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/floor_lamp_on",
+  "textures": {
+    "fabric": "livingcities:block/furniture/shade_red_on"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/crib",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_white"
+  }
+}

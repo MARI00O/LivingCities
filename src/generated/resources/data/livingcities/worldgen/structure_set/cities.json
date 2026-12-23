@@ -1,0 +1,12 @@
+{
+  "placement": {
+    "type": "livingcities:city_grid",
+    "salt": 1597463821
+  },
+  "structures": [
+    {
+      "structure": "livingcities:city",
+      "weight": 1
+    }
+  ]
+}

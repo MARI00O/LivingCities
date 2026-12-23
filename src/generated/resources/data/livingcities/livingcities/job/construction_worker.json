@@ -1,0 +1,194 @@
+{
+  "description": {
+    "translate": "job.livingcities.construction_worker.description"
+  },
+  "employers": [
+    "factory_worker"
+  ],
+  "icon": "minecraft:bricks",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q0.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q0.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.construction_worker.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q1.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q1.a1"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.construction_worker.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.construction_worker.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.construction_worker.level.0"
+      },
+      "wage": 1300
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.construction_worker.level.1"
+      },
+      "wage": 1700,
+      "xp": 70
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.construction_worker.level.2"
+      },
+      "wage": 2300,
+      "xp": 200
+    },
+    {
+      "shifts": 18,
+      "title": {
+        "translate": "job.livingcities.construction_worker.level.3"
+      },
+      "wage": 3000,
+      "xp": 450
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.construction_worker.name"
+  },
+  "pass_score": 3,
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "end": 15,
+    "start": 7
+  },
+  "task": {
+    "type": "construction",
+    "material": "minecraft:bricks",
+    "pay": 60,
+    "size": 12
+  },
+  "workplaces": [
+    "factory",
+    "warehouse",
+    "parking_lot"
+  ]
+}

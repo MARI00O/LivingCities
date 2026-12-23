@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/wall_shelf",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_white"
+  }
+}

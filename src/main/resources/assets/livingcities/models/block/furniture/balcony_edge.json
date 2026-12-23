@@ -1,0 +1,272 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "bal_arris": "livingcities:block/furniture/bal_arris",
+  "bal_basalt": "livingcities:block/furniture/bal_basalt",
+  "bal_brass": "livingcities:block/furniture/bal_brass",
+  "bal_chalk": "livingcities:block/furniture/bal_chalk",
+  "bal_edge": "livingcities:block/furniture/bal_edge",
+  "bal_face": "livingcities:block/furniture/bal_face",
+  "bal_stone": "livingcities:block/furniture/bal_stone",
+  "bal_tread": "livingcities:block/furniture/bal_tread",
+  "particle": "#bal_basalt"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    8,
+    11
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bal_basalt",
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ]
+    },
+    "north": {
+     "texture": "#bal_arris",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bal_basalt",
+     "uv": [
+      0,
+      6,
+      16,
+      8
+     ]
+    },
+    "west": {
+     "texture": "#bal_basalt",
+     "uv": [
+      11,
+      6,
+      16,
+      8
+     ]
+    },
+    "east": {
+     "texture": "#bal_basalt",
+     "uv": [
+      0,
+      6,
+      5,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10,
+    10.5
+   ],
+   "to": [
+    16,
+    14.875,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bal_stone",
+     "uv": [
+      0,
+      0,
+      16,
+      5.5
+     ]
+    },
+    "north": {
+     "texture": "#bal_face",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bal_stone",
+     "uv": [
+      0,
+      1.125,
+      16,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#bal_stone",
+     "uv": [
+      10.5,
+      1.125,
+      16,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#bal_stone",
+     "uv": [
+      0,
+      1.125,
+      5.5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    14.875,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bal_chalk",
+     "uv": [
+      0,
+      0,
+      16,
+      6
+     ]
+    },
+    "up": {
+     "texture": "#bal_tread",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#bal_edge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bal_chalk",
+     "uv": [
+      0,
+      0,
+      16,
+      1.125
+     ]
+    },
+    "west": {
+     "texture": "#bal_chalk",
+     "uv": [
+      10,
+      0,
+      16,
+      1.125
+     ]
+    },
+    "east": {
+     "texture": "#bal_chalk",
+     "uv": [
+      0,
+      0,
+      6,
+      1.125
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    9.875,
+    10
+   ],
+   "to": [
+    16,
+    10.5,
+    10.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bal_brass",
+     "uv": [
+      0,
+      5.5,
+      16,
+      6
+     ]
+    },
+    "up": {
+     "texture": "#bal_brass",
+     "uv": [
+      0,
+      10,
+      16,
+      10.5
+     ]
+    },
+    "north": {
+     "texture": "#bal_brass",
+     "uv": [
+      0,
+      5.5,
+      16,
+      6.125
+     ]
+    },
+    "south": {
+     "texture": "#bal_brass",
+     "uv": [
+      0,
+      5.5,
+      16,
+      6.125
+     ]
+    },
+    "west": {
+     "texture": "#bal_brass",
+     "uv": [
+      10,
+      5.5,
+      10.5,
+      6.125
+     ]
+    },
+    "east": {
+     "texture": "#bal_brass",
+     "uv": [
+      5.5,
+      5.5,
+      6,
+      6.125
+     ]
+    }
+   }
+  }
+ ]
+}

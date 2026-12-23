@@ -1,0 +1,316 @@
+{
+  "description": {
+    "translate": "job.livingcities.cook.description"
+  },
+  "employers": [
+    "shopkeeper",
+    "waiter"
+  ],
+  "icon": "minecraft:bread",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.cook.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.cook.q0.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.cook.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.cook.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.cook.q1.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.cook.q1.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.cook.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.cook.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.cook.level.0"
+      },
+      "wage": 1300
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.cook.level.1"
+      },
+      "wage": 1700,
+      "xp": 70
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.cook.level.2"
+      },
+      "wage": 2200,
+      "xp": 200
+    },
+    {
+      "shifts": 16,
+      "title": {
+        "translate": "job.livingcities.cook.level.3"
+      },
+      "wage": 2900,
+      "xp": 450
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.cook.name"
+  },
+  "pass_score": 3,
+  "shift": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "end": 18,
+    "start": 10
+  },
+  "task": {
+    "type": "cooking",
+    "entries": [
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.pancakes"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.flour"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.eggs"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.milk"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.fry"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.omelette"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.eggs"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.milk"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.salt"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.fry"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.salad"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.tomatoes"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.cucumbers"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.salt"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.oil"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.soup"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.water"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.potatoes"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.carrots"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.salt"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.boil"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.burger"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.bun"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.patty"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.cheese"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.tomatoes"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.bun"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.cook.dish.pasta"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.cook.ingredient.water"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.boil"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.pasta"
+          },
+          {
+            "translate": "job.livingcities.cook.ingredient.sauce"
+          }
+        ]
+      }
+    ],
+    "pay": 200,
+    "size": 1,
+    "xp": 3
+  },
+  "workplaces": [
+    "cafe"
+  ]
+}

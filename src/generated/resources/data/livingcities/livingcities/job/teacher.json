@@ -1,0 +1,195 @@
+{
+  "description": {
+    "translate": "job.livingcities.teacher.description"
+  },
+  "employers": [
+    "teacher"
+  ],
+  "icon": "minecraft:book",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.teacher.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.teacher.q0.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.teacher.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.teacher.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.teacher.q1.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.teacher.q1.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.teacher.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.teacher.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.teacher.level.0"
+      },
+      "wage": 1500
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.teacher.level.1"
+      },
+      "wage": 1900,
+      "xp": 80
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.teacher.level.2"
+      },
+      "wage": 2500,
+      "xp": 220
+    },
+    {
+      "shifts": 18,
+      "title": {
+        "translate": "job.livingcities.teacher.level.3"
+      },
+      "wage": 3200,
+      "xp": 500
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.teacher.name"
+  },
+  "pass_score": 3,
+  "requirements": {
+    "min_shifts": 2
+  },
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "end": 15,
+    "start": 8
+  },
+  "task": {
+    "type": "lesson",
+    "pay": 220,
+    "size": 1,
+    "xp": 3
+  },
+  "workplaces": [
+    "school"
+  ]
+}

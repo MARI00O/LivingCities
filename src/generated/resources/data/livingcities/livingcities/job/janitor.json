@@ -1,0 +1,200 @@
+{
+  "description": {
+    "translate": "job.livingcities.janitor.description"
+  },
+  "employers": [
+    "receptionist",
+    "clerk",
+    "mayor"
+  ],
+  "icon": "minecraft:brush",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.janitor.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.janitor.q0.a1"
+          }
+        },
+        {
+          "score": -3,
+          "text": {
+            "translate": "job.livingcities.janitor.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.janitor.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.janitor.q1.a0"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.janitor.q1.a1"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.janitor.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.janitor.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.janitor.level.0"
+      },
+      "wage": 1000
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.janitor.level.1"
+      },
+      "wage": 1300,
+      "xp": 50
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.janitor.level.2"
+      },
+      "wage": 1650,
+      "xp": 150
+    },
+    {
+      "shifts": 16,
+      "title": {
+        "translate": "job.livingcities.janitor.level.3"
+      },
+      "wage": 2200,
+      "xp": 350
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.janitor.name"
+  },
+  "pass_score": 3,
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "end": 24,
+    "start": 16
+  },
+  "task": {
+    "type": "cleaning",
+    "pay": 80,
+    "size": 8
+  },
+  "workplaces": [
+    "school",
+    "hospital",
+    "city_hall",
+    "hotel",
+    "job_center",
+    "bank",
+    "police_station"
+  ]
+}

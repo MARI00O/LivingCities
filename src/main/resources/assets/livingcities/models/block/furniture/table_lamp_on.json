@@ -1,0 +1,521 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "black": "livingcities:block/furniture/finish_black",
+  "brass": "livingcities:block/furniture/brass",
+  "ceramic_glaze": "livingcities:block/furniture/ceramic_glaze",
+  "fabric": "livingcities:block/furniture/shade_beige_on",
+  "glow": "livingcities:block/furniture/lamp_glow",
+  "porcelain": "livingcities:block/furniture/porcelain",
+  "particle": "#fabric"
+ },
+ "elements": [
+  {
+   "from": [
+    5.875,
+    0,
+    5.875
+   ],
+   "to": [
+    10.125,
+    0.5,
+    10.125
+   ],
+   "faces": {
+    "down": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      5.875,
+      10.125,
+      10.125
+     ]
+    },
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      5.875,
+      10.125,
+      10.125
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      15.5,
+      10.125,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      15.5,
+      10.125,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      15.5,
+      10.125,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      5.875,
+      15.5,
+      10.125,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.25,
+    0.5,
+    6.25
+   ],
+   "to": [
+    9.75,
+    1,
+    9.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#porcelain",
+     "uv": [
+      6.25,
+      15,
+      9.75,
+      15.5
+     ]
+    },
+    "south": {
+     "texture": "#porcelain",
+     "uv": [
+      6.25,
+      15,
+      9.75,
+      15.5
+     ]
+    },
+    "west": {
+     "texture": "#porcelain",
+     "uv": [
+      6.25,
+      15,
+      9.75,
+      15.5
+     ]
+    },
+    "east": {
+     "texture": "#porcelain",
+     "uv": [
+      6.25,
+      15,
+      9.75,
+      15.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.875,
+    1,
+    5.875
+   ],
+   "to": [
+    10.125,
+    3.375,
+    10.125
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      5.875,
+      5.875,
+      10.125,
+      10.125
+     ]
+    },
+    "up": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      5.875,
+      5.875,
+      10.125,
+      10.125
+     ]
+    },
+    "north": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#ceramic_glaze",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    3.375,
+    6.5
+   ],
+   "to": [
+    9.5,
+    4,
+    9.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#porcelain",
+     "uv": [
+      6.5,
+      6.5,
+      9.5,
+      9.5
+     ]
+    },
+    "north": {
+     "texture": "#porcelain",
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      12.625
+     ]
+    },
+    "south": {
+     "texture": "#porcelain",
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      12.625
+     ]
+    },
+    "west": {
+     "texture": "#porcelain",
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      12.625
+     ]
+    },
+    "east": {
+     "texture": "#porcelain",
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      12.625
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    4,
+    7
+   ],
+   "to": [
+    9,
+    4.375,
+    9
+   ],
+   "faces": {
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      7,
+      7,
+      9,
+      9
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      7,
+      11.625,
+      9,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      7,
+      11.625,
+      9,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      7,
+      11.625,
+      9,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      7,
+      11.625,
+      9,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    4.375,
+    7.5
+   ],
+   "to": [
+    8.5,
+    5.5,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      10.5,
+      8.5,
+      11.625
+     ]
+    },
+    "south": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      10.5,
+      8.5,
+      11.625
+     ]
+    },
+    "west": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      10.5,
+      8.5,
+      11.625
+     ]
+    },
+    "east": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      10.5,
+      8.5,
+      11.625
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    5.5,
+    4.5
+   ],
+   "to": [
+    11.5,
+    9.5,
+    11.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#glow",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    4.875,
+    9.5,
+    4.875
+   ],
+   "to": [
+    11.125,
+    10.0,
+    11.125
+   ],
+   "faces": {
+    "up": {
+     "texture": "#glow",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      4.875,
+      6.0,
+      11.125,
+      6.5
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      4.875,
+      6.0,
+      11.125,
+      6.5
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      4.875,
+      6.0,
+      11.125,
+      6.5
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      4.875,
+      6.0,
+      11.125,
+      6.5
+     ]
+    }
+   }
+  }
+ ]
+}

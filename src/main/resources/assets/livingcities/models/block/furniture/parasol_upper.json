@@ -1,0 +1,343 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "chrome": "livingcities:block/furniture/chrome",
+  "fabric": "livingcities:block/furniture/fabric_beige",
+  "particle": "#fabric"
+ },
+ "elements": [
+  {
+   "from": [
+    7.25,
+    0,
+    7.25
+   ],
+   "to": [
+    8.75,
+    15,
+    8.75
+   ],
+   "faces": {
+    "up": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      7.25,
+      8.75,
+      8.75
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      1,
+      8.75,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      1,
+      8.75,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      1,
+      8.75,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      1,
+      8.75,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    -6,
+    10,
+    -6
+   ],
+   "to": [
+    22,
+    11,
+    22
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      5,
+      16,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      5,
+      16,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      5,
+      16,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      5,
+      16,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    -2,
+    11,
+    -2
+   ],
+   "to": [
+    18,
+    12,
+    18
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      4,
+      16,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      4,
+      16,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      4,
+      16,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      0,
+      4,
+      16,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    2
+   ],
+   "to": [
+    14,
+    13,
+    14
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      3,
+      14,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      3,
+      14,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      3,
+      14,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      3,
+      14,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    13,
+    6
+   ],
+   "to": [
+    10,
+    14,
+    10
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      2,
+      10,
+      3
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      2,
+      10,
+      3
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      2,
+      10,
+      3
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      6,
+      2,
+      10,
+      3
+     ]
+    }
+   }
+  }
+ ]
+}

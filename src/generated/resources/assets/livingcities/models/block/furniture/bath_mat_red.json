@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/bath_mat",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_red"
+  }
+}

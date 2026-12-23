@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "blank=false,facing=east,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot",
+      "y": 90
+    },
+    "blank=false,facing=east,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head",
+      "y": 90
+    },
+    "blank=false,facing=north,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot"
+    },
+    "blank=false,facing=north,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head"
+    },
+    "blank=false,facing=south,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot",
+      "y": 180
+    },
+    "blank=false,facing=south,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head",
+      "y": 180
+    },
+    "blank=false,facing=west,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot",
+      "y": 270
+    },
+    "blank=false,facing=west,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head",
+      "y": 270
+    },
+    "blank=true,facing=east,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot_blank",
+      "y": 90
+    },
+    "blank=true,facing=east,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head_blank",
+      "y": 90
+    },
+    "blank=true,facing=north,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot_blank"
+    },
+    "blank=true,facing=north,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head_blank"
+    },
+    "blank=true,facing=south,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot_blank",
+      "y": 180
+    },
+    "blank=true,facing=south,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head_blank",
+      "y": 180
+    },
+    "blank=true,facing=west,part=foot": {
+      "model": "livingcities:block/furniture/chalkboard_foot_blank",
+      "y": 270
+    },
+    "blank=true,facing=west,part=head": {
+      "model": "livingcities:block/furniture/chalkboard_head_blank",
+      "y": 270
+    }
+  }
+}

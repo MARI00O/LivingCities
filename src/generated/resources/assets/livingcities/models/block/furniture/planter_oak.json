@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/planter",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_oak"
+  }
+}

@@ -1,0 +1,140 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Агентство «Квартал» · Living Cities</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#17383a;color:#faf6e9;font:16px 'Segoe UI',sans-serif;min-height:100vh}
+header,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:21px 4vw}h1{font-size:clamp(22px,2.4vw,35px);margin:0;letter-spacing:-.7px}b{color:#ffb365;margin:0 .25em}
+nav{display:flex;flex-wrap:wrap;gap:4px}button{border:none;background:#26534f;color:#e3efee;padding:10px 15px;border-radius:6px;cursor:pointer;font:600 15px 'Segoe UI',sans-serif}button:hover{background:#466b64}button[aria-pressed=true]{background:#f3c196;color:#142936}
+main{width:92vw;max-width:1800px;margin:auto}section{display:flex;position:relative;overflow:hidden;border-radius:10px;background:linear-gradient(128deg,#f9f5e9,#d4e4e0)}
+canvas{cursor:grab;height:clamp(365px,calc(100dvh - 211px),1150px);width:100%;display:block;touch-action:none;outline-offset:-3px}
+canvas:active{cursor:grabbing}.labels{pointer-events:none;position:absolute;inset:auto 0 0;display:flex;justify-content:space-around;align-items:center;color:#243f49;height:45px;font-weight:650;font-size:15px}
+.labels span{background:#f5faf2d9;padding:5px 13px;border-radius:18px}#prev[hidden]{display:none}
+.controls{margin:15px 0}.right{display:flex;align-items:center;gap:8px}input{width:clamp(75px,15vw,205px);accent-color:#f3c196;cursor:pointer}output{min-width:50px;text-align:center;font:16px Consolas,monospace}
+footer{padding-bottom:18px;font-size:14px;color:#b8cfd5}.brand{font:14px Consolas,monospace;letter-spacing:.5px}
+@media(max-width:750px){header{padding:14px 4vw;gap:9px}nav{width:100%}button{padding:9px 10px;font-size:14px}nav button{flex:1}
+.controls{gap:9px}canvas{height:clamp(300px,calc(100dvh - 310px),790px)}footer{font-size:13px;gap:6px}input{width:29vw}.right{gap:5px}.labels{font-size:13px}}
+
+html{scroll-behavior:smooth}
+nav{max-width:100%}nav button{padding:9px 11px} .controls>div:first-child{display:flex;flex-wrap:wrap;gap:6px} canvas{height:clamp(355px,calc(100dvh - 232px),900px)}
+@media(max-width:750px){canvas{height:clamp(260px,58vw,430px)}.labels span{font-size:12px}.open{font-size:14px;padding:5px 0}.controls{margin:8px 0}#materials header{padding:16px 0}footer{flex-direction:column;align-items:start}.controls>div:first-child{display:flex;flex-wrap:wrap;gap:4px}h2{font-size:23px}.brand{display:none}}
+@media(prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+<header id="top"><h1>Living Cities <b>/</b> Агентство «Квартал»</h1>
+<nav aria-label="Модель"><button data-m="0">Квартиры</button><button data-m="1">Дом</button><button data-m="2">Магазин</button><button data-m="3">План</button><button data-m="4">Ключи</button><button data-m="5">Стол</button><button data-m="6">Кресло</button><button data-m="7">Цитрус</button><button data-m="8">Вывеска</button></nav></header>
+<main><section><canvas tabindex="0" aria-label="Интерактивная модель. Стрелки вращают, плюс и минус меняют масштаб."></canvas>
+<div class="labels"><span id="prev">Жилой комплекс</span><span id="label">Квартиры · Подсветка</span></div></section>
+<div class="controls"><div><button id="compare">Сравнить</button> <button id="mode" hidden>После ПКМ</button> <button id="listen">Слушать</button> <button id="reset">Сбросить вид</button></div>
+<div class="right"><button aria-label="Уменьшить" id="minus">−</button><input id="zoom" type="range" min="70" max="325" step="1" value="100" aria-label="Масштаб"><button aria-label="Увеличить" id="plus">+</button><output for="zoom"></output></div></div>
+<footer><span>Вращай мышью или пальцем. Колесо меняет масштаб. Shift + перетаскивание смещает модель.</span><span class="brand">R30 &nbsp; / &nbsp; 1.21.1</span></footer></main>
+<script>
+const data=/*BUNDLE*/;
+const $=q=>document.querySelector(q),canvas=$('canvas'),ctx=canvas.getContext('2d'),zoom=$('#zoom');
+let yaw=-.48,tilt=.36,id=0,active=false,both=true,panX=0,panY=0,ready=false,scheduled=false,tex={},frame,depth;
+const clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
+function mesh(def){
+  const faces=[];
+  for(const cube of def.elements){
+    const [x,y,z]=cube.from,[X,Y,Z]=cube.to;
+    const points={north:[[X,Y,z],[X,y,z],[x,Y,z]],south:[[x,Y,Z],[x,y,Z],[X,Y,Z]],
+    west:[[x,Y,z],[x,y,z],[x,Y,Z]],east:[[X,Y,Z],[X,y,Z],[X,Y,z]],
+    up:[[x,Y,z],[x,Y,Z],[X,Y,z]],down:[[x,y,Z],[x,y,z],[X,y,Z]]};
+    for(const [side,f] of Object.entries(cube.faces)){
+      const [a,b,c]=points[side].map(([x,y,z])=>[8-x,y-15,10-z]);
+      const texture=tex[def.textures[f.texture.slice(1)]], [u,v,U,V]=f.uv;
+      faces.push({a,b,c,texture,u:u/16,v:v/16,du:(U-u)/16,dv:(V-v)/16,side,inset:z});
+    }
+  }
+  return faces;
+}
+function drawModel(m,half,xcenter,scale){
+ const cos=Math.cos(yaw),sin=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt);
+ const W=canvas.width,H=canvas.height,A=frame.data;
+ function proj(p){
+    let [x,y,z]=p,d=z*cos-x*sin;
+    return [xcenter+(x*cos+z*sin)*scale,H*.477+panY*H-(y*ct-d*st)*scale,y*st+d*ct];
+ }
+ for(const f of m){
+   const [x0,y0,z0]=proj(f.a),[x1,y1,z1]=proj(f.b),[x2,y2,z2]=proj(f.c);
+   const ex=x2-x0,ey=y2-y0,vx=x1-x0,vy=y1-y0,det=ex*vy-ey*vx;
+   if(det<=.000001)continue;
+   const xmin=Math.max(half[0],Math.floor(x0+Math.min(0,ex)+Math.min(0,vx))),xmax=Math.min(half[1],Math.ceil(x0+Math.max(0,ex)+Math.max(0,vx)));
+   const ymin=Math.max(0,Math.floor(y0+Math.min(0,ey)+Math.min(0,vy))),ymax=Math.min(H,Math.ceil(y0+Math.max(0,ey)+Math.max(0,vy)));
+   const t=f.texture,pix=t.data,tw=t.width,th=t.height;
+   const light=({north:1.04,east:.76,west:.84,south:.86,up:1.12,down:.65})[f.side];
+   const dx=vy/det,dy=-vx/det,gx=-ey/det,gy=ex/det;
+   for(let y=ymin;y<ymax;y++){
+     let u=(xmin+.5-x0)*dx+(y+.5-y0)*dy,v=(xmin+.5-x0)*gx+(y+.5-y0)*gy;
+     let i=y*W+xmin;
+     for(let x=xmin;x<xmax;x++,i++,u+=dx,v+=gx){
+       if(u<0||u>=1||v<0||v>=1)continue;
+       const z=z0+u*(z2-z0)+v*(z1-z0);if(z<=depth[i])continue;
+       const r=4*((((f.v+v*f.dv)*th)|0)*tw+(((f.u+u*f.du)*tw)|0)),j=i*4;
+       if(pix[r+3]<128)continue;
+       A[j]=pix[r]*light;A[j+1]=pix[r+1]*light;A[j+2]=pix[r+2]*light;A[j+3]=255;depth[i]=z;
+     }
+   }
+ }
+}
+function draw(){
+ scheduled=false;if(!ready)return;
+ const w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(2,Math.max(1.25,devicePixelRatio),Math.sqrt(2350000/(w*h)));
+ const W=Math.round(w*ratio),H=Math.round(h*ratio);
+ if(!frame||canvas.width!==W||canvas.height!==H){canvas.width=W;canvas.height=H;frame=ctx.createImageData(W,H);depth=new Float32Array(W*H)}
+ frame.data.fill(0);depth.fill(-Infinity);
+ const pair=data.meshes[id];
+ const scale=Math.min(H*.82/[23,19,18,36,21,24,23,22,18][id],W/((both?2:1)*[24,24,24,23,21,25,24,21,39][id]))*Number(zoom.value)/100;
+ const mid=W>>1;
+ if(both)drawModel(pair[0],[0,mid],W*(.25+panX/2),scale);
+ drawModel(pair[Number(both||active)],[both?mid:0,W],W*(both?.75+panX/2:.5+panX),scale);
+ ctx.putImageData(frame,0,0);
+}
+function refresh(){
+  $('#mode').hidden=id>=5||both;
+  $('#mode').textContent=(active?['Выключить','Выключить','Выключить','Планировка','В начало']:['Подсветить','Подсветить','Подсветить','Показать карту','Выбрать ключ'])[id]||'';
+  $('#compare').hidden=id>=5;
+  $('#compare').setAttribute('aria-pressed',String(both));
+  $('#compare').textContent=both?'По одной':'Сравнить';
+  $('#prev').hidden=!both;
+  const labels=[['Жилой комплекс','Квартиры · Подсветка'],['Загородный дом','Дома · Подсветка'],['Магазин','Бизнес · Подсветка'],['Планировка','Карта района'],['Ключница','Моя недвижимость'],['Стол риелтора · 9 ячеек'],['Кресло для посетителей'],['Цитрусовое дерево'],['Агентство «Квартал»']][id];
+  $('#prev').textContent=labels[0];
+  $('#label').textContent=labels[Number(both||active)];
+  document.querySelectorAll('[data-m]').forEach(n=>n.setAttribute('aria-pressed',String(+n.dataset.m===id)));
+  $('output').textContent=zoom.value+'%';
+  if(!scheduled){scheduled=true;requestAnimationFrame(draw)}
+}
+function adjust(amount){zoom.value=+zoom.value+amount;refresh()}
+zoom.oninput=refresh;
+$('#minus').onclick=()=>adjust(-15);$('#plus').onclick=()=>adjust(15);
+$('#compare').onclick=()=>{both=!both;refresh()};
+$('#mode').onclick=()=>{active=!active;refresh()};
+const sound=new Audio();sound.volume=.42;
+$('#listen').onclick=()=>{sound.pause();sound.src=data.sounds[id];sound.play().catch(()=>$('#label').textContent='Для OGG откройте в Chrome или Firefox')};
+function reset(){sound.pause();both=id<5;yaw=[-.48,.47,-.37,.33,-.43,.57,.53,-.42,.29][id];tilt=[.36,.41,.38,.16,.26,.33,.31,.27,.15][id];active=false;panX=panY=0;zoom.value=100;refresh()}
+$('#reset').onclick=reset;
+document.querySelectorAll('[data-m]').forEach(n=>n.onclick=()=>{id=+n.dataset.m;reset()});
+canvas.onwheel=e=>{e.preventDefault();adjust(-Math.sign(e.deltaY)*9)};
+canvas.ondblclick=reset;
+canvas.onkeydown=e=>{
+ switch(e.key){case 'ArrowRight':yaw+=.12;break;case 'ArrowLeft':yaw-=.12;break;
+ case 'ArrowUp':tilt+=.1;break;case 'ArrowDown':tilt-=.1;break;case '+':case '=':adjust(10);break;case '-':adjust(-10);break;case 'Home':reset();break;default:return}
+ e.preventDefault();tilt=clamp(tilt,-1.55,1.55);refresh()
+};
+let last;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);last=e};
+canvas.onpointermove=e=>{
+ if(!last||last.pointerId!==e.pointerId)return;let dx=e.clientX-last.clientX,dy=e.clientY-last.clientY;
+ if(e.shiftKey){panX=clamp(panX+dx*(both?2:1)/canvas.clientWidth,-.6,.6);panY=clamp(panY+dy/canvas.clientHeight,-1.2,1.2)}
+ else{yaw+=dx*.009;tilt=clamp(tilt+dy*.009,-1.55,1.55)}
+ last=e;refresh()
+};
+canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>last=null;
+window.onresize=refresh;
+(()=>{
+ for(const [name,[width,height,rgba]] of Object.entries(data.textures)){
+    const pixels=Uint8ClampedArray.from(atob(rgba),c=>c.charCodeAt(0));
+    if(pixels.length!==width*height*4)throw Error('Bad texture '+name);
+    tex[name]={width,height,data:pixels};
+ }
+ data.meshes=data.models.map(pair=>pair.map(mesh));ready=true;refresh();draw()
+})()
+</script></html>

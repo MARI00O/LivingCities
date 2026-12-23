@@ -1,0 +1,489 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:translucent",
+ "textures": {
+  "bulb_off": "livingcities:block/furniture/lamp_off",
+  "finish": "livingcities:block/furniture/finish_white",
+  "glass": "livingcities:block/furniture/glass",
+  "particle": "#finish"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    6
+   ],
+   "to": [
+    10,
+    1,
+    10
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      15,
+      10,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      15,
+      10,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      15,
+      10,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      15,
+      10,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.25,
+    1,
+    7.25
+   ],
+   "to": [
+    8.75,
+    12,
+    8.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      7.25,
+      8.75,
+      8.75
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      7.25,
+      8.75,
+      8.75
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      4,
+      8.75,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      4,
+      8.75,
+      15
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      4,
+      8.75,
+      15
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      7.25,
+      4,
+      8.75,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    11.5,
+    6
+   ],
+   "to": [
+    10,
+    12,
+    10
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      4,
+      10,
+      4.5
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      4,
+      10,
+      4.5
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      4,
+      10,
+      4.5
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      6,
+      4,
+      10,
+      4.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    12,
+    5.5
+   ],
+   "to": [
+    10.5,
+    15,
+    10.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      5.5,
+      10.5,
+      10.5
+     ]
+    },
+    "up": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      5.5,
+      10.5,
+      10.5
+     ]
+    },
+    "north": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      1,
+      10.5,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      1,
+      10.5,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      1,
+      10.5,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#glass",
+     "uv": [
+      5.5,
+      1,
+      10.5,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.75,
+    12.25,
+    6.75
+   ],
+   "to": [
+    9.25,
+    14.5,
+    9.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      6.75,
+      9.25,
+      9.25
+     ]
+    },
+    "up": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      6.75,
+      9.25,
+      9.25
+     ]
+    },
+    "north": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      1.5,
+      9.25,
+      3.75
+     ]
+    },
+    "south": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      1.5,
+      9.25,
+      3.75
+     ]
+    },
+    "west": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      1.5,
+      9.25,
+      3.75
+     ]
+    },
+    "east": {
+     "texture": "#bulb_off",
+     "uv": [
+      6.75,
+      1.5,
+      9.25,
+      3.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    15,
+    5
+   ],
+   "to": [
+    11,
+    16,
+    11
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      0,
+      11,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      0,
+      11,
+      1
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      0,
+      11,
+      1
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      5,
+      0,
+      11,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    16,
+    7
+   ],
+   "to": [
+    9,
+    16.75,
+    9
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      7,
+      9,
+      9
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      7,
+      9,
+      9
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      0,
+      9,
+      0.75
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      0,
+      9,
+      0.75
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      0,
+      9,
+      0.75
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      7,
+      0,
+      9,
+      0.75
+     ]
+    }
+   }
+  }
+ ]
+}

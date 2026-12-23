@@ -1,0 +1,294 @@
+{
+  "name": {
+    "translate": "shop.livingcities.furniture_store"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 3500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:plant_ficus"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 1750
+    },
+    {
+      "buy_price_cents": 3500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:plant_monstera"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 1750
+    },
+    {
+      "buy_price_cents": 3500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:plant_cactus"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 1750
+    },
+    {
+      "buy_price_cents": 12000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:painting_landscape"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 6000
+    },
+    {
+      "buy_price_cents": 12000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:painting_sea"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 6000
+    },
+    {
+      "buy_price_cents": 12000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:painting_city"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 6000
+    },
+    {
+      "buy_price_cents": 4000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:table_lamp_beige"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 2000
+    },
+    {
+      "buy_price_cents": 3000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:wall_clock"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 1500
+    },
+    {
+      "buy_price_cents": 6000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:rug_beige"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 3000
+    },
+    {
+      "buy_price_cents": 6000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:rug_red"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 3000
+    },
+    {
+      "buy_price_cents": 5000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:curtains_beige"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 2500
+    },
+    {
+      "buy_price_cents": 800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:wallpaper_cream_stripes"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 400
+    },
+    {
+      "buy_price_cents": 900,
+      "item": {
+        "count": 1,
+        "id": "livingcities:parquet_oak"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 450
+    },
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 1,
+        "id": "livingcities:floor_tile_white"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 300
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:door_mat"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 750
+    },
+    {
+      "buy_price_cents": 2000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:storage_jar_oak"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 1000
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:cutting_board_oak"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 750
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:towel_rack_blue"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 1250
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:candle_holder"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 1250
+    },
+    {
+      "buy_price_cents": 4000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:vase_blue"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 2000
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:photo_frames_oak"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 1250
+    },
+    {
+      "buy_price_cents": 2000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:book_stack"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 1000
+    },
+    {
+      "buy_price_cents": 1000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:wall_calendar"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 500
+    },
+    {
+      "buy_price_cents": 3000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:kettle_white"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 1500
+    },
+    {
+      "buy_price_cents": 2000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:fruit_bowl"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 1000
+    },
+    {
+      "buy_price_cents": 800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:toilet_paper"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 400
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:spice_rack_oak"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 1250
+    },
+    {
+      "buy_price_cents": 2000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:garden_gnome"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 1000
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:bath_mat_blue"
+      },
+      "max_stock": 6,
+      "restock_amount": 3,
+      "sell_price_cents": 750
+    }
+  ]
+}

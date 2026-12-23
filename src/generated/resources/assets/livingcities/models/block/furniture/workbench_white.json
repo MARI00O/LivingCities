@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/workbench",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_white"
+  }
+}

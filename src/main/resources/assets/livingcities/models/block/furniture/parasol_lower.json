@@ -1,0 +1,140 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "chrome": "livingcities:block/furniture/chrome",
+  "dark": "livingcities:block/furniture/wood_dark_oak",
+  "fabric": "livingcities:block/furniture/fabric_beige",
+  "particle": "#fabric"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    1.5,
+    12
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ]
+    },
+    "north": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      14.5,
+      12,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      14.5,
+      12,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      14.5,
+      12,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      14.5,
+      12,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.25,
+    1.5,
+    7.25
+   ],
+   "to": [
+    8.75,
+    16,
+    8.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      7.25,
+      8.75,
+      8.75
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      0,
+      8.75,
+      14.5
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      0,
+      8.75,
+      14.5
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      0,
+      8.75,
+      14.5
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      7.25,
+      0,
+      8.75,
+      14.5
+     ]
+    }
+   }
+  }
+ ]
+}

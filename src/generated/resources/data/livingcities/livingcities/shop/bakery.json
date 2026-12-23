@@ -1,0 +1,87 @@
+{
+  "name": {
+    "translate": "shop.livingcities.bakery"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 220,
+      "item": {
+        "count": 1,
+        "id": "minecraft:bread"
+      },
+      "max_stock": 48,
+      "restock_amount": 24,
+      "sell_price_cents": 70
+    },
+    {
+      "buy_price_cents": 280,
+      "item": {
+        "count": 4,
+        "id": "minecraft:cookie"
+      },
+      "max_stock": 32,
+      "restock_amount": 16
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:cake"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 480,
+      "item": {
+        "count": 1,
+        "id": "minecraft:pumpkin_pie"
+      },
+      "max_stock": 12,
+      "restock_amount": 6
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:wheat"
+      },
+      "max_stock": 128,
+      "restock_amount": 64,
+      "sell_price_cents": 25
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:egg"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 25
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:sugar_cane"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 20
+    },
+    {
+      "buy_price_cents": 290,
+      "item": {
+        "count": 1,
+        "id": "livingcities:croissant"
+      },
+      "max_stock": 24,
+      "restock_amount": 12
+    },
+    {
+      "buy_price_cents": 260,
+      "item": {
+        "count": 1,
+        "id": "livingcities:glazed_donut"
+      },
+      "max_stock": 24,
+      "restock_amount": 12
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/storage_cabinet",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_birch"
+  }
+}

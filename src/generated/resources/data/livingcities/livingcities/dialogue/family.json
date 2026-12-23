@@ -1,0 +1,361 @@
+{
+  "entries": [
+    {
+      "conditions": [
+        {
+          "type": "flag",
+          "flag": "engaged"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.engaged.0",
+        "dialogue.livingcities.greeting.engaged.1",
+        "dialogue.livingcities.greeting.engaged.2"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "proposal_yes",
+      "lines": [
+        "dialogue.livingcities.proposal_yes.default.0",
+        "dialogue.livingcities.proposal_yes.default.1",
+        "dialogue.livingcities.proposal_yes.default.2"
+      ]
+    },
+    {
+      "context": "proposal_no",
+      "lines": [
+        "dialogue.livingcities.proposal_no.default.0",
+        "dialogue.livingcities.proposal_no.default.1"
+      ]
+    },
+    {
+      "context": "proposal_no_ring",
+      "lines": [
+        "dialogue.livingcities.proposal_no_ring.default.0",
+        "dialogue.livingcities.proposal_no_ring.default.1"
+      ]
+    },
+    {
+      "context": "family_greeting",
+      "lines": [
+        "dialogue.livingcities.family_greeting.default.0",
+        "dialogue.livingcities.family_greeting.default.1",
+        "dialogue.livingcities.family_greeting.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_greeting",
+      "lines": [
+        "dialogue.livingcities.family_greeting.child.0",
+        "dialogue.livingcities.family_greeting.child.1",
+        "dialogue.livingcities.family_greeting.child.2"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_talk",
+      "lines": [
+        "dialogue.livingcities.family_talk.default.0",
+        "dialogue.livingcities.family_talk.default.1",
+        "dialogue.livingcities.family_talk.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_talk",
+      "lines": [
+        "dialogue.livingcities.family_talk.child.0",
+        "dialogue.livingcities.family_talk.child.1",
+        "dialogue.livingcities.family_talk.child.2"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_hungry",
+      "lines": [
+        "dialogue.livingcities.family_hungry.default.0",
+        "dialogue.livingcities.family_hungry.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_hungry",
+      "lines": [
+        "dialogue.livingcities.family_hungry.child.0",
+        "dialogue.livingcities.family_hungry.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_bored",
+      "lines": [
+        "dialogue.livingcities.family_bored.default.0",
+        "dialogue.livingcities.family_bored.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_bored",
+      "lines": [
+        "dialogue.livingcities.family_bored.child.0",
+        "dialogue.livingcities.family_bored.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_lonely",
+      "lines": [
+        "dialogue.livingcities.family_lonely.default.0",
+        "dialogue.livingcities.family_lonely.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_lonely",
+      "lines": [
+        "dialogue.livingcities.family_lonely.child.0",
+        "dialogue.livingcities.family_lonely.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_meal",
+      "lines": [
+        "dialogue.livingcities.family_meal.default.0",
+        "dialogue.livingcities.family_meal.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_meal",
+      "lines": [
+        "dialogue.livingcities.family_meal.child.0",
+        "dialogue.livingcities.family_meal.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_meal_done",
+      "lines": [
+        "dialogue.livingcities.family_meal_done.default.0",
+        "dialogue.livingcities.family_meal_done.default.1"
+      ]
+    },
+    {
+      "context": "family_no_food",
+      "lines": [
+        "dialogue.livingcities.family_no_food.default.0",
+        "dialogue.livingcities.family_no_food.default.1"
+      ]
+    },
+    {
+      "context": "family_play",
+      "lines": [
+        "dialogue.livingcities.family_play.default.0",
+        "dialogue.livingcities.family_play.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_play",
+      "lines": [
+        "dialogue.livingcities.family_play.child.0",
+        "dialogue.livingcities.family_play.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_play_done",
+      "lines": [
+        "dialogue.livingcities.family_play_done.default.0",
+        "dialogue.livingcities.family_play_done.default.1"
+      ]
+    },
+    {
+      "context": "family_homework",
+      "lines": [
+        "dialogue.livingcities.family_homework.default.0",
+        "dialogue.livingcities.family_homework.default.1"
+      ]
+    },
+    {
+      "context": "family_homework_done",
+      "lines": [
+        "dialogue.livingcities.family_homework_done.default.0",
+        "dialogue.livingcities.family_homework_done.default.1"
+      ]
+    },
+    {
+      "context": "family_welcome",
+      "lines": [
+        "dialogue.livingcities.family_welcome.default.0",
+        "dialogue.livingcities.family_welcome.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_welcome",
+      "lines": [
+        "dialogue.livingcities.family_welcome.child.0",
+        "dialogue.livingcities.family_welcome.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_friend",
+      "lines": [
+        "dialogue.livingcities.family_friend.default.0",
+        "dialogue.livingcities.family_friend.default.1",
+        "dialogue.livingcities.family_friend.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_friend",
+      "lines": [
+        "dialogue.livingcities.family_friend.child.0",
+        "dialogue.livingcities.family_friend.child.1"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_stranger",
+      "lines": [
+        "dialogue.livingcities.family_stranger.default.0",
+        "dialogue.livingcities.family_stranger.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "family_stranger",
+      "lines": [
+        "dialogue.livingcities.family_stranger.child.0"
+      ],
+      "priority": 1
+    },
+    {
+      "context": "family_chore",
+      "lines": [
+        "dialogue.livingcities.family_chore.default.0",
+        "dialogue.livingcities.family_chore.default.1",
+        "dialogue.livingcities.family_chore.default.2"
+      ]
+    },
+    {
+      "context": "family_cooked",
+      "lines": [
+        "dialogue.livingcities.family_cooked.default.0",
+        "dialogue.livingcities.family_cooked.default.1"
+      ]
+    },
+    {
+      "context": "wedding_vows",
+      "lines": [
+        "dialogue.livingcities.wedding_vows.default.0",
+        "dialogue.livingcities.wedding_vows.default.1"
+      ]
+    },
+    {
+      "context": "wedding_i_do",
+      "lines": [
+        "dialogue.livingcities.wedding_i_do.default.0",
+        "dialogue.livingcities.wedding_i_do.default.1"
+      ]
+    },
+    {
+      "context": "wedding_officiant",
+      "lines": [
+        "dialogue.livingcities.wedding_officiant.default.0",
+        "dialogue.livingcities.wedding_officiant.default.1"
+      ]
+    },
+    {
+      "context": "wedding_pronounce",
+      "lines": [
+        "dialogue.livingcities.wedding_pronounce.default.0",
+        "dialogue.livingcities.wedding_pronounce.default.1"
+      ]
+    },
+    {
+      "context": "wedding_guest",
+      "lines": [
+        "dialogue.livingcities.wedding_guest.default.0",
+        "dialogue.livingcities.wedding_guest.default.1",
+        "dialogue.livingcities.wedding_guest.default.2"
+      ]
+    }
+  ]
+}

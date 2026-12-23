@@ -1,0 +1,8 @@
+{
+  "parent": "livingcities:block/furniture/display_shelf",
+  "textures": {
+    "prices": "livingcities:block/furniture/prices_harvest",
+    "stock": "livingcities:block/furniture/market_harvest",
+    "wood": "livingcities:block/furniture/cabinet_cherry"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/shop_counter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/shop_counter"
+    },
+    "facing=south": {
+      "model": "livingcities:block/shop_counter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/shop_counter",
+      "y": 270
+    }
+  }
+}

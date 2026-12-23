@@ -1,0 +1,112 @@
+{
+  "name": {
+    "translate": "shop.livingcities.general_store"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 250,
+      "item": {
+        "count": 1,
+        "id": "minecraft:bread"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 80
+    },
+    {
+      "buy_price_cents": 150,
+      "item": {
+        "count": 1,
+        "id": "minecraft:apple"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 50
+    },
+    {
+      "buy_price_cents": 120,
+      "item": {
+        "count": 1,
+        "id": "minecraft:carrot"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 40
+    },
+    {
+      "buy_price_cents": 180,
+      "item": {
+        "count": 1,
+        "id": "minecraft:baked_potato"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 60
+    },
+    {
+      "buy_price_cents": 450,
+      "item": {
+        "count": 1,
+        "id": "minecraft:cooked_chicken"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 150
+    },
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 1,
+        "id": "minecraft:cooked_beef"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 200
+    },
+    {
+      "buy_price_cents": 300,
+      "item": {
+        "count": 4,
+        "id": "minecraft:cookie"
+      },
+      "max_stock": 24,
+      "restock_amount": 12
+    },
+    {
+      "buy_price_cents": 500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:pumpkin_pie"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 400,
+      "item": {
+        "count": 1,
+        "id": "minecraft:milk_bucket"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 80,
+      "item": {
+        "count": 1,
+        "id": "minecraft:sugar"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 30
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:wheat"
+      },
+      "max_stock": 128,
+      "restock_amount": 64,
+      "sell_price_cents": 25
+    }
+  ]
+}

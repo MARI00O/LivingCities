@@ -1,0 +1,117 @@
+{
+  "variants": {
+    "facing=east,half=lower": {
+      "model": "livingcities:block/furniture/patrol_locker_lower",
+      "y": 90
+    },
+    "facing=east,half=upper": [
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_07",
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_12",
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_03",
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_16",
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_24",
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_09",
+        "y": 90
+      }
+    ],
+    "facing=north,half=lower": {
+      "model": "livingcities:block/furniture/patrol_locker_lower"
+    },
+    "facing=north,half=upper": [
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_07"
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_12"
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_03"
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_16"
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_24"
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_09"
+      }
+    ],
+    "facing=south,half=lower": {
+      "model": "livingcities:block/furniture/patrol_locker_lower",
+      "y": 180
+    },
+    "facing=south,half=upper": [
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_07",
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_12",
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_03",
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_16",
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_24",
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_09",
+        "y": 180
+      }
+    ],
+    "facing=west,half=lower": {
+      "model": "livingcities:block/furniture/patrol_locker_lower",
+      "y": 270
+    },
+    "facing=west,half=upper": [
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_07",
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_12",
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_03",
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_16",
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_24",
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/patrol_locker_unit_09",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "description": {
+    "translate": "job.livingcities.medic.description"
+  },
+  "employers": [
+    "doctor",
+    "nurse"
+  ],
+  "icon": "livingcities:first_aid_kit",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.medic.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.medic.q0.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.medic.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.medic.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.medic.q1.a0"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.medic.q1.a1"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.medic.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.medic.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.medic.level.0"
+      },
+      "wage": 1700
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.medic.level.1"
+      },
+      "wage": 2200,
+      "xp": 90
+    },
+    {
+      "shifts": 9,
+      "title": {
+        "translate": "job.livingcities.medic.level.2"
+      },
+      "wage": 2800,
+      "xp": 250
+    },
+    {
+      "shifts": 20,
+      "title": {
+        "translate": "job.livingcities.medic.level.3"
+      },
+      "wage": 3800,
+      "xp": 550
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.medic.name"
+  },
+  "pass_score": 3,
+  "requirements": {
+    "min_shifts": 4,
+    "no_fine": true
+  },
+  "shift": {
+    "end": 15,
+    "start": 7
+  },
+  "task": {
+    "type": "diagnosis",
+    "entries": [
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.fever"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.antipyretic"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.cut"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.bandage"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.sprain"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.splint"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.cough"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.syrup"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.burn"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.burn_gel"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.allergy"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.antihistamine"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.poisoning"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.rehydration"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.medic.symptom.headache"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.medic.treatment.rest"
+          }
+        ]
+      }
+    ],
+    "pay": 300,
+    "size": 1,
+    "xp": 4
+  },
+  "workplaces": [
+    "hospital"
+  ]
+}

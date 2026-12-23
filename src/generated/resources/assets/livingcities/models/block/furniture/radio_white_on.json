@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/radio_on",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_white"
+  }
+}

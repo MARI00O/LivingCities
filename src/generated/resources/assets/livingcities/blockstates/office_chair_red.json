@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/office_chair_red",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/office_chair_red"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/office_chair_red",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/office_chair_red",
+      "y": 270
+    }
+  }
+}

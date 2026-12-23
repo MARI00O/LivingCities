@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.fetch_bread.description"
+  },
+  "objective": {
+    "type": "fetch",
+    "items": {
+      "count": 6,
+      "ingredient": {
+        "item": "minecraft:bread"
+      }
+    }
+  },
+  "reward": {
+    "friendship": 6,
+    "money": 3000,
+    "reputation": 4
+  },
+  "title": {
+    "translate": "quest.livingcities.fetch_bread.title"
+  }
+}

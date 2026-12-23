@@ -1,0 +1,6 @@
+{
+  "type": "livingcities:city",
+  "biomes": "#livingcities:has_structure/city",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

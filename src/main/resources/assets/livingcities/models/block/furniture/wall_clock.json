@@ -1,0 +1,184 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "clock": "livingcities:block/furniture/clock_face",
+  "dark": "livingcities:block/furniture/wood_dark_oak",
+  "particle": "#dark"
+ },
+ "elements": [
+  {
+   "from": [
+    3.5,
+    3.5,
+    15
+   ],
+   "to": [
+    12.5,
+    12.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dark",
+     "uv": [
+      3.5,
+      0,
+      12.5,
+      1
+     ]
+    },
+    "up": {
+     "texture": "#dark",
+     "uv": [
+      3.5,
+      15,
+      12.5,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#dark",
+     "uv": [
+      3.5,
+      3.5,
+      12.5,
+      12.5
+     ]
+    },
+    "south": {
+     "texture": "#dark",
+     "uv": [
+      3.5,
+      3.5,
+      12.5,
+      12.5
+     ]
+    },
+    "west": {
+     "texture": "#dark",
+     "uv": [
+      15,
+      3.5,
+      16,
+      12.5
+     ]
+    },
+    "east": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      3.5,
+      1,
+      12.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    4,
+    14.75
+   ],
+   "to": [
+    12,
+    12,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clock",
+     "uv": [
+      4,
+      1,
+      12,
+      1.25
+     ]
+    },
+    "up": {
+     "texture": "#clock",
+     "uv": [
+      4,
+      14.75,
+      12,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#clock",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#clock",
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#clock",
+     "uv": [
+      14.75,
+      4,
+      15,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#clock",
+     "uv": [
+      1,
+      4,
+      1.25,
+      12
+     ]
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.7,
+    0.7,
+    0.7
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    -6
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}

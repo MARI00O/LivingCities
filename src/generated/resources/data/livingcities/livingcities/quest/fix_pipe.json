@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    },
+    {
+      "type": "has_home"
+    }
+  ],
+  "cooldown_days": 4,
+  "description": {
+    "translate": "quest.livingcities.fix_pipe.description"
+  },
+  "objective": {
+    "type": "fix",
+    "items": [
+      {
+        "count": 3,
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        }
+      }
+    ],
+    "target": "home"
+  },
+  "reward": {
+    "friendship": 8,
+    "money": 4000,
+    "reputation": 5
+  },
+  "title": {
+    "translate": "quest.livingcities.fix_pipe.title"
+  }
+}

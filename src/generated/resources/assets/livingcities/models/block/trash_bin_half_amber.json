@@ -1,0 +1,7 @@
+{
+  "parent": "livingcities:block/trash_bin_half",
+  "textures": {
+    "particle": "livingcities:block/trash_bin_side_amber",
+    "side": "livingcities:block/trash_bin_side_amber"
+  }
+}

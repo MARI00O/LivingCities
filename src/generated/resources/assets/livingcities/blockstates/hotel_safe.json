@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/hotel_safe",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/hotel_safe"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/hotel_safe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/hotel_safe",
+      "y": 270
+    }
+  }
+}

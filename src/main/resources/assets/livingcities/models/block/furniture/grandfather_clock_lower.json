@@ -1,0 +1,327 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:translucent",
+ "textures": {
+  "brass": "livingcities:block/furniture/brass",
+  "dark": "livingcities:block/furniture/wood_dark_oak",
+  "glass": "livingcities:block/furniture/glass",
+  "wood": "livingcities:block/furniture/wood_oak",
+  "particle": "#wood"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    4
+   ],
+   "to": [
+    14,
+    3,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dark",
+     "uv": [
+      2,
+      1,
+      14,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#dark",
+     "uv": [
+      2,
+      4,
+      14,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#dark",
+     "uv": [
+      2,
+      13,
+      14,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dark",
+     "uv": [
+      2,
+      13,
+      14,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dark",
+     "uv": [
+      4,
+      13,
+      15,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dark",
+     "uv": [
+      1,
+      13,
+      12,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    3,
+    5
+   ],
+   "to": [
+    13,
+    16,
+    14
+   ],
+   "faces": {
+    "down": {
+     "texture": "#wood",
+     "uv": [
+      3,
+      2,
+      13,
+      11
+     ]
+    },
+    "north": {
+     "texture": "#wood",
+     "uv": [
+      3,
+      0,
+      13,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#wood",
+     "uv": [
+      3,
+      0,
+      13,
+      13
+     ]
+    },
+    "west": {
+     "texture": "#wood",
+     "uv": [
+      5,
+      0,
+      14,
+      13
+     ]
+    },
+    "east": {
+     "texture": "#wood",
+     "uv": [
+      2,
+      0,
+      11,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    6,
+    4.75
+   ],
+   "to": [
+    11,
+    16,
+    5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#glass",
+     "uv": [
+      5,
+      11,
+      11,
+      11.25
+     ]
+    },
+    "north": {
+     "texture": "#glass",
+     "uv": [
+      5,
+      0,
+      11,
+      10
+     ]
+    },
+    "south": {
+     "texture": "#glass",
+     "uv": [
+      5,
+      0,
+      11,
+      10
+     ]
+    },
+    "west": {
+     "texture": "#glass",
+     "uv": [
+      4.75,
+      0,
+      5,
+      10
+     ]
+    },
+    "east": {
+     "texture": "#glass",
+     "uv": [
+      11,
+      0,
+      11.25,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    9,
+    5.5
+   ],
+   "to": [
+    8.5,
+    16,
+    6
+   ],
+   "faces": {
+    "down": {
+     "texture": "#brass",
+     "uv": [
+      7.5,
+      10,
+      8.5,
+      10.5
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      7.5,
+      0,
+      8.5,
+      7
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      7.5,
+      0,
+      8.5,
+      7
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      5.5,
+      0,
+      6,
+      7
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      10,
+      0,
+      10.5,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    7.5,
+    5.25
+   ],
+   "to": [
+    9.5,
+    10,
+    6
+   ],
+   "faces": {
+    "down": {
+     "texture": "#brass",
+     "uv": [
+      6.5,
+      10,
+      9.5,
+      10.75
+     ]
+    },
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      6.5,
+      5.25,
+      9.5,
+      6
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      6.5,
+      6,
+      9.5,
+      8.5
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      6.5,
+      6,
+      9.5,
+      8.5
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      5.25,
+      6,
+      6,
+      8.5
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      10,
+      6,
+      10.75,
+      8.5
+     ]
+    }
+   }
+  }
+ ]
+}

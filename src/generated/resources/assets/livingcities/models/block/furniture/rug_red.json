@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/rug",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_red"
+  }
+}

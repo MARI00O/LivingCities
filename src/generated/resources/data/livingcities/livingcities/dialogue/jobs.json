@@ -1,0 +1,148 @@
+{
+  "entries": [
+    {
+      "context": "job_none",
+      "lines": [
+        "dialogue.livingcities.job_none.default.0",
+        "dialogue.livingcities.job_none.default.1",
+        "dialogue.livingcities.job_none.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "job_none",
+      "lines": [
+        "dialogue.livingcities.job_none.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "job_already",
+      "lines": [
+        "dialogue.livingcities.job_already.default.0",
+        "dialogue.livingcities.job_already.default.1"
+      ]
+    },
+    {
+      "context": "job_choose",
+      "lines": [
+        "dialogue.livingcities.job_choose.default.0",
+        "dialogue.livingcities.job_choose.default.1"
+      ]
+    },
+    {
+      "context": "job_unavailable",
+      "lines": [
+        "dialogue.livingcities.job_unavailable.default.0",
+        "dialogue.livingcities.job_unavailable.default.1"
+      ]
+    },
+    {
+      "context": "job_requirements",
+      "lines": [
+        "dialogue.livingcities.job_requirements.default.0",
+        "dialogue.livingcities.job_requirements.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "job_requirements",
+      "lines": [
+        "dialogue.livingcities.job_requirements.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "job_interview_start",
+      "lines": [
+        "dialogue.livingcities.job_interview_start.default.0",
+        "dialogue.livingcities.job_interview_start.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "friendly"
+          ]
+        }
+      ],
+      "context": "job_interview_start",
+      "lines": [
+        "dialogue.livingcities.job_interview_start.friendly.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "job_interview_pass",
+      "lines": [
+        "dialogue.livingcities.job_interview_pass.default.0",
+        "dialogue.livingcities.job_interview_pass.default.1"
+      ]
+    },
+    {
+      "context": "job_interview_fail",
+      "lines": [
+        "dialogue.livingcities.job_interview_fail.default.0",
+        "dialogue.livingcities.job_interview_fail.default.1"
+      ]
+    },
+    {
+      "context": "job_interview_limit",
+      "lines": [
+        "dialogue.livingcities.job_interview_limit.default.0",
+        "dialogue.livingcities.job_interview_limit.default.1"
+      ]
+    },
+    {
+      "context": "job_listings",
+      "lines": [
+        "dialogue.livingcities.job_listings.default.0",
+        "dialogue.livingcities.job_listings.default.1"
+      ]
+    },
+    {
+      "context": "property_listings",
+      "lines": [
+        "dialogue.livingcities.property_listings.default.0",
+        "dialogue.livingcities.property_listings.default.1",
+        "dialogue.livingcities.property_listings.default.2"
+      ]
+    },
+    {
+      "context": "job_hired_direct",
+      "lines": [
+        "dialogue.livingcities.job_hired_direct.default.0",
+        "dialogue.livingcities.job_hired_direct.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "friend"
+        }
+      ],
+      "context": "job_hired_direct",
+      "lines": [
+        "dialogue.livingcities.job_hired_direct.friend.0"
+      ],
+      "weight": 2.0
+    }
+  ]
+}

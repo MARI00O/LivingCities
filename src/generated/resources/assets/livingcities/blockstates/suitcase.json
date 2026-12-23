@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/suitcase",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/suitcase"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/suitcase",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/suitcase",
+      "y": 270
+    }
+  }
+}

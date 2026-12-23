@@ -1,0 +1,194 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "black": "livingcities:block/furniture/finish_black",
+  "chrome": "livingcities:block/furniture/chrome",
+  "server": "livingcities:block/furniture/server_front",
+  "particle": "#black"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#black",
+     "uv": [
+      1,
+      0,
+      15,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#black",
+     "uv": [
+      1,
+      0,
+      15,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#black",
+     "uv": [
+      1,
+      0,
+      15,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#black",
+     "uv": [
+      1,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#black",
+     "uv": [
+      0,
+      0,
+      15,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1.5,
+    1,
+    0.75
+   ],
+   "to": [
+    14.5,
+    16,
+    1
+   ],
+   "faces": {
+    "down": {
+     "texture": "#server",
+     "uv": [
+      1.5,
+      15,
+      14.5,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#server",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "south": {
+     "texture": "#server",
+     "uv": [
+      1.5,
+      0,
+      14.5,
+      15
+     ]
+    },
+    "west": {
+     "texture": "#server",
+     "uv": [
+      0.75,
+      0,
+      1,
+      15
+     ]
+    },
+    "east": {
+     "texture": "#server",
+     "uv": [
+      15,
+      0,
+      15.25,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    13.25,
+    12,
+    0.25
+   ],
+   "to": [
+    13.75,
+    16,
+    0.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      13.25,
+      15.25,
+      13.75,
+      15.75
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      2.25,
+      0,
+      2.75,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      13.25,
+      0,
+      13.75,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      0.25,
+      0,
+      0.75,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      15.25,
+      0,
+      15.75,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

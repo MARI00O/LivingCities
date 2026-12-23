@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/bean_bag",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_yellow"
+  }
+}

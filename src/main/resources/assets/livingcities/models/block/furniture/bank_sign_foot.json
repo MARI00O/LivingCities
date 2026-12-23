@@ -1,0 +1,126 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "bn_bronze": "livingcities:block/furniture/bn_bronze",
+  "bn_jade": "livingcities:block/furniture/bn_jade",
+  "bn_sign": "livingcities:block/furniture/bn_sign",
+  "particle": "#bn_jade"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    3,
+    15
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bn_bronze",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "up": {
+     "texture": "#bn_bronze",
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#bn_bronze",
+     "uv": [
+      0,
+      3,
+      16,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#bn_bronze",
+     "uv": [
+      0,
+      3,
+      16,
+      13
+     ]
+    },
+    "west": {
+     "texture": "#bn_bronze",
+     "uv": [
+      15,
+      3,
+      16,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.25,
+    3.25,
+    14.5
+   ],
+   "to": [
+    16,
+    12.75,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bn_jade",
+     "uv": [
+      0.25,
+      1,
+      16,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#bn_jade",
+     "uv": [
+      0.25,
+      14.5,
+      16,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#bn_sign",
+     "uv": [
+      8.0,
+      0,
+      16.0,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "west": {
+     "texture": "#bn_jade",
+     "uv": [
+      14.5,
+      3.25,
+      15,
+      12.75
+     ]
+    }
+   }
+  }
+ ]
+}

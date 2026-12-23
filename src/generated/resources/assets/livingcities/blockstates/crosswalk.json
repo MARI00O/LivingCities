@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "livingcities:block/crosswalk",
+      "y": 90
+    },
+    "axis=z": {
+      "model": "livingcities:block/crosswalk"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/cup_station",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/cup_station"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/cup_station",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/cup_station",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "dv_amber": "livingcities:block/furniture/dv_amber",
+  "dv_badge": "livingcities:block/furniture/dv_badge",
+  "dv_navy": "livingcities:block/furniture/dv_navy",
+  "dv_pivot": "livingcities:block/furniture/dv_pivot",
+  "dv_sea": "livingcities:block/furniture/dv_sea",
+  "dv_steel": "livingcities:block/furniture/dv_steel",
+  "dv_stripe": "livingcities:block/furniture/dv_stripe",
+  "particle": "#dv_sea"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    12,
+    6.5
+   ],
+   "to": [
+    4,
+    15,
+    9.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_amber",
+     "uv": [
+      0,
+      6.5,
+      4,
+      9.5
+     ]
+    },
+    "up": {
+     "texture": "#dv_amber",
+     "uv": [
+      0,
+      6.5,
+      4,
+      9.5
+     ]
+    },
+    "north": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    12,
+    6.5
+   ],
+   "to": [
+    16,
+    15,
+    9.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_amber",
+     "uv": [
+      12,
+      6.5,
+      16,
+      9.5
+     ]
+    },
+    "up": {
+     "texture": "#dv_amber",
+     "uv": [
+      12,
+      6.5,
+      16,
+      9.5
+     ]
+    },
+    "north": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dv_stripe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    11.5,
+    6.25
+   ],
+   "to": [
+    12,
+    15.5,
+    9.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_navy",
+     "uv": [
+      4,
+      6.25,
+      12,
+      9.75
+     ]
+    },
+    "up": {
+     "texture": "#dv_navy",
+     "uv": [
+      4,
+      6.25,
+      12,
+      9.75
+     ]
+    },
+    "north": {
+     "texture": "#dv_badge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_navy",
+     "uv": [
+      4,
+      0.5,
+      12,
+      4.5
+     ]
+    },
+    "west": {
+     "texture": "#dv_navy",
+     "uv": [
+      6.25,
+      0.5,
+      9.75,
+      4.5
+     ]
+    },
+    "east": {
+     "texture": "#dv_navy",
+     "uv": [
+      6.25,
+      0.5,
+      9.75,
+      4.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.125,
+    10,
+    6.875
+   ],
+   "to": [
+    1.875,
+    12,
+    9.125
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_steel",
+     "uv": [
+      0.125,
+      6.875,
+      1.875,
+      9.125
+     ]
+    },
+    "north": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    14.125,
+    10,
+    6.875
+   ],
+   "to": [
+    15.875,
+    12,
+    9.125
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_steel",
+     "uv": [
+      14.125,
+      6.875,
+      15.875,
+      9.125
+     ]
+    },
+    "north": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dv_pivot",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ]
+}

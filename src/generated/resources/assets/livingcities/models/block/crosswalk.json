@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "livingcities:block/asphalt",
+    "side": "livingcities:block/asphalt",
+    "top": "livingcities:block/crosswalk"
+  }
+}

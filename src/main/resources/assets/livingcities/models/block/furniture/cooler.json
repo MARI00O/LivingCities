@@ -1,0 +1,353 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "chrome": "livingcities:block/furniture/chrome",
+  "finish": "livingcities:block/furniture/finish_white",
+  "porcelain": "livingcities:block/furniture/porcelain",
+  "particle": "#finish"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    4
+   ],
+   "to": [
+    14,
+    8,
+    12
+   ],
+   "faces": {
+    "down": {
+     "texture": "#finish",
+     "uv": [
+      2,
+      4,
+      14,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#finish",
+     "uv": [
+      2,
+      4,
+      14,
+      12
+     ]
+    },
+    "north": {
+     "texture": "#finish",
+     "uv": [
+      2,
+      8,
+      14,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#finish",
+     "uv": [
+      2,
+      8,
+      14,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#finish",
+     "uv": [
+      4,
+      8,
+      12,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#finish",
+     "uv": [
+      4,
+      8,
+      12,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1.75,
+    8,
+    3.75
+   ],
+   "to": [
+    14.25,
+    10,
+    12.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#porcelain",
+     "uv": [
+      1.75,
+      3.75,
+      14.25,
+      12.25
+     ]
+    },
+    "up": {
+     "texture": "#porcelain",
+     "uv": [
+      1.75,
+      3.75,
+      14.25,
+      12.25
+     ]
+    },
+    "north": {
+     "texture": "#porcelain",
+     "uv": [
+      1.75,
+      6,
+      14.25,
+      8
+     ]
+    },
+    "south": {
+     "texture": "#porcelain",
+     "uv": [
+      1.75,
+      6,
+      14.25,
+      8
+     ]
+    },
+    "west": {
+     "texture": "#porcelain",
+     "uv": [
+      3.75,
+      6,
+      12.25,
+      8
+     ]
+    },
+    "east": {
+     "texture": "#porcelain",
+     "uv": [
+      3.75,
+      6,
+      12.25,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    10,
+    7.5
+   ],
+   "to": [
+    5,
+    11,
+    8.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      7.5,
+      5,
+      8.5
+     ]
+    },
+    "up": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      7.5,
+      5,
+      8.5
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      11,
+      5,
+      12,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      5,
+      5,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      5,
+      8.5,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      5,
+      8.5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    10,
+    7.5
+   ],
+   "to": [
+    12,
+    11,
+    8.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      11,
+      7.5,
+      12,
+      8.5
+     ]
+    },
+    "up": {
+     "texture": "#chrome",
+     "uv": [
+      11,
+      7.5,
+      12,
+      8.5
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      5,
+      5,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      11,
+      5,
+      12,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      5,
+      8.5,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      5,
+      8.5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    11,
+    7.5
+   ],
+   "to": [
+    12,
+    11.5,
+    8.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      7.5,
+      12,
+      8.5
+     ]
+    },
+    "up": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      7.5,
+      12,
+      8.5
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      4.5,
+      12,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      4,
+      4.5,
+      12,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      4.5,
+      8.5,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      4.5,
+      8.5,
+      5
+     ]
+    }
+   }
+  }
+ ]
+}

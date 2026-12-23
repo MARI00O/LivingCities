@@ -1,0 +1,96 @@
+{
+  "variants": {
+    "facing=east,half=lower": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower",
+        "weight": 3,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower_mixed",
+        "weight": 2,
+        "y": 90
+      }
+    ],
+    "facing=east,half=upper": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper",
+        "weight": 3,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper_mixed",
+        "weight": 2,
+        "y": 90
+      }
+    ],
+    "facing=north,half=lower": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower",
+        "weight": 3
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower_mixed",
+        "weight": 2
+      }
+    ],
+    "facing=north,half=upper": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper",
+        "weight": 3
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper_mixed",
+        "weight": 2
+      }
+    ],
+    "facing=south,half=lower": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower",
+        "weight": 3,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower_mixed",
+        "weight": 2,
+        "y": 180
+      }
+    ],
+    "facing=south,half=upper": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper",
+        "weight": 3,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper_mixed",
+        "weight": 2,
+        "y": 180
+      }
+    ],
+    "facing=west,half=lower": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower",
+        "weight": 3,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_lower_mixed",
+        "weight": 2,
+        "y": 270
+      }
+    ],
+    "facing=west,half=upper": [
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper",
+        "weight": 3,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/furniture/cargo_rack_upper_mixed",
+        "weight": 2,
+        "y": 270
+      }
+    ]
+  }
+}

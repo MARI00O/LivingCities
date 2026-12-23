@@ -1,0 +1,371 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "sign": "livingcities:block/bus_stop_sign",
+    "particle": "livingcities:block/bus_stop_sign"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        215,
+        0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        1,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "south": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "east": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "west": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "up": {
+          "texture": "#sign",
+          "uv": [
+            1.5,
+            8.0,
+            3.5,
+            10.0
+          ]
+        },
+        "down": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        1,
+        6.5
+      ],
+      "to": [
+        9.5,
+        2.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sign",
+          "uv": [
+            1.0,
+            8.5,
+            2.5,
+            10.0
+          ]
+        },
+        "south": {
+          "texture": "#sign",
+          "uv": [
+            1.0,
+            8.5,
+            2.5,
+            10.0
+          ]
+        },
+        "east": {
+          "texture": "#sign",
+          "uv": [
+            1.0,
+            8.5,
+            2.5,
+            10.0
+          ]
+        },
+        "west": {
+          "texture": "#sign",
+          "uv": [
+            1.0,
+            8.5,
+            2.5,
+            10.0
+          ]
+        },
+        "up": {
+          "texture": "#sign",
+          "uv": [
+            2.0,
+            8.0,
+            3.5,
+            9.0
+          ]
+        },
+        "down": {
+          "texture": "#sign",
+          "uv": [
+            1.0,
+            8.5,
+            2.5,
+            10.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2.5,
+        7
+      ],
+      "to": [
+        9,
+        8,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#sign",
+          "uv": [
+            8.0,
+            10.0,
+            11.0,
+            12.0
+          ],
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        6.25,
+        8,
+        6.75
+      ],
+      "to": [
+        9.75,
+        9,
+        9.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "south": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "east": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "west": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "up": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        },
+        "down": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        9,
+        7.5
+      ],
+      "to": [
+        14,
+        16,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            7.0
+          ]
+        },
+        "south": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            7.0
+          ]
+        },
+        "east": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.5,
+            3.5,
+            9.5
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.5,
+            3.5,
+            9.5
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            6.0,
+            9.0
+          ]
+        },
+        "down": {
+          "texture": "#sign",
+          "uv": [
+            0.0,
+            8.0,
+            6.0,
+            9.0
+          ]
+        }
+      }
+    }
+  ]
+}

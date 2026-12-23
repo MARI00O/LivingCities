@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/wardrobe_item",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_white"
+  }
+}

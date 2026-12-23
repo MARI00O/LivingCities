@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/dressing_mirror_item",
+  "textures": {
+    "wood": "livingcities:block/furniture/at_wood_cherry"
+  }
+}

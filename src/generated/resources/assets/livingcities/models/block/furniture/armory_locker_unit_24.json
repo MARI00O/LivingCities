@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/armory_locker_upper",
+  "textures": {
+    "lcw_plate": "livingcities:block/furniture/lcw_unit_24"
+  }
+}

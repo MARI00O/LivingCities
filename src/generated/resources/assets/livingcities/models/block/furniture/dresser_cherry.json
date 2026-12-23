@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/dresser",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_cherry"
+  }
+}

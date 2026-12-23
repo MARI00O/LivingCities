@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/curtains_open",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_blue"
+  }
+}

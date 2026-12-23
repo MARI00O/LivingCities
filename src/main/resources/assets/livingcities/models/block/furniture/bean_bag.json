@@ -1,0 +1,283 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "fabric": "livingcities:block/furniture/fabric_beige",
+  "particle": "#fabric"
+ },
+ "elements": [
+  {
+   "from": [
+    1.5,
+    0,
+    1.5
+   ],
+   "to": [
+    14.5,
+    4,
+    14.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      1.5,
+      14.5,
+      14.5
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      1.5,
+      14.5,
+      14.5
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      12,
+      14.5,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      12,
+      14.5,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      12,
+      14.5,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      12,
+      14.5,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    4,
+    2.5
+   ],
+   "to": [
+    13.5,
+    5.5,
+    9
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      2.5,
+      7,
+      13.5,
+      13.5
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      2.5,
+      2.5,
+      13.5,
+      9
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      2.5,
+      10.5,
+      13.5,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      2.5,
+      10.5,
+      13.5,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      2.5,
+      10.5,
+      9,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      7,
+      10.5,
+      13.5,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    4,
+    9
+   ],
+   "to": [
+    14,
+    11,
+    14.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      1.5,
+      14,
+      7
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      9,
+      14,
+      14.5
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      5,
+      14,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      5,
+      14,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      9,
+      5,
+      14.5,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      1.5,
+      5,
+      7,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    11,
+    10
+   ],
+   "to": [
+    13,
+    12.5,
+    14
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fabric",
+     "uv": [
+      3,
+      2,
+      13,
+      6
+     ]
+    },
+    "up": {
+     "texture": "#fabric",
+     "uv": [
+      3,
+      10,
+      13,
+      14
+     ]
+    },
+    "north": {
+     "texture": "#fabric",
+     "uv": [
+      3,
+      3.5,
+      13,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#fabric",
+     "uv": [
+      3,
+      3.5,
+      13,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#fabric",
+     "uv": [
+      10,
+      3.5,
+      14,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#fabric",
+     "uv": [
+      2,
+      3.5,
+      6,
+      5
+     ]
+    }
+   }
+  }
+ ]
+}

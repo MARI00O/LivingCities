@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/crate",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_spruce"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/cubicle_partition",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_gray"
+  }
+}

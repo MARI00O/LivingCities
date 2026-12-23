@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.fix_bench.description"
+  },
+  "objective": {
+    "type": "fix",
+    "items": [
+      {
+        "count": 4,
+        "ingredient": {
+          "tag": "minecraft:planks"
+        }
+      },
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "minecraft:iron_nugget"
+        }
+      }
+    ],
+    "target": "bench"
+  },
+  "reward": {
+    "friendship": 6,
+    "money": 3000,
+    "reputation": 8
+  },
+  "title": {
+    "translate": "quest.livingcities.fix_bench.title"
+  }
+}

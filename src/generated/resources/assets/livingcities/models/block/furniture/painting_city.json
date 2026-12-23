@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/painting",
+  "textures": {
+    "art": "livingcities:block/furniture/painting_city"
+  }
+}

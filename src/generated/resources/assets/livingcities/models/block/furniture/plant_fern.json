@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/plant",
+  "textures": {
+    "plant": "livingcities:block/furniture/plant_fern"
+  }
+}

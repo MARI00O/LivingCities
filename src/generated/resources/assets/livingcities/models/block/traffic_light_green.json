@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/traffic_light",
+  "textures": {
+    "front": "livingcities:block/traffic_light_green"
+  }
+}

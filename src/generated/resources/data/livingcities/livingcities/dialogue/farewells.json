@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.default.0",
+        "dialogue.livingcities.farewell.default.1",
+        "dialogue.livingcities.farewell.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "friend"
+        }
+      ],
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.friend.0",
+        "dialogue.livingcities.farewell.friend.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "partner"
+        }
+      ],
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.partner.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "hour",
+          "from": 21.0,
+          "to": 5.0
+        }
+      ],
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.night.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        },
+        {
+          "type": "relationship",
+          "max": "acquaintance"
+        }
+      ],
+      "context": "farewell",
+      "lines": [
+        "dialogue.livingcities.farewell.grumpy.0"
+      ],
+      "weight": 2.0
+    }
+  ]
+}

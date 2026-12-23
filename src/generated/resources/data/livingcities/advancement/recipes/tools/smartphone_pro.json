@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_smartphone_plus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "livingcities:smartphone_plus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "livingcities:smartphone_pro"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_smartphone_plus"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "livingcities:smartphone_pro"
+    ]
+  }
+}

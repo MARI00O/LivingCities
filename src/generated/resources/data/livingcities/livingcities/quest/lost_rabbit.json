@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "child"
+      ]
+    }
+  ],
+  "cooldown_days": 4,
+  "description": {
+    "translate": "quest.livingcities.lost_rabbit.description"
+  },
+  "objective": {
+    "type": "lost_pet",
+    "entity": "minecraft:rabbit",
+    "pet_name": {
+      "translate": "quest.livingcities.pet.rabbit"
+    }
+  },
+  "reward": {
+    "friendship": 15,
+    "items": [
+      {
+        "count": 3,
+        "id": "minecraft:carrot"
+      }
+    ],
+    "money": 1000,
+    "reputation": 5
+  },
+  "title": {
+    "translate": "quest.livingcities.lost_rabbit.title"
+  },
+  "weight": 2.0
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/bus_stop_sign",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/bus_stop_sign"
+    },
+    "facing=south": {
+      "model": "livingcities:block/bus_stop_sign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/bus_stop_sign",
+      "y": 270
+    }
+  }
+}

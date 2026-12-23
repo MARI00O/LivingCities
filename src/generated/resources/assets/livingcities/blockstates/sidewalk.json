@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "livingcities:block/sidewalk"
+      },
+      {
+        "model": "livingcities:block/sidewalk_alt"
+      },
+      {
+        "model": "livingcities:block/sidewalk_light"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/kitchen_counter",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_cherry"
+  }
+}

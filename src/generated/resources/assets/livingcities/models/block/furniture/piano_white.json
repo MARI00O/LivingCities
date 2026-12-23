@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/piano",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_white"
+  }
+}

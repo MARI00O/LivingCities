@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/shoe_rack",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_birch"
+  }
+}

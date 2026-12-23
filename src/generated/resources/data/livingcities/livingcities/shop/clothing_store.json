@@ -1,0 +1,312 @@
+{
+  "name": {
+    "translate": "shop.livingcities.clothing_store"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:leather_helmet"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 600
+    },
+    {
+      "buy_price_cents": 4000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:leather_chestplate"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 900
+    },
+    {
+      "buy_price_cents": 3500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:leather_leggings"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 800
+    },
+    {
+      "buy_price_cents": 2200,
+      "item": {
+        "count": 1,
+        "id": "minecraft:leather_boots"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 500
+    },
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 4,
+        "id": "minecraft:white_wool"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 120
+    },
+    {
+      "buy_price_cents": 700,
+      "item": {
+        "count": 4,
+        "id": "minecraft:black_wool"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 700,
+      "item": {
+        "count": 4,
+        "id": "minecraft:red_wool"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 700,
+      "item": {
+        "count": 4,
+        "id": "minecraft:blue_wool"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 400,
+      "item": {
+        "count": 4,
+        "id": "minecraft:white_carpet"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:leather"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 200
+    },
+    {
+      "buy_price_cents": 300,
+      "item": {
+        "count": 4,
+        "id": "minecraft:string"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 100
+    },
+    {
+      "buy_price_cents": 25000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:engagement_ring"
+      },
+      "max_stock": 2,
+      "restock_amount": 1
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_case_black"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_case_white"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_case_red"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_case_blue"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 1800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_case_pink"
+      },
+      "max_stock": 2,
+      "restock_amount": 1
+    },
+    {
+      "buy_price_cents": 6400,
+      "item": {
+        "count": 1,
+        "id": "livingcities:camel_trench"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 4200,
+      "item": {
+        "count": 1,
+        "id": "livingcities:indigo_denim"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 2800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:breton_knit"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 7100,
+      "item": {
+        "count": 1,
+        "id": "livingcities:oxblood_coat"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 4800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:olive_field"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 2600,
+      "item": {
+        "count": 1,
+        "id": "livingcities:flannel_shirt"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3300,
+      "item": {
+        "count": 1,
+        "id": "livingcities:navy_hoodie"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:cream_cable"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 6800,
+      "item": {
+        "count": 1,
+        "id": "livingcities:leather_bomber"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 5900,
+      "item": {
+        "count": 1,
+        "id": "livingcities:ochre_parka"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:sky_shirt"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 5600,
+      "item": {
+        "count": 1,
+        "id": "livingcities:graphite_blazer"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3200,
+      "item": {
+        "count": 1,
+        "id": "livingcities:dark_jeans"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3000,
+      "item": {
+        "count": 1,
+        "id": "livingcities:sand_chinos"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3700,
+      "item": {
+        "count": 1,
+        "id": "livingcities:green_cargo"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 3900,
+      "item": {
+        "count": 1,
+        "id": "livingcities:charcoal_pants"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    }
+  ],
+  "restock_interval_ticks": 48000
+}

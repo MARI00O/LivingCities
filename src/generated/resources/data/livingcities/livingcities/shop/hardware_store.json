@@ -1,0 +1,119 @@
+{
+  "name": {
+    "translate": "shop.livingcities.hardware_store"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 300,
+      "item": {
+        "count": 8,
+        "id": "minecraft:torch"
+      },
+      "max_stock": 32,
+      "restock_amount": 16
+    },
+    {
+      "buy_price_cents": 1500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:lantern"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 800,
+      "item": {
+        "count": 16,
+        "id": "minecraft:oak_planks"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 200
+    },
+    {
+      "buy_price_cents": 1200,
+      "item": {
+        "count": 16,
+        "id": "minecraft:stone_bricks"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 1000,
+      "item": {
+        "count": 8,
+        "id": "minecraft:glass"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 4,
+        "id": "minecraft:ladder"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 400,
+      "item": {
+        "count": 1,
+        "id": "minecraft:coal"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 150
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:iron_ingot"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 1200
+    },
+    {
+      "buy_price_cents": 4000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:bucket"
+      },
+      "max_stock": 8,
+      "restock_amount": 4,
+      "sell_price_cents": 1000
+    },
+    {
+      "buy_price_cents": 4500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:shears"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 11000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:iron_axe"
+      },
+      "max_stock": 4,
+      "restock_amount": 1
+    },
+    {
+      "buy_price_cents": 12000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:iron_pickaxe"
+      },
+      "max_stock": 4,
+      "restock_amount": 1
+    }
+  ]
+}

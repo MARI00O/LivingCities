@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,shape=left": {
+      "model": "livingcities:block/furniture/sofa_pink_left",
+      "y": 90
+    },
+    "facing=east,shape=middle": {
+      "model": "livingcities:block/furniture/sofa_pink_middle",
+      "y": 90
+    },
+    "facing=east,shape=right": {
+      "model": "livingcities:block/furniture/sofa_pink_right",
+      "y": 90
+    },
+    "facing=east,shape=single": {
+      "model": "livingcities:block/furniture/sofa_pink_single",
+      "y": 90
+    },
+    "facing=north,shape=left": {
+      "model": "livingcities:block/furniture/sofa_pink_left"
+    },
+    "facing=north,shape=middle": {
+      "model": "livingcities:block/furniture/sofa_pink_middle"
+    },
+    "facing=north,shape=right": {
+      "model": "livingcities:block/furniture/sofa_pink_right"
+    },
+    "facing=north,shape=single": {
+      "model": "livingcities:block/furniture/sofa_pink_single"
+    },
+    "facing=south,shape=left": {
+      "model": "livingcities:block/furniture/sofa_pink_left",
+      "y": 180
+    },
+    "facing=south,shape=middle": {
+      "model": "livingcities:block/furniture/sofa_pink_middle",
+      "y": 180
+    },
+    "facing=south,shape=right": {
+      "model": "livingcities:block/furniture/sofa_pink_right",
+      "y": 180
+    },
+    "facing=south,shape=single": {
+      "model": "livingcities:block/furniture/sofa_pink_single",
+      "y": 180
+    },
+    "facing=west,shape=left": {
+      "model": "livingcities:block/furniture/sofa_pink_left",
+      "y": 270
+    },
+    "facing=west,shape=middle": {
+      "model": "livingcities:block/furniture/sofa_pink_middle",
+      "y": 270
+    },
+    "facing=west,shape=right": {
+      "model": "livingcities:block/furniture/sofa_pink_right",
+      "y": 270
+    },
+    "facing=west,shape=single": {
+      "model": "livingcities:block/furniture/sofa_pink_single",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/picnic_table_head",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_birch"
+  }
+}

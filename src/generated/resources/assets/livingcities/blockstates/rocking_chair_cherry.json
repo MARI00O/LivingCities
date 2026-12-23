@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/rocking_chair_cherry",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/rocking_chair_cherry"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/rocking_chair_cherry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/rocking_chair_cherry",
+      "y": 270
+    }
+  }
+}

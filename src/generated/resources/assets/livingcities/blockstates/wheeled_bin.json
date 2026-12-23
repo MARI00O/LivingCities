@@ -1,0 +1,187 @@
+{
+  "variants": {
+    "facing=east,fill=0": [
+      {
+        "model": "livingcities:block/trash_bin_empty",
+        "weight": 3,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_blue",
+        "weight": 2,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_amber",
+        "y": 90
+      }
+    ],
+    "facing=east,fill=1": [
+      {
+        "model": "livingcities:block/trash_bin_half",
+        "weight": 3,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_blue",
+        "weight": 2,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_amber",
+        "y": 90
+      }
+    ],
+    "facing=east,fill=2": [
+      {
+        "model": "livingcities:block/trash_bin",
+        "weight": 3,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_blue",
+        "weight": 2,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/trash_bin_amber",
+        "y": 90
+      }
+    ],
+    "facing=north,fill=0": [
+      {
+        "model": "livingcities:block/trash_bin_empty",
+        "weight": 3
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_blue",
+        "weight": 2
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_amber"
+      }
+    ],
+    "facing=north,fill=1": [
+      {
+        "model": "livingcities:block/trash_bin_half",
+        "weight": 3
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_blue",
+        "weight": 2
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_amber"
+      }
+    ],
+    "facing=north,fill=2": [
+      {
+        "model": "livingcities:block/trash_bin",
+        "weight": 3
+      },
+      {
+        "model": "livingcities:block/trash_bin_blue",
+        "weight": 2
+      },
+      {
+        "model": "livingcities:block/trash_bin_amber"
+      }
+    ],
+    "facing=south,fill=0": [
+      {
+        "model": "livingcities:block/trash_bin_empty",
+        "weight": 3,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_blue",
+        "weight": 2,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_amber",
+        "y": 180
+      }
+    ],
+    "facing=south,fill=1": [
+      {
+        "model": "livingcities:block/trash_bin_half",
+        "weight": 3,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_blue",
+        "weight": 2,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_amber",
+        "y": 180
+      }
+    ],
+    "facing=south,fill=2": [
+      {
+        "model": "livingcities:block/trash_bin",
+        "weight": 3,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_blue",
+        "weight": 2,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/trash_bin_amber",
+        "y": 180
+      }
+    ],
+    "facing=west,fill=0": [
+      {
+        "model": "livingcities:block/trash_bin_empty",
+        "weight": 3,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_blue",
+        "weight": 2,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_empty_amber",
+        "y": 270
+      }
+    ],
+    "facing=west,fill=1": [
+      {
+        "model": "livingcities:block/trash_bin_half",
+        "weight": 3,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_blue",
+        "weight": 2,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_half_amber",
+        "y": 270
+      }
+    ],
+    "facing=west,fill=2": [
+      {
+        "model": "livingcities:block/trash_bin",
+        "weight": 3,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_blue",
+        "weight": 2,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/trash_bin_amber",
+        "y": 270
+      }
+    ]
+  }
+}

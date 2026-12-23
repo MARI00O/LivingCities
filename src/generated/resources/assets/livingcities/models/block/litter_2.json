@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/carpet",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "livingcities:block/litter_2",
+    "wool": "livingcities:block/litter_2"
+  }
+}

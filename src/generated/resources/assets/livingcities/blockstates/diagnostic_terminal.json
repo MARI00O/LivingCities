@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/diagnostic_terminal",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/diagnostic_terminal"
+    },
+    "facing=south": {
+      "model": "livingcities:block/diagnostic_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/diagnostic_terminal",
+      "y": 270
+    }
+  }
+}

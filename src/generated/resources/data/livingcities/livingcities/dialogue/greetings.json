@@ -1,0 +1,309 @@
+{
+  "entries": [
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "stranger"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.stranger.0",
+        "dialogue.livingcities.greeting.stranger.1",
+        "dialogue.livingcities.greeting.stranger.2",
+        "dialogue.livingcities.greeting.stranger.3"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "acquaintance",
+          "min": "acquaintance"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.acquaintance.0",
+        "dialogue.livingcities.greeting.acquaintance.1",
+        "dialogue.livingcities.greeting.acquaintance.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "friend",
+          "min": "friend"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.friend.0",
+        "dialogue.livingcities.greeting.friend.1",
+        "dialogue.livingcities.greeting.friend.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "close_friend",
+          "min": "close_friend"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.close_friend.0",
+        "dialogue.livingcities.greeting.close_friend.1",
+        "dialogue.livingcities.greeting.close_friend.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "partner"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.partner.0",
+        "dialogue.livingcities.greeting.partner.1",
+        "dialogue.livingcities.greeting.partner.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.child.0",
+        "dialogue.livingcities.greeting.child.1",
+        "dialogue.livingcities.greeting.child.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.elder.0",
+        "dialogue.livingcities.greeting.elder.1",
+        "dialogue.livingcities.greeting.elder.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        },
+        {
+          "type": "relationship",
+          "max": "acquaintance"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.grumpy.0",
+        "dialogue.livingcities.greeting.grumpy.1",
+        "dialogue.livingcities.greeting.grumpy.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "shy"
+          ]
+        },
+        {
+          "type": "relationship",
+          "max": "acquaintance"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.shy.0",
+        "dialogue.livingcities.greeting.shy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "cheerful",
+            "friendly"
+          ]
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.cheerful.0",
+        "dialogue.livingcities.greeting.cheerful.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "mood",
+          "max": 25
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.bad_mood.0",
+        "dialogue.livingcities.greeting.bad_mood.1",
+        "dialogue.livingcities.greeting.bad_mood.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "mood",
+          "min": 80
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.great_mood.0",
+        "dialogue.livingcities.greeting.great_mood.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "hour",
+          "from": 5.0,
+          "to": 10.0
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.morning.0",
+        "dialogue.livingcities.greeting.morning.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "hour",
+          "from": 18.0,
+          "to": 23.0
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.evening.0",
+        "dialogue.livingcities.greeting.evening.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "raining"
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.rain.0",
+        "dialogue.livingcities.greeting.rain.1"
+      ],
+      "weight": 1.5
+    },
+    {
+      "conditions": [
+        {
+          "type": "occupation",
+          "occupations": [
+            "police"
+          ]
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.police.0",
+        "dialogue.livingcities.greeting.police.1"
+      ],
+      "weight": 4.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "occupation",
+          "occupations": [
+            "shopkeeper"
+          ]
+        },
+        {
+          "type": "activity",
+          "activities": [
+            "working"
+          ]
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.shopkeeper.0",
+        "dialogue.livingcities.greeting.shopkeeper.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "reputation",
+          "max": -50
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.bad_reputation.0",
+        "dialogue.livingcities.greeting.bad_reputation.1"
+      ],
+      "weight": 4.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "reputation",
+          "min": 200
+        }
+      ],
+      "context": "greeting",
+      "lines": [
+        "dialogue.livingcities.greeting.good_reputation.0",
+        "dialogue.livingcities.greeting.good_reputation.1"
+      ],
+      "weight": 3.0
+    }
+  ]
+}

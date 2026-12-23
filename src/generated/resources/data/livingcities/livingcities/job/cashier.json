@@ -1,0 +1,195 @@
+{
+  "description": {
+    "translate": "job.livingcities.cashier.description"
+  },
+  "employers": [
+    "shopkeeper"
+  ],
+  "icon": "minecraft:gold_nugget",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.cashier.q0.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.cashier.q0.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.cashier.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.cashier.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.cashier.q1.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.cashier.q1.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.cashier.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.cashier.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.cashier.level.0"
+      },
+      "wage": 1200
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.cashier.level.1"
+      },
+      "wage": 1500,
+      "xp": 60
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.cashier.level.2"
+      },
+      "wage": 1900,
+      "xp": 180
+    },
+    {
+      "shifts": 16,
+      "title": {
+        "translate": "job.livingcities.cashier.level.3"
+      },
+      "wage": 2400,
+      "xp": 400
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.cashier.name"
+  },
+  "pass_score": 3,
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "end": 16,
+    "start": 8
+  },
+  "task": {
+    "type": "register",
+    "pay": 150,
+    "size": 3,
+    "xp": 2
+  },
+  "workplaces": [
+    "shop",
+    "cafe",
+    "gas_station"
+  ]
+}

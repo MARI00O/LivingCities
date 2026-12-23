@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/tall_bookcase_lower",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_dark_oak"
+  }
+}

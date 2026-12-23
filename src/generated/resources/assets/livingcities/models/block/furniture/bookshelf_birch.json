@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/bookshelf",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_birch"
+  }
+}

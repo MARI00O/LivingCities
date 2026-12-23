@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/ceiling_fan_on",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_spruce"
+  }
+}

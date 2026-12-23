@@ -1,0 +1,19 @@
+{
+  "description": {
+    "translate": "quest.livingcities.deliver_letter.description"
+  },
+  "objective": {
+    "type": "delivery",
+    "item_name": {
+      "translate": "quest.livingcities.item.letter"
+    }
+  },
+  "reward": {
+    "friendship": 5,
+    "money": 1500,
+    "reputation": 3
+  },
+  "title": {
+    "translate": "quest.livingcities.deliver_letter.title"
+  }
+}

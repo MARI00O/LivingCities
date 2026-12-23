@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 4,
+  "description": {
+    "translate": "quest.livingcities.lost_cat.description"
+  },
+  "objective": {
+    "type": "lost_pet",
+    "entity": "minecraft:cat",
+    "pet_name": {
+      "translate": "quest.livingcities.pet.cat"
+    }
+  },
+  "reward": {
+    "friendship": 10,
+    "money": 3500,
+    "reputation": 6
+  },
+  "title": {
+    "translate": "quest.livingcities.lost_cat.title"
+  }
+}

@@ -1,0 +1,458 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "bistro_cocoa": "livingcities:block/furniture/bistro_cocoa",
+  "brass": "livingcities:block/furniture/brass",
+  "chalk_cafe": "livingcities:block/furniture/chalk_cafe",
+  "walnut": "livingcities:block/furniture/cabinet_spruce",
+  "particle": "#walnut"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0.5,
+    15.25
+   ],
+   "to": [
+    15.5,
+    15.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      0,
+      15.5,
+      0.75
+     ]
+    },
+    "up": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      15.25,
+      15.5,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      15.5
+     ]
+    },
+    "south": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      15.5
+     ]
+    },
+    "west": {
+     "texture": "#walnut",
+     "uv": [
+      15.25,
+      0.5,
+      16,
+      15.5
+     ]
+    },
+    "east": {
+     "texture": "#walnut",
+     "uv": [
+      0,
+      0.5,
+      0.75,
+      15.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1.25,
+    1.25,
+    14.875
+   ],
+   "to": [
+    14.75,
+    14.75,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#bistro_cocoa",
+     "uv": [
+      1.25,
+      0.75,
+      14.75,
+      1.125
+     ]
+    },
+    "up": {
+     "texture": "#bistro_cocoa",
+     "uv": [
+      1.25,
+      14.875,
+      14.75,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#chalk_cafe",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bistro_cocoa",
+     "uv": [
+      1.25,
+      1.25,
+      14.75,
+      14.75
+     ]
+    },
+    "west": {
+     "texture": "#bistro_cocoa",
+     "uv": [
+      14.875,
+      1.25,
+      15.25,
+      14.75
+     ]
+    },
+    "east": {
+     "texture": "#bistro_cocoa",
+     "uv": [
+      0.75,
+      1.25,
+      1.125,
+      14.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.5,
+    0.5,
+    14.5
+   ],
+   "to": [
+    15.5,
+    1.25,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      0.75,
+      15.5,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      14.5,
+      15.5,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      14.75,
+      15.5,
+      15.5
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      14.75,
+      15.5,
+      15.5
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      14.5,
+      14.75,
+      15.25,
+      15.5
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      0.75,
+      14.75,
+      1.5,
+      15.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.5,
+    14.75,
+    14.5
+   ],
+   "to": [
+    15.5,
+    15.5,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      0.75,
+      15.5,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      14.5,
+      15.5,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      1.25
+     ]
+    },
+    "south": {
+     "texture": "#brass",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      1.25
+     ]
+    },
+    "west": {
+     "texture": "#brass",
+     "uv": [
+      14.5,
+      0.5,
+      15.25,
+      1.25
+     ]
+    },
+    "east": {
+     "texture": "#brass",
+     "uv": [
+      0.75,
+      0.5,
+      1.5,
+      1.25
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.5,
+    1.25,
+    14.5
+   ],
+   "to": [
+    1.25,
+    14.75,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      0.75,
+      1.25,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      14.5,
+      1.25,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#walnut",
+     "uv": [
+      14.75,
+      1.25,
+      15.5,
+      14.75
+     ]
+    },
+    "south": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      1.25,
+      1.25,
+      14.75
+     ]
+    },
+    "west": {
+     "texture": "#walnut",
+     "uv": [
+      14.5,
+      1.25,
+      15.25,
+      14.75
+     ]
+    },
+    "east": {
+     "texture": "#walnut",
+     "uv": [
+      0.75,
+      1.25,
+      1.5,
+      14.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    14.75,
+    1.25,
+    14.5
+   ],
+   "to": [
+    15.5,
+    14.75,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#walnut",
+     "uv": [
+      14.75,
+      0.75,
+      15.5,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#walnut",
+     "uv": [
+      14.75,
+      14.5,
+      15.5,
+      15.25
+     ]
+    },
+    "north": {
+     "texture": "#walnut",
+     "uv": [
+      0.5,
+      1.25,
+      1.25,
+      14.75
+     ]
+    },
+    "south": {
+     "texture": "#walnut",
+     "uv": [
+      14.75,
+      1.25,
+      15.5,
+      14.75
+     ]
+    },
+    "west": {
+     "texture": "#walnut",
+     "uv": [
+      14.5,
+      1.25,
+      15.25,
+      14.75
+     ]
+    },
+    "east": {
+     "texture": "#walnut",
+     "uv": [
+      0.75,
+      1.25,
+      1.5,
+      14.75
+     ]
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.7,
+    0.7,
+    0.7
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    -6
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}

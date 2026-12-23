@@ -1,0 +1,207 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "black": "livingcities:block/furniture/finish_black",
+  "recycle": "livingcities:block/furniture/recycling_bin",
+  "particle": "#recycle"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    13,
+    13
+   ],
+   "faces": {
+    "down": {
+     "texture": "#black",
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ]
+    },
+    "north": {
+     "texture": "#recycle",
+     "uv": [
+      3,
+      3,
+      13,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#recycle",
+     "uv": [
+      3,
+      3,
+      13,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#recycle",
+     "uv": [
+      3,
+      3,
+      13,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#recycle",
+     "uv": [
+      3,
+      3,
+      13,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    13,
+    2.5
+   ],
+   "to": [
+    13.5,
+    14.5,
+    13.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      2.5,
+      13.5,
+      13.5
+     ]
+    },
+    "up": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      2.5,
+      13.5,
+      13.5
+     ]
+    },
+    "north": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      1.5,
+      13.5,
+      3
+     ]
+    },
+    "south": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      1.5,
+      13.5,
+      3
+     ]
+    },
+    "west": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      1.5,
+      13.5,
+      3
+     ]
+    },
+    "east": {
+     "texture": "#black",
+     "uv": [
+      2.5,
+      1.5,
+      13.5,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    14.5,
+    7.5
+   ],
+   "to": [
+    10,
+    15,
+    8.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#black",
+     "uv": [
+      6,
+      7.5,
+      10,
+      8.5
+     ]
+    },
+    "up": {
+     "texture": "#black",
+     "uv": [
+      6,
+      7.5,
+      10,
+      8.5
+     ]
+    },
+    "north": {
+     "texture": "#black",
+     "uv": [
+      6,
+      1,
+      10,
+      1.5
+     ]
+    },
+    "south": {
+     "texture": "#black",
+     "uv": [
+      6,
+      1,
+      10,
+      1.5
+     ]
+    },
+    "west": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      1,
+      8.5,
+      1.5
+     ]
+    },
+    "east": {
+     "texture": "#black",
+     "uv": [
+      7.5,
+      1,
+      8.5,
+      1.5
+     ]
+    }
+   }
+  }
+ ]
+}

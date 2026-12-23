@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,phone=0": {
+      "model": "livingcities:block/phone_charger",
+      "y": 90
+    },
+    "facing=east,phone=1": {
+      "model": "livingcities:block/phone_charger_lite",
+      "y": 90
+    },
+    "facing=east,phone=2": {
+      "model": "livingcities:block/phone_charger_plus",
+      "y": 90
+    },
+    "facing=east,phone=3": {
+      "model": "livingcities:block/phone_charger_pro",
+      "y": 90
+    },
+    "facing=north,phone=0": {
+      "model": "livingcities:block/phone_charger"
+    },
+    "facing=north,phone=1": {
+      "model": "livingcities:block/phone_charger_lite"
+    },
+    "facing=north,phone=2": {
+      "model": "livingcities:block/phone_charger_plus"
+    },
+    "facing=north,phone=3": {
+      "model": "livingcities:block/phone_charger_pro"
+    },
+    "facing=south,phone=0": {
+      "model": "livingcities:block/phone_charger",
+      "y": 180
+    },
+    "facing=south,phone=1": {
+      "model": "livingcities:block/phone_charger_lite",
+      "y": 180
+    },
+    "facing=south,phone=2": {
+      "model": "livingcities:block/phone_charger_plus",
+      "y": 180
+    },
+    "facing=south,phone=3": {
+      "model": "livingcities:block/phone_charger_pro",
+      "y": 180
+    },
+    "facing=west,phone=0": {
+      "model": "livingcities:block/phone_charger",
+      "y": 270
+    },
+    "facing=west,phone=1": {
+      "model": "livingcities:block/phone_charger_lite",
+      "y": 270
+    },
+    "facing=west,phone=2": {
+      "model": "livingcities:block/phone_charger_plus",
+      "y": 270
+    },
+    "facing=west,phone=3": {
+      "model": "livingcities:block/phone_charger_pro",
+      "y": 270
+    }
+  }
+}

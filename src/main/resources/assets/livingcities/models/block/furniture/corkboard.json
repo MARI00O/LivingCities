@@ -1,0 +1,184 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "cork": "livingcities:block/furniture/corkboard",
+  "wood": "livingcities:block/furniture/wood_oak",
+  "particle": "#cork"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    2,
+    15
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#wood",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "up": {
+     "texture": "#wood",
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#wood",
+     "uv": [
+      0,
+      1,
+      16,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#wood",
+     "uv": [
+      0,
+      1,
+      16,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#wood",
+     "uv": [
+      15,
+      1,
+      16,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#wood",
+     "uv": [
+      0,
+      1,
+      1,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.75,
+    2.75,
+    14.75
+   ],
+   "to": [
+    15.25,
+    14.25,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#cork",
+     "uv": [
+      0.75,
+      1,
+      15.25,
+      1.25
+     ]
+    },
+    "up": {
+     "texture": "#cork",
+     "uv": [
+      0.75,
+      14.75,
+      15.25,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#cork",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#cork",
+     "uv": [
+      0.75,
+      1.75,
+      15.25,
+      13.25
+     ]
+    },
+    "west": {
+     "texture": "#cork",
+     "uv": [
+      14.75,
+      1.75,
+      15,
+      13.25
+     ]
+    },
+    "east": {
+     "texture": "#cork",
+     "uv": [
+      1,
+      1.75,
+      1.25,
+      13.25
+     ]
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.7,
+    0.7,
+    0.7
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    -6
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}

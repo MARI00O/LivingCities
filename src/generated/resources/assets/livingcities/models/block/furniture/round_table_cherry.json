@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/round_table",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_cherry"
+  }
+}

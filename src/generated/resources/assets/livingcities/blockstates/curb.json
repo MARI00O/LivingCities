@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "facing=east": [
+      {
+        "model": "livingcities:block/curb",
+        "weight": 9,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/curb_drain",
+        "y": 90
+      }
+    ],
+    "facing=north": [
+      {
+        "model": "livingcities:block/curb",
+        "weight": 9
+      },
+      {
+        "model": "livingcities:block/curb_drain"
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "livingcities:block/curb",
+        "weight": 9,
+        "y": 180
+      },
+      {
+        "model": "livingcities:block/curb_drain",
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "livingcities:block/curb",
+        "weight": 9,
+        "y": 270
+      },
+      {
+        "model": "livingcities:block/curb_drain",
+        "y": 270
+      }
+    ]
+  }
+}

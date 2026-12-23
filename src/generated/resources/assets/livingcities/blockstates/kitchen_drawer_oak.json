@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/kitchen_drawer_oak",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/kitchen_drawer_oak"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/kitchen_drawer_oak",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/kitchen_drawer_oak",
+      "y": 270
+    }
+  }
+}

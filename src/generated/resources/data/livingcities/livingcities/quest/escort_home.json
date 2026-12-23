@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "child"
+      ]
+    },
+    {
+      "type": "has_home"
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.escort_home.description"
+  },
+  "objective": {
+    "type": "escort",
+    "destination": "home"
+  },
+  "reward": {
+    "friendship": 10,
+    "money": 2000,
+    "reputation": 6
+  },
+  "time_limit_days": 1,
+  "title": {
+    "translate": "quest.livingcities.escort_home.title"
+  },
+  "weight": 1.5
+}

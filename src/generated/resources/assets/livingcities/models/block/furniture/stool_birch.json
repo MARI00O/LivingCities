@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/stool",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_birch"
+  }
+}

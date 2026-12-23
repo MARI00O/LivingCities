@@ -1,0 +1,321 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "st_amber": "livingcities:block/furniture/st_amber",
+  "st_base": "livingcities:block/furniture/st_base",
+  "st_blue": "livingcities:block/furniture/st_blue",
+  "st_cap": "livingcities:block/furniture/st_cap",
+  "st_ink": "livingcities:block/furniture/st_ink",
+  "st_lens": "livingcities:block/furniture/st_lens",
+  "st_rubber": "livingcities:block/furniture/lc_mat_rubber",
+  "particle": "#st_amber"
+ },
+ "elements": [
+  {
+   "from": [
+    4.5,
+    0,
+    4.5
+   ],
+   "to": [
+    11.5,
+    0.625,
+    11.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      4.5,
+      11.5,
+      11.5
+     ]
+    },
+    "up": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      4.5,
+      11.5,
+      11.5
+     ]
+    },
+    "north": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      15.375,
+      11.5,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      15.375,
+      11.5,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      15.375,
+      11.5,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#st_rubber",
+     "uv": [
+      4.5,
+      15.375,
+      11.5,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    0.625,
+    5
+   ],
+   "to": [
+    11,
+    1.75,
+    11
+   ],
+   "faces": {
+    "up": {
+     "texture": "#st_blue",
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ]
+    },
+    "north": {
+     "texture": "#st_base",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#st_base",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#st_base",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#st_base",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.375,
+    1.75,
+    5.375
+   ],
+   "to": [
+    10.625,
+    2.125,
+    10.625
+   ],
+   "faces": {
+    "up": {
+     "texture": "#st_ink",
+     "uv": [
+      5.375,
+      5.375,
+      10.625,
+      10.625
+     ]
+    },
+    "north": {
+     "texture": "#st_ink",
+     "uv": [
+      5.375,
+      13.875,
+      10.625,
+      14.25
+     ]
+    },
+    "south": {
+     "texture": "#st_ink",
+     "uv": [
+      5.375,
+      13.875,
+      10.625,
+      14.25
+     ]
+    },
+    "west": {
+     "texture": "#st_ink",
+     "uv": [
+      5.375,
+      13.875,
+      10.625,
+      14.25
+     ]
+    },
+    "east": {
+     "texture": "#st_ink",
+     "uv": [
+      5.375,
+      13.875,
+      10.625,
+      14.25
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.625,
+    2.125,
+    5.625
+   ],
+   "to": [
+    10.375,
+    6,
+    10.375
+   ],
+   "faces": {
+    "up": {
+     "texture": "#st_amber",
+     "uv": [
+      5.625,
+      5.625,
+      10.375,
+      10.375
+     ]
+    },
+    "north": {
+     "texture": "#st_lens",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#st_lens",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#st_lens",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#st_lens",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    6,
+    6
+   ],
+   "to": [
+    10,
+    6.5,
+    10
+   ],
+   "faces": {
+    "up": {
+     "texture": "#st_cap",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#st_amber",
+     "uv": [
+      6,
+      9.5,
+      10,
+      10
+     ]
+    },
+    "south": {
+     "texture": "#st_amber",
+     "uv": [
+      6,
+      9.5,
+      10,
+      10
+     ]
+    },
+    "west": {
+     "texture": "#st_amber",
+     "uv": [
+      6,
+      9.5,
+      10,
+      10
+     ]
+    },
+    "east": {
+     "texture": "#st_amber",
+     "uv": [
+      6,
+      9.5,
+      10,
+      10
+     ]
+    }
+   }
+  }
+ ]
+}

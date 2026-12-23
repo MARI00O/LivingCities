@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.escort_shop.description"
+  },
+  "objective": {
+    "type": "escort",
+    "destination": "shop"
+  },
+  "reward": {
+    "friendship": 10,
+    "money": 3000,
+    "reputation": 8
+  },
+  "time_limit_days": 1,
+  "title": {
+    "translate": "quest.livingcities.escort_shop.title"
+  },
+  "weight": 1.5
+}

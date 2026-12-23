@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/lab_glassware",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/lab_glassware"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/lab_glassware",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/lab_glassware",
+      "y": 270
+    }
+  }
+}

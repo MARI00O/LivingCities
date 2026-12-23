@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "child"
+      ]
+    }
+  ],
+  "description": {
+    "translate": "quest.livingcities.fetch_cookies.description"
+  },
+  "objective": {
+    "type": "fetch",
+    "items": {
+      "count": 4,
+      "ingredient": {
+        "item": "minecraft:cookie"
+      }
+    }
+  },
+  "reward": {
+    "friendship": 12,
+    "items": [
+      {
+        "count": 1,
+        "id": "minecraft:poppy"
+      }
+    ],
+    "money": 500,
+    "reputation": 3
+  },
+  "time_limit_days": 1,
+  "title": {
+    "translate": "quest.livingcities.fetch_cookies.title"
+  },
+  "weight": 2.0
+}

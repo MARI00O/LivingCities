@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    }
+  ],
+  "description": {
+    "translate": "quest.livingcities.deliver_lunch.description"
+  },
+  "objective": {
+    "type": "delivery",
+    "item_name": {
+      "translate": "quest.livingcities.item.lunch_box"
+    }
+  },
+  "reward": {
+    "friendship": 6,
+    "money": 2000,
+    "reputation": 4
+  },
+  "time_limit_days": 1,
+  "title": {
+    "translate": "quest.livingcities.deliver_lunch.title"
+  }
+}

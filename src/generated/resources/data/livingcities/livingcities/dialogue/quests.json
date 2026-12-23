@@ -1,0 +1,134 @@
+{
+  "entries": [
+    {
+      "context": "quest_accepted",
+      "lines": [
+        "dialogue.livingcities.quest_accepted.default.0",
+        "dialogue.livingcities.quest_accepted.default.1",
+        "dialogue.livingcities.quest_accepted.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "quest_accepted",
+      "lines": [
+        "dialogue.livingcities.quest_accepted.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "quest_declined",
+      "lines": [
+        "dialogue.livingcities.quest_declined.default.0",
+        "dialogue.livingcities.quest_declined.default.1",
+        "dialogue.livingcities.quest_declined.default.2"
+      ]
+    },
+    {
+      "context": "quest_complete",
+      "lines": [
+        "dialogue.livingcities.quest_complete.default.0",
+        "dialogue.livingcities.quest_complete.default.1",
+        "dialogue.livingcities.quest_complete.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "quest_complete",
+      "lines": [
+        "dialogue.livingcities.quest_complete.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "quest_complete",
+      "lines": [
+        "dialogue.livingcities.quest_complete.elder.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "quest_complete",
+      "lines": [
+        "dialogue.livingcities.quest_complete.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "delivery_received",
+      "lines": [
+        "dialogue.livingcities.delivery_received.default.0",
+        "dialogue.livingcities.delivery_received.default.1",
+        "dialogue.livingcities.delivery_received.default.2"
+      ]
+    },
+    {
+      "context": "escort_arrived",
+      "lines": [
+        "dialogue.livingcities.escort_arrived.default.0",
+        "dialogue.livingcities.escort_arrived.default.1",
+        "dialogue.livingcities.escort_arrived.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "escort_arrived",
+      "lines": [
+        "dialogue.livingcities.escort_arrived.elder.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "escort_arrived",
+      "lines": [
+        "dialogue.livingcities.escort_arrived.child.0"
+      ],
+      "weight": 3.0
+    }
+  ]
+}

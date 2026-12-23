@@ -1,0 +1,424 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "clinic_enamel": "livingcities:block/furniture/clinic_enamel",
+  "clinic_jade": "livingcities:block/furniture/clinic_jade",
+  "clinic_mark": "livingcities:block/furniture/clinic_mark",
+  "clinic_mint": "livingcities:block/furniture/clinic_mint",
+  "clinic_porcelain": "livingcities:block/furniture/clinic_porcelain",
+  "clinic_shadow": "livingcities:block/furniture/clinic_shadow",
+  "particle": "#clinic_enamel"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0,
+    0.5
+   ],
+   "to": [
+    15.5,
+    1,
+    15.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      15.5
+     ]
+    },
+    "up": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      0.5,
+      15.5,
+      15.5
+     ]
+    },
+    "north": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      15,
+      15.5,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      15,
+      15.5,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      15,
+      15.5,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#clinic_shadow",
+     "uv": [
+      0.5,
+      15,
+      15.5,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      13,
+      16,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      13,
+      16,
+      15
+     ]
+    },
+    "west": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      13,
+      16,
+      15
+     ]
+    },
+    "east": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0,
+      13,
+      16,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    0.5
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0,
+      0,
+      16,
+      15.5
+     ]
+    },
+    "up": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0,
+      0.5,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0,
+      2,
+      16,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0,
+      2,
+      16,
+      13
+     ]
+    },
+    "west": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0.5,
+      2,
+      16,
+      13
+     ]
+    },
+    "east": {
+     "texture": "#clinic_enamel",
+     "uv": [
+      0,
+      2,
+      15.5,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      1,
+      16,
+      2
+     ]
+    },
+    "south": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      1,
+      16,
+      2
+     ]
+    },
+    "west": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      1,
+      16,
+      2
+     ]
+    },
+    "east": {
+     "texture": "#clinic_mint",
+     "uv": [
+      0,
+      1,
+      16,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    15,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "west": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "east": {
+     "texture": "#clinic_porcelain",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    4.5,
+    0.25
+   ],
+   "to": [
+    12,
+    12.5,
+    0.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#clinic_jade",
+     "uv": [
+      4,
+      15.5,
+      12,
+      15.75
+     ]
+    },
+    "up": {
+     "texture": "#clinic_jade",
+     "uv": [
+      4,
+      0.25,
+      12,
+      0.5
+     ]
+    },
+    "north": {
+     "texture": "#clinic_mark",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#clinic_jade",
+     "uv": [
+      4,
+      3.5,
+      12,
+      11.5
+     ]
+    },
+    "west": {
+     "texture": "#clinic_jade",
+     "uv": [
+      0.25,
+      3.5,
+      0.5,
+      11.5
+     ]
+    },
+    "east": {
+     "texture": "#clinic_jade",
+     "uv": [
+      15.5,
+      3.5,
+      15.75,
+      11.5
+     ]
+    }
+   }
+  }
+ ]
+}

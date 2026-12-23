@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/storage_jar",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_dark_oak"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "description": {
+    "translate": "job.livingcities.courier.description"
+  },
+  "employers": [
+    "warehouse_worker"
+  ],
+  "icon": "minecraft:chest",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.courier.q0.a0"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.courier.q0.a1"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.courier.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.courier.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.courier.q1.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.courier.q1.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.courier.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.courier.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.courier.level.0"
+      },
+      "wage": 1100
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.courier.level.1"
+      },
+      "wage": 1400,
+      "xp": 60
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.courier.level.2"
+      },
+      "wage": 1800,
+      "xp": 180
+    },
+    {
+      "shifts": 16,
+      "title": {
+        "translate": "job.livingcities.courier.level.3"
+      },
+      "wage": 2300,
+      "xp": 400
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.courier.name"
+  },
+  "pass_score": 3,
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "end": 16,
+    "start": 8
+  },
+  "task": {
+    "type": "delivery",
+    "pay": 250,
+    "range": 96,
+    "size": 5,
+    "xp": 3
+  },
+  "workplaces": [
+    "warehouse",
+    "factory"
+  ]
+}

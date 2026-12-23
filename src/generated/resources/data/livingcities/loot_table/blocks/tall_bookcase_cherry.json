@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "livingcities:tall_bookcase_cherry",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ],
+          "name": "livingcities:tall_bookcase_cherry"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "livingcities:blocks/tall_bookcase_cherry"
+}

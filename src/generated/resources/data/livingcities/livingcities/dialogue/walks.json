@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "context": "invite_accept",
+      "lines": [
+        "dialogue.livingcities.invite_accept.default.0",
+        "dialogue.livingcities.invite_accept.default.1",
+        "dialogue.livingcities.invite_accept.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "sporty"
+          ]
+        }
+      ],
+      "context": "invite_accept",
+      "lines": [
+        "dialogue.livingcities.invite_accept.sporty.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "friend"
+        }
+      ],
+      "context": "invite_accept",
+      "lines": [
+        "dialogue.livingcities.invite_accept.friend.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "invite_decline",
+      "lines": [
+        "dialogue.livingcities.invite_decline.default.0",
+        "dialogue.livingcities.invite_decline.default.1",
+        "dialogue.livingcities.invite_decline.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "working"
+          ]
+        }
+      ],
+      "context": "invite_decline",
+      "lines": [
+        "dialogue.livingcities.invite_decline.working.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "lazy"
+          ]
+        }
+      ],
+      "context": "invite_decline",
+      "lines": [
+        "dialogue.livingcities.invite_decline.lazy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "invite_end",
+      "lines": [
+        "dialogue.livingcities.invite_end.default.0",
+        "dialogue.livingcities.invite_end.default.1",
+        "dialogue.livingcities.invite_end.default.2"
+      ]
+    }
+  ]
+}

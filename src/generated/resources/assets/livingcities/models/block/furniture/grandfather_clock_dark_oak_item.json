@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/grandfather_clock_item",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_dark_oak"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "entries": [
+    {
+      "context": "directions_found",
+      "lines": [
+        "dialogue.livingcities.directions_found.default.0",
+        "dialogue.livingcities.directions_found.default.1",
+        "dialogue.livingcities.directions_found.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "directions_found",
+      "lines": [
+        "dialogue.livingcities.directions_found.grumpy.0",
+        "dialogue.livingcities.directions_found.grumpy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "directions_found",
+      "lines": [
+        "dialogue.livingcities.directions_found.child.0",
+        "dialogue.livingcities.directions_found.child.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "directions_found",
+      "lines": [
+        "dialogue.livingcities.directions_found.elder.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "directions_unknown",
+      "lines": [
+        "dialogue.livingcities.directions_unknown.default.0",
+        "dialogue.livingcities.directions_unknown.default.1"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "directions_unknown",
+      "lines": [
+        "dialogue.livingcities.directions_unknown.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "directions_unknown",
+      "lines": [
+        "dialogue.livingcities.directions_unknown.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "trade_closed",
+      "lines": [
+        "dialogue.livingcities.trade_closed.default.0",
+        "dialogue.livingcities.trade_closed.default.1",
+        "dialogue.livingcities.trade_closed.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "trade_closed",
+      "lines": [
+        "dialogue.livingcities.trade_closed.grumpy.0"
+      ],
+      "weight": 2.0
+    }
+  ]
+}

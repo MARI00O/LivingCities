@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "livingcities:filing_cabinet_white"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "livingcities:blocks/filing_cabinet_white"
+}

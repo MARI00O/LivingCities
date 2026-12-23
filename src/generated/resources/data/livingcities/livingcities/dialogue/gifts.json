@@ -1,0 +1,109 @@
+{
+  "entries": [
+    {
+      "context": "gift_loved",
+      "lines": [
+        "dialogue.livingcities.gift_loved.default.0",
+        "dialogue.livingcities.gift_loved.default.1",
+        "dialogue.livingcities.gift_loved.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "gift_loved",
+      "lines": [
+        "dialogue.livingcities.gift_loved.child.0",
+        "dialogue.livingcities.gift_loved.child.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "partner"
+        }
+      ],
+      "context": "gift_loved",
+      "lines": [
+        "dialogue.livingcities.gift_loved.partner.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "gift_liked",
+      "lines": [
+        "dialogue.livingcities.gift_liked.default.0",
+        "dialogue.livingcities.gift_liked.default.1",
+        "dialogue.livingcities.gift_liked.default.2"
+      ]
+    },
+    {
+      "context": "gift_neutral",
+      "lines": [
+        "dialogue.livingcities.gift_neutral.default.0",
+        "dialogue.livingcities.gift_neutral.default.1",
+        "dialogue.livingcities.gift_neutral.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "gift_neutral",
+      "lines": [
+        "dialogue.livingcities.gift_neutral.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "gift_disliked",
+      "lines": [
+        "dialogue.livingcities.gift_disliked.default.0",
+        "dialogue.livingcities.gift_disliked.default.1",
+        "dialogue.livingcities.gift_disliked.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "gift_disliked",
+      "lines": [
+        "dialogue.livingcities.gift_disliked.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "gift_limit",
+      "lines": [
+        "dialogue.livingcities.gift_limit.default.0",
+        "dialogue.livingcities.gift_limit.default.1"
+      ]
+    },
+    {
+      "context": "gift_none",
+      "lines": [
+        "dialogue.livingcities.gift_none.default.0",
+        "dialogue.livingcities.gift_none.default.1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/toilet",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/toilet"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/toilet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/toilet",
+      "y": 270
+    }
+  }
+}

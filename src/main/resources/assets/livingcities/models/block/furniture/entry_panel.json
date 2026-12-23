@@ -1,0 +1,503 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "enx_bezel": "livingcities:block/furniture/enx_bezel",
+  "enx_call": "livingcities:block/furniture/enx_call",
+  "enx_camera": "livingcities:block/furniture/enx_camera",
+  "enx_cap": "livingcities:block/furniture/enx_cap",
+  "enx_digits": "livingcities:block/furniture/enx_digits",
+  "enx_flank": "livingcities:block/furniture/enx_flank",
+  "enx_forest": "livingcities:block/furniture/enx_forest",
+  "enx_gold": "livingcities:block/furniture/enx_gold",
+  "enx_iron": "livingcities:block/furniture/enx_iron",
+  "enx_reader": "livingcities:block/furniture/enx_reader",
+  "enx_ready": "livingcities:block/furniture/enx_ready",
+  "enx_steel": "livingcities:block/furniture/enx_steel",
+  "particle": "#enx_iron"
+ },
+ "elements": [
+  {
+   "from": [
+    4.875,
+    1.25,
+    15.25
+   ],
+   "to": [
+    11.125,
+    11.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_iron",
+     "uv": [
+      4.875,
+      0,
+      11.125,
+      0.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_iron",
+     "uv": [
+      4.875,
+      4.5,
+      11.125,
+      14.75
+     ]
+    },
+    "south": {
+     "texture": "#enx_iron",
+     "uv": [
+      4.875,
+      4.5,
+      11.125,
+      14.75
+     ]
+    },
+    "west": {
+     "texture": "#enx_iron",
+     "uv": [
+      15.25,
+      4.5,
+      16,
+      14.75
+     ]
+    },
+    "east": {
+     "texture": "#enx_iron",
+     "uv": [
+      0,
+      4.5,
+      0.75,
+      14.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4.75,
+    1.5,
+    13.75
+   ],
+   "to": [
+    11.25,
+    11.5,
+    15.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_steel",
+     "uv": [
+      4.75,
+      0.75,
+      11.25,
+      2.25
+     ]
+    },
+    "north": {
+     "texture": "#enx_bezel",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#enx_steel",
+     "uv": [
+      4.75,
+      4.5,
+      11.25,
+      14.5
+     ]
+    },
+    "west": {
+     "texture": "#enx_flank",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#enx_flank",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    11.5,
+    12.875
+   ],
+   "to": [
+    11.5,
+    12,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_forest",
+     "uv": [
+      4.5,
+      0,
+      11.5,
+      3.125
+     ]
+    },
+    "up": {
+     "texture": "#enx_forest",
+     "uv": [
+      4.5,
+      12.875,
+      11.5,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#enx_cap",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#enx_forest",
+     "uv": [
+      4.5,
+      4,
+      11.5,
+      4.5
+     ]
+    },
+    "west": {
+     "texture": "#enx_forest",
+     "uv": [
+      12.875,
+      4,
+      16,
+      4.5
+     ]
+    },
+    "east": {
+     "texture": "#enx_forest",
+     "uv": [
+      0,
+      4,
+      3.125,
+      4.5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    7.625,
+    13.5
+   ],
+   "to": [
+    10.5,
+    10.875,
+    13.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.5,
+      2.25,
+      10.5,
+      2.5
+     ]
+    },
+    "up": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.5,
+      13.5,
+      10.5,
+      13.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_camera",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#enx_iron",
+     "uv": [
+      13.5,
+      5.125,
+      13.75,
+      8.375
+     ]
+    },
+    "east": {
+     "texture": "#enx_iron",
+     "uv": [
+      2.25,
+      5.125,
+      2.5,
+      8.375
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.75,
+    6,
+    13.5
+   ],
+   "to": [
+    10.25,
+    7.375,
+    13.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.75,
+      2.25,
+      10.25,
+      2.5
+     ]
+    },
+    "up": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.75,
+      13.5,
+      10.25,
+      13.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_ready",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#enx_iron",
+     "uv": [
+      13.5,
+      8.625,
+      13.75,
+      10
+     ]
+    },
+    "east": {
+     "texture": "#enx_iron",
+     "uv": [
+      2.25,
+      8.625,
+      2.5,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    2.25,
+    13.5
+   ],
+   "to": [
+    8.5,
+    5.75,
+    13.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.5,
+      2.25,
+      8.5,
+      2.5
+     ]
+    },
+    "up": {
+     "texture": "#enx_iron",
+     "uv": [
+      5.5,
+      13.5,
+      8.5,
+      13.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_digits",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#enx_iron",
+     "uv": [
+      13.5,
+      10.25,
+      13.75,
+      13.75
+     ]
+    },
+    "east": {
+     "texture": "#enx_iron",
+     "uv": [
+      2.25,
+      10.25,
+      2.5,
+      13.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    8.875,
+    3.875,
+    13.5
+   ],
+   "to": [
+    10.5,
+    5.625,
+    13.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_iron",
+     "uv": [
+      8.875,
+      2.25,
+      10.5,
+      2.5
+     ]
+    },
+    "up": {
+     "texture": "#enx_iron",
+     "uv": [
+      8.875,
+      13.5,
+      10.5,
+      13.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_reader",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#enx_iron",
+     "uv": [
+      13.5,
+      10.375,
+      13.75,
+      12.125
+     ]
+    },
+    "east": {
+     "texture": "#enx_iron",
+     "uv": [
+      2.25,
+      10.375,
+      2.5,
+      12.125
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    8.875,
+    2.375,
+    13
+   ],
+   "to": [
+    10.5,
+    3.625,
+    13.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#enx_gold",
+     "uv": [
+      8.875,
+      2.25,
+      10.5,
+      3
+     ]
+    },
+    "up": {
+     "texture": "#enx_gold",
+     "uv": [
+      8.875,
+      13,
+      10.5,
+      13.75
+     ]
+    },
+    "north": {
+     "texture": "#enx_call",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#enx_gold",
+     "uv": [
+      13,
+      12.375,
+      13.75,
+      13.625
+     ]
+    },
+    "east": {
+     "texture": "#enx_gold",
+     "uv": [
+      2.25,
+      12.375,
+      3,
+      13.625
+     ]
+    }
+   }
+  }
+ ]
+}

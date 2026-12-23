@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,open=false": {
+      "model": "livingcities:block/furniture/curtains_pink",
+      "y": 90
+    },
+    "facing=east,open=true": {
+      "model": "livingcities:block/furniture/curtains_pink_open",
+      "y": 90
+    },
+    "facing=north,open=false": {
+      "model": "livingcities:block/furniture/curtains_pink"
+    },
+    "facing=north,open=true": {
+      "model": "livingcities:block/furniture/curtains_pink_open"
+    },
+    "facing=south,open=false": {
+      "model": "livingcities:block/furniture/curtains_pink",
+      "y": 180
+    },
+    "facing=south,open=true": {
+      "model": "livingcities:block/furniture/curtains_pink_open",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "livingcities:block/furniture/curtains_pink",
+      "y": 270
+    },
+    "facing=west,open=true": {
+      "model": "livingcities:block/furniture/curtains_pink_open",
+      "y": 270
+    }
+  }
+}

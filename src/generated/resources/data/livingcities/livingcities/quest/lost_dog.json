@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult"
+      ]
+    }
+  ],
+  "cooldown_days": 4,
+  "description": {
+    "translate": "quest.livingcities.lost_dog.description"
+  },
+  "objective": {
+    "type": "lost_pet",
+    "entity": "minecraft:wolf",
+    "pet_name": {
+      "translate": "quest.livingcities.pet.dog"
+    }
+  },
+  "reward": {
+    "friendship": 10,
+    "money": 4000,
+    "reputation": 6
+  },
+  "title": {
+    "translate": "quest.livingcities.lost_dog.title"
+  }
+}

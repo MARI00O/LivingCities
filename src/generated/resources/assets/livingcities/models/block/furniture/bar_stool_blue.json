@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/bar_stool",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_blue"
+  }
+}

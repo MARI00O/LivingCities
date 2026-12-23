@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.escort_atm.description"
+  },
+  "objective": {
+    "type": "escort",
+    "destination": "atm"
+  },
+  "reward": {
+    "friendship": 8,
+    "money": 2500,
+    "reputation": 6
+  },
+  "time_limit_days": 1,
+  "title": {
+    "translate": "quest.livingcities.escort_atm.title"
+  }
+}

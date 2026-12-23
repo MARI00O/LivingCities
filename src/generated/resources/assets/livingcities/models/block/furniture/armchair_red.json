@@ -1,0 +1,7 @@
+{
+  "parent": "livingcities:block/furniture/armchair",
+  "textures": {
+    "fabric": "livingcities:block/furniture/upholstery_red",
+    "padded": "livingcities:block/furniture/padded_red"
+  }
+}

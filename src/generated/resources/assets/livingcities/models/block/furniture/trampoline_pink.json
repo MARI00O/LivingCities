@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/trampoline",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_pink"
+  }
+}

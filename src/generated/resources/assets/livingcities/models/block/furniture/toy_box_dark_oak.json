@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/toy_box",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_dark_oak"
+  }
+}

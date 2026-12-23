@@ -1,0 +1,649 @@
+{
+  "entries": [
+    {
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.hello.0",
+        "dialogue.livingcities.hello.1",
+        "dialogue.livingcities.hello.2",
+        "dialogue.livingcities.hello.3"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "working"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.working.0",
+        "dialogue.livingcities.working.1",
+        "dialogue.livingcities.working.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "working"
+          ]
+        },
+        {
+          "type": "occupation",
+          "occupations": [
+            "shopkeeper"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.shopkeeper.0",
+        "dialogue.livingcities.shopkeeper.1",
+        "dialogue.livingcities.shopkeeper.2"
+      ],
+      "weight": 4.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "commuting"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.commuting.0",
+        "dialogue.livingcities.commuting.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "lunch"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.lunch.0",
+        "dialogue.livingcities.lunch.1",
+        "dialogue.livingcities.lunch.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "shopping"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.shopping.0",
+        "dialogue.livingcities.shopping.1",
+        "dialogue.livingcities.shopping.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "banking"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.banking.0",
+        "dialogue.livingcities.banking.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "walking"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.walking.0",
+        "dialogue.livingcities.walking.1",
+        "dialogue.livingcities.walking.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "resting"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.resting.0",
+        "dialogue.livingcities.resting.1",
+        "dialogue.livingcities.resting.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "going_home"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.going_home.0",
+        "dialogue.livingcities.going_home.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "activity",
+          "activities": [
+            "at_home"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.at_home.0",
+        "dialogue.livingcities.at_home.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "hour",
+          "from": 22.0,
+          "to": 5.0
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.night.0",
+        "dialogue.livingcities.night.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.child.0",
+        "dialogue.livingcities.child.1",
+        "dialogue.livingcities.child.2",
+        "dialogue.livingcities.child.3"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.elder.0",
+        "dialogue.livingcities.elder.1",
+        "dialogue.livingcities.elder.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "mood",
+          "max": 25
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.mood_bad.0",
+        "dialogue.livingcities.mood_bad.1",
+        "dialogue.livingcities.mood_bad.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "mood",
+          "min": 80
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.mood_great.0",
+        "dialogue.livingcities.mood_great.1",
+        "dialogue.livingcities.mood_great.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "shy"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.shy.0",
+        "dialogue.livingcities.shy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.grumpy.0",
+        "dialogue.livingcities.grumpy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "cheerful"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.cheerful.0",
+        "dialogue.livingcities.cheerful.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "curious"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.curious.0",
+        "dialogue.livingcities.curious.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "weekend"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.weekend.0",
+        "dialogue.livingcities.weekend.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "friend",
+          "min": "friend"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.friend.0",
+        "dialogue.livingcities.talk.friend.1",
+        "dialogue.livingcities.talk.friend.2",
+        "dialogue.livingcities.talk.friend.3"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "close_friend",
+          "min": "close_friend"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.close_friend.0",
+        "dialogue.livingcities.talk.close_friend.1",
+        "dialogue.livingcities.talk.close_friend.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "partner"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.partner.0",
+        "dialogue.livingcities.talk.partner.1",
+        "dialogue.livingcities.talk.partner.2"
+      ],
+      "weight": 4.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "shy"
+          ]
+        },
+        {
+          "type": "relationship",
+          "max": "stranger"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.shy_stranger.0",
+        "dialogue.livingcities.talk.shy_stranger.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "hardworking"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.hardworking.0",
+        "dialogue.livingcities.talk.hardworking.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "lazy"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.lazy.0",
+        "dialogue.livingcities.talk.lazy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "early_bird"
+          ]
+        },
+        {
+          "type": "hour",
+          "from": 5.0,
+          "to": 12.0
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.early_bird.0",
+        "dialogue.livingcities.talk.early_bird.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "night_owl"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.night_owl.0",
+        "dialogue.livingcities.talk.night_owl.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "thrifty"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.thrifty.0",
+        "dialogue.livingcities.talk.thrifty.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "spendthrift"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.spendthrift.0",
+        "dialogue.livingcities.talk.spendthrift.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "sporty"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.sporty.0",
+        "dialogue.livingcities.talk.sporty.1",
+        "dialogue.livingcities.talk.sporty.2"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "friendly"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.friendly.0",
+        "dialogue.livingcities.talk.friendly.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "raining"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.rain.0",
+        "dialogue.livingcities.talk.rain.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "occupation",
+          "occupations": [
+            "police"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.police.0",
+        "dialogue.livingcities.talk.police.1",
+        "dialogue.livingcities.talk.police.2"
+      ],
+      "weight": 4.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.child.0",
+        "dialogue.livingcities.talk.child.1",
+        "dialogue.livingcities.talk.child.2"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "times_talked",
+          "min": 10
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.regular.0",
+        "dialogue.livingcities.talk.regular.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        },
+        {
+          "type": "flag",
+          "flag": "heard_story",
+          "present": false
+        }
+      ],
+      "context": "talk",
+      "effects": [
+        {
+          "type": "set_flag",
+          "flag": "heard_story"
+        }
+      ],
+      "lines": [
+        "dialogue.livingcities.talk.elder_story.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        },
+        {
+          "type": "flag",
+          "flag": "heard_story"
+        }
+      ],
+      "context": "talk",
+      "lines": [
+        "dialogue.livingcities.talk.elder_story_again.0"
+      ]
+    }
+  ]
+}

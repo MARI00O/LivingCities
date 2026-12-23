@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "context": "angry",
+      "lines": [
+        "dialogue.livingcities.angry.default.0",
+        "dialogue.livingcities.angry.default.1",
+        "dialogue.livingcities.angry.default.2",
+        "dialogue.livingcities.angry.default.3"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "friend"
+        }
+      ],
+      "context": "angry",
+      "lines": [
+        "dialogue.livingcities.angry.friend.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "afraid",
+      "lines": [
+        "dialogue.livingcities.afraid.default.0",
+        "dialogue.livingcities.afraid.default.1",
+        "dialogue.livingcities.afraid.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "afraid",
+      "lines": [
+        "dialogue.livingcities.afraid.child.0",
+        "dialogue.livingcities.afraid.child.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "police_arrest",
+      "lines": [
+        "dialogue.livingcities.police_arrest.default.0",
+        "dialogue.livingcities.police_arrest.default.1",
+        "dialogue.livingcities.police_arrest.default.2"
+      ]
+    },
+    {
+      "context": "police_paid",
+      "lines": [
+        "dialogue.livingcities.police_paid.default.0",
+        "dialogue.livingcities.police_paid.default.1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/mailbox",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/mailbox"
+    },
+    "facing=south": {
+      "model": "livingcities:block/mailbox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/mailbox",
+      "y": 270
+    }
+  }
+}

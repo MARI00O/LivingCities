@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/spring_pony",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/spring_pony"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/spring_pony",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/spring_pony",
+      "y": 270
+    }
+  }
+}

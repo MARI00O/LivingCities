@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Жители · Living Cities</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e5efee;background:#142127;font:15px system-ui,Arial,sans-serif;display:flex;flex-direction:column;height:100dvh}
+header,footer,nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,footer{padding:14px 3vw;justify-content:space-between}
+strong{font-size:20px;letter-spacing:-.7px}b{color:#f3be7b}small{font-size:11px;letter-spacing:1.9px;color:#a6bbc2;margin-left:12px}
+button,select{color:inherit;background:#25343b;border:1px solid #405156;border-radius:8px;font:inherit;padding:8px 15px;cursor:pointer}
+button:hover{background:#405156}button.on{color:#102d32;background:#b1e6d3;border-color:transparent}
+main{position:relative;flex:1;min-height:120px;background:radial-gradient(ellipse at 50% 34%,#f6efe0,#ccd4d2 63%,#9fb5bb)}
+canvas{height:100%;width:100%;position:absolute;inset:0;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+aside{position:absolute;left:3vw;top:3%;color:#304a50;pointer-events:none}h2{font-size:28px;letter-spacing:-.9px;margin:0 0 3px}aside span{font-size:14px}
+#zoom{width:110px;accent-color:#b1e6d3}
+@media(max-width:1080px){aside,small{display:none}header,footer{padding:7px 10px;gap:7px}button,select{padding:7px 10px;font-size:13px}#zoom{width:86px}strong{font-size:17px}}
+</style>
+<header><div><strong>Living <b>Cities</b></strong><small>R36 &nbsp; / &nbsp; ГОРОЖАНЕ</small></div>
+<nav><button id="prev" title="Предыдущая пара">‹</button><select aria-label="Пара жителей" id="pair"></select><button id="next" title="Следующая пара">›</button></nav><nav id="pick"><button class="on">Вместе</button><button>Лев</button><button>Мира</button></nav>
+<nav><button id="portrait">Портрет</button><button id="walk">Шаг</button><button id="spin">Вращать</button></nav></header>
+<main><canvas></canvas><aside><h2>Лев и Мира</h2><span>Два образа горожан</span></aside></main>
+<footer><nav id="view"><button>Спереди</button><button>В профиль</button><button>Со спины</button><button>В три четверти</button></nav>
+<nav><label for="zoom">Масштаб</label><input id="zoom" type="range" min="0.6" max="3.5" step=".05" value="1"><button id="reset">Сбросить</button></nav></footer>
+<script>
+const all=/*DATA*/;
+const titles=['Лев и Мира','Субботнее утро','У набережной','После работы','Пекарня','После школы','На прогулке','Патруль','Площадь','У мастерской','В парке','У метро','Бульвар','Выходной','Соседи','В галерее','Деловой квартал'];
+let page=1,people=all.slice(2,4);
+const $=q=>document.querySelector(q),canvas=$('canvas'),ctx=canvas.getContext('2d'),zoom=$('#zoom');
+const sin=Math.sin,cos=Math.cos,rad=Math.PI/180;
+let mode=0,yaw=-21,pitch=5,walking=false,turn=false,close=false,t=0,last=0,frame,zbuf,pan=0,dirty=true;
+function resize(){
+    let r=Math.min(devicePixelRatio,1.65,2050/canvas.clientWidth);
+    canvas.width=Math.round(canvas.clientWidth*r);canvas.height=Math.round(canvas.clientHeight*r);
+    frame=ctx.createImageData(canvas.width,canvas.height);zbuf=new Float32Array(canvas.width*canvas.height);dirty=true;
+}
+function makeFaces(b){
+    const [x,y,z]=b.from,[a,c,e]=b.end,[w,h,d]=b.map,[u,v]=b.uv;
+    const A=[x,y,z],B=[a,y,z],C=[x,y,e],D=[a,y,e],E=[x,c,z],F=[a,c,z],G=[x,c,e],H=[a,c,e];
+    const map={north:[A,B,E,u+d,v+d,w,h],south:[D,C,H,u+d+w+d,v+d,w,h],east:[B,D,F,u+d+w,v+d,d,h],
+        west:[C,A,G,u,v+d,d,h],down:[C,D,A,u+d,v,w,d],up:[G,H,E,u+d+w,v,w,d]};
+    return b.faces.map(n=>[n,...map[n]]);
+}
+function draw(){
+    const W=canvas.width,H=canvas.height,pixels=frame.data,baseScale=Math.min(W/(mode?24:46),H/(close?18:39))*Number(zoom.value);
+    const mid=close?4.7:14.94;
+    pixels.fill(0);zbuf.fill(Infinity);
+    ctx.clearRect(0,0,W,H);
+    people.forEach((m,idx)=>{
+        if(mode && idx!==mode-1)return;
+        const scale=baseScale*(close?1:m.age===0?.62:m.age===2?.95:1);
+        let x0=W/2+(mode?0:(idx?1:-1)*(close?8.35:10.15)*scale);
+        let y0=H/2+pan*scale+(baseScale-scale)*(32-mid)*cos(pitch*rad);
+        const alpha=rad*(mode?yaw:yaw*(idx?-1:1)),beta=pitch*rad,A=cos(alpha),B=sin(alpha),C=cos(beta),D=sin(beta);
+        const gait=walking?sin(t*3.8)*.55:0,bob=walking?Math.abs(gait)*(m.joints.left_leg[1]>20?.38:.93):0;
+        if(!close && Math.abs(pitch)<29){
+            ctx.save();ctx.translate(x0,y0+scale*(32-mid)*C);ctx.scale(1,.215);
+            const g=ctx.createRadialGradient(0,0,0,0,0,8*scale);
+            g.addColorStop(0,'#2b424570');g.addColorStop(1,'#2b424500');ctx.fillStyle=g;ctx.fillRect(-8*scale,-8*scale,16*scale,16*scale);ctx.restore();
+        }
+        for(const box of m.boxes){
+            const joint=box.joint,[px,py,pz]=m.joints[joint];
+            let angle=({left_arm:gait,right_arm:-gait,left_leg:-gait,right_leg:gait})[joint]||0;
+            let roll=joint.endsWith('arm')?(joint==='left_arm'?-1:1)*.067:0;
+            let ax=cos(angle),bx=sin(angle),ar=cos(roll),br=sin(roll);
+            function proj([x,y,z]){
+                x-=px;y-=py;z-=pz;
+                let r=ax*y-bx*z,s=bx*y+ax*z+pz;
+                let xx=x*ar-br*r+px;
+                if(walking && joint==='head'){let ang=.165*cos(1.9*t);[xx,s]=[xx*cos(ang)+s*sin(ang),-xx*sin(ang)+s*cos(ang)]}
+                let yy=x*br+ar*r+py-mid+bob,zz=-B*xx+A*s;
+                return [x0+scale*(A*xx+B*s),y0+scale*(C*yy-D*zz),C*zz+D*yy];
+            }
+            for(const [dir,o,p,q,u,v,w,h] of box.polys){
+                const [x,y,z]=proj(o),[x1,y1,z1]=proj(p),[x2,y2,z2]=proj(q);
+                const dx=x1-x,dy=y1-y,ex=x2-x,ey=y2-y,det=dx*ey-dy*ex,sign=dir==='up'?-1:1;
+                if(det*sign<.00001)continue;
+                const xMin=Math.max(0,Math.floor(x+Math.min(0,dx)+Math.min(0,ex))),xMax=Math.min(W,Math.ceil(x+Math.max(0,dx)+Math.max(0,ex)));
+                const yMin=Math.max(0,Math.floor(y+Math.min(0,dy)+Math.min(0,ey))),yMax=Math.min(H,Math.ceil(y+Math.max(0,dy)+Math.max(0,ey)));
+                const k=sign/(scale*scale*Math.hypot(...p.map((a,i)=>a-o[i]))*Math.hypot(...q.map((a,i)=>a-o[i])));
+                const lit=.81+.22*det*k+.17*scale*k*((dy*(z2-z)-ey*(z1-z))*.65+(ex*(z1-z)-dx*(z2-z)));
+                for(let j=yMin;j<yMax;j++)for(let i=xMin;i<xMax;i++){
+                    let a=((i+.5-x)*ey-(j+.5-y)*ex)/det, b=((j+.5-y)*dx-(i+.5-x)*dy)/det;
+                    if(a<0||b<0||a>=1||b>=1)continue;
+                    let depth=z+(z1-z)*a+(z2-z)*b,index=j*W+i;
+                    if(depth>=zbuf[index])continue;
+                    const src=((v+Math.floor(b*h))*m.side+u+Math.floor(a*w))*4;
+                    if(!m.tex[src+3])continue;
+                    zbuf[index]=depth;index*=4;
+                    pixels[index]=m.tex[src]*lit;pixels[index+1]=m.tex[src+1]*lit;pixels[index+2]=m.tex[src+2]*lit;pixels[index+3]=255;
+                }
+            }
+        }
+    });
+    if(surface.width!==W||surface.height!==H){surface.width=W;surface.height=H}surface.getContext('2d').putImageData(frame,0,0);ctx.drawImage(surface,0,0);
+}
+const surface=document.createElement('canvas');
+function loop(now){
+    if(dirty||((turn||walking)&&now-last>32)){
+        const dt=Math.min(.09,(now-last)/1000);last=now;t+=dt;
+        if(turn)yaw+=dt*26;
+        draw();dirty=false;
+    }
+    requestAnimationFrame(loop);
+}
+function ui(){
+    for(const [id,on] of [['spin',turn],['walk',walking],['portrait',close]])$('#'+id).classList.toggle('on',on);
+    [...$('#pick').children].forEach((el,i)=>el.classList.toggle('on',i===mode));
+    $('aside h2').textContent=page?'Пара '+page:titles[0];
+    $('#pick').children[1].textContent=page?'Слева':'Лев';
+    $('#pick').children[2].textContent=page?'Справа':'Мира';
+    $('aside span').textContent='/lc citizen preview'+(page?' '+page:'');
+    $('aside').style.display=close||+zoom.value>1.3?'none':'';
+    dirty=true;
+}
+const chooser=$('#pair');
+titles.forEach((label,i)=>chooser.add(new Option((i?i+' · ':'')+label,i)));
+chooser.value=String(page);
+function choose(n){
+    page=(n+titles.length)%titles.length;
+    chooser.value=String(page);people=all.slice(page*2,page*2+2);ui();
+}
+chooser.onchange=()=>choose(+chooser.value);
+$('#next').onclick=()=>choose(page+1);
+$('#prev').onclick=()=>choose(page-1);
+[...$('#pick').children].forEach((el,i)=>el.onclick=()=>{mode=i;ui()});
+[...$('#view').children].forEach((el,i)=>el.onclick=()=>{yaw=[0,90,180,-33][i];pitch=i===3?9:0;turn=false;ui()});
+$('#spin').onclick=()=>{turn=!turn;ui()};
+$('#walk').onclick=()=>{walking=!walking;ui()};
+$('#portrait').onclick=()=>{close=!close;pan=0;zoom.value=1;ui()};
+$('#reset').onclick=()=>{pan=mode=0;yaw=-21;pitch=5;zoom.value=1;close=turn=walking=false;ui()};
+zoom.oninput=ui;
+let drag;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e;turn=false;ui()};
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag.clientX)*.53;const y=e.clientY-drag.clientY;
+    if(e.shiftKey)pan+=y*.04;else pitch=Math.max(-85,Math.min(85,pitch+y*.4));drag=e;dirty=true};
+canvas.onlostpointercapture=()=>drag=null;
+canvas.onwheel=e=>{e.preventDefault();zoom.value=+zoom.value-Math.sign(e.deltaY)*.10;ui()};
+Promise.all(all.map(async m=>{
+    const im=new Image();im.src=m.src;await im.decode();
+    const c=document.createElement('canvas');c.width=c.height=m.side;const g=c.getContext('2d');g.drawImage(im,0,0);
+    m.tex=g.getImageData(0,0,m.side,m.side).data;
+    m.boxes.forEach(b=>b.polys=makeFaces(b));
+})).then(()=>{resize();onresize=resize;ui();loop(0)});
+</script></html>

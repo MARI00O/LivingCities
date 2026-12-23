@@ -1,0 +1,141 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "dv_navy": "livingcities:block/furniture/dv_navy",
+  "dv_number": "livingcities:block/furniture/dv_number",
+  "dv_pole": "livingcities:block/furniture/dv_pole",
+  "dv_sea": "livingcities:block/furniture/dv_sea",
+  "particle": "#dv_sea"
+ },
+ "elements": [
+  {
+   "from": [
+    6.375,
+    0,
+    6.375
+   ],
+   "to": [
+    9.625,
+    16,
+    9.625
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_sea",
+     "uv": [
+      6.375,
+      6.375,
+      9.625,
+      9.625
+     ]
+    },
+    "up": {
+     "texture": "#dv_sea",
+     "uv": [
+      6.375,
+      6.375,
+      9.625,
+      9.625
+     ]
+    },
+    "north": {
+     "texture": "#dv_pole",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#dv_pole",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dv_pole",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#dv_pole",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.75,
+    4,
+    6.125
+   ],
+   "to": [
+    9.25,
+    9,
+    6.375
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_navy",
+     "uv": [
+      6.75,
+      9.625,
+      9.25,
+      9.875
+     ]
+    },
+    "up": {
+     "texture": "#dv_navy",
+     "uv": [
+      6.75,
+      6.125,
+      9.25,
+      6.375
+     ]
+    },
+    "north": {
+     "texture": "#dv_number",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#dv_navy",
+     "uv": [
+      6.125,
+      7,
+      6.375,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#dv_navy",
+     "uv": [
+      9.625,
+      7,
+      9.875,
+      12
+     ]
+    }
+   }
+  }
+ ]
+}

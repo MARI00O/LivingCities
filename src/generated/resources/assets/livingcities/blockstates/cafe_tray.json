@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/cafe_tray",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/cafe_tray"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/cafe_tray",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/cafe_tray",
+      "y": 270
+    }
+  }
+}

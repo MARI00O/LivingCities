@@ -1,0 +1,83 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Living Cities · Текстуры 14.1 R35</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163737;background:#eef2ec;font:16px/1.5 "Segoe UI",sans-serif}main,header>section{width:min(1420px,94%);margin:auto}header{background:#10292e;color:#eef6e6;padding:25px 0 29px}header section,.bar,.chips,.meta,.dialogbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header section,.bar,.meta,.dialogbar{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);line-height:1.2;letter-spacing:-.7px}small,.tag{font:14px Consolas,monospace}header small{color:#ffbf61;letter-spacing:1.8px;display:block;margin-bottom:8px}header p{color:#b1d5cc;font-size:15px;margin-top:8px}button,input,select{appearance:none;cursor:pointer;font:inherit;border:1px solid #b4c9c1;background:white;color:#1b3d3f;border-radius:8px;padding:9px 14px;min-height:42px}
+button{font-weight:600}button:hover,select:hover{border-color:#168574}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e48926;outline-offset:3px}
+#compare{background:#ffbf61;color:#10292e;padding:12px 21px;border:0}
+.bar{margin:24px 0 14px}input{cursor:text;width:min(410px,100%);padding:11px 15px}select{appearance:auto}h2{font-size:22px}#qty{font-size:16px;font-weight:400;color:#4b6b67}
+.chips{gap:7px}.chips button{font-size:15px;padding:7px 13px}.chips .on{background:#145a57;color:white;border-color:#145a57}.chips span{opacity:.76;font-weight:400;margin-left:6px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:13px;margin:17px 0 36px}
+.card{padding:0;text-align:left;overflow:hidden;background:#fff;border:1px solid #cddbd6;border-radius:12px;transition:box-shadow .16s}.card:hover{box-shadow:0 6px 12px #163c3920}
+.tile,.panel{background-color:#dbe4df;background-image:repeating-conic-gradient(#ffffff44 0 25%,transparent 0 50%);background-size:20px 20px;display:flex;align-items:center;justify-content:center;position:relative}
+.tile{height:152px}.tile img,.panel img{image-rendering:pixelated;max-width:95%;max-height:93%;object-fit:contain}
+.tile img{height:128px;width:128px}.meta{padding:0 11px 11px;font-size:13px;color:#52706a;font-weight:400;gap:3px}.tag{padding:10px 11px 5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:bold}.tile b{position:absolute;background:#fff0c7;color:#814411;padding:2px 6px;border-radius:5px;font:12px Consolas;top:7px;right:7px}
+details{margin-top:20px;border:1px solid #c4d6cf;background:#f8faf6;padding:12px 16px;border-radius:10px}summary{cursor:pointer;font-weight:600}details p{padding:10px 0;font-size:15px;max-width:940px}
+#issues{display:flex;flex-wrap:wrap;gap:5px;max-height:165px;overflow:auto}#issues button{font:14px Consolas;padding:4px 8px;min-height:29px}#empty{padding:60px 0}
+dialog{background:#fff;color:#173c3c;border:0;padding:20px;border-radius:14px;width:min(790px,94vw);max-height:94vh}dialog::backdrop{background:#062224cf}dialog.big{width:min(1540px,97vw);background:#10292e;color:white;padding:10px}.dialogbar{gap:7px}.dialogbar h2{flex:1;font-size:19px;min-width:120px;overflow-wrap:anywhere}dialog.big .dialogbar{padding:4px 12px}
+#pair{display:flex;gap:14px;margin:14px 0}.panel{flex:1;padding:22px 4px 10px;height:min(41vh,370px);border-radius:8px}.panel img{width:100%;height:100%}.panel b{position:absolute;left:8px;top:4px;background:#fff9de;color:#143e3c;font-size:14px;padding:1px 5px;border-radius:4px}
+#pair.dark .panel{background:#22353c}#pair.light .panel{background:#fff7e2}
+#body code,#refs{font:14px/1.6 Consolas;overflow-wrap:anywhere}#body p{margin:8px 0}#refs{max-height:130px;overflow:auto;white-space:pre-wrap;background:#f0f3ed;padding:8px}
+.board{width:100%;display:block;margin-bottom:12px}button[hidden]{display:none}
+@media(max-width:600px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile{height:126px}.chips button{padding:5px 8px;font-size:13px}.bar{gap:8px}.panel{height:220px}dialog{padding:12px}.dialogbar h2{font-size:15px}.dialogbar button{padding:5px 9px}}
+.trace{image-rendering:pixelated;width:128px;max-width:95%;aspect-ratio:1;background-size:100% auto;animation:pulse .8s steps(var(--frames,16)) infinite}
+.panel .trace{width:min(34vh,300px)}
+@keyframes pulse{to{background-position:0 var(--travel,106.666667%)}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+</style>
+<header><section><div><small>LIVING CITIES &nbsp; / &nbsp; 14.1 R35</small><h1>Атлас текстур</h1><p id="subtitle"></p></div><button id="compare">Сравнить модели ↗</button></section></header>
+<main><div class="bar"><h2>Каталог &nbsp;<span id="qty"></span></h2>
+<input type="search" id="query" placeholder="Поиск по текстуре или модели" aria-label="Поиск">
+<select id="order" aria-label="Сортировка"><option value="0">Сначала новые</option><option value="1">По имени</option><option value="2">По числу моделей</option></select></div>
+<nav class="chips" id="chips"></nav>
+<details><summary id="status"></summary><p>Одна и та же плоскость у двух граней иногда вызывает мерцание. Часть таких граней скрыта внутри объекта. Выберите модель, чтобы посмотреть связанные текстуры. Проверка не охватывает повёрнутые элементы.</p><div id="issues"></div></details>
+<div id="grid"></div><p id="empty" hidden>По этому запросу ничего нет. Попробуйте другую категорию или уберите часть названия.</p></main>
+<dialog id="dlg"><div class="dialogbar"><h2 id="name"></h2><button id="bg">Фон</button><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button><button id="close" aria-label="Закрыть">✕</button></div><div id="body"></div></dialog>
+<script>
+const {data,report,warnings,boards}=/*DATA*/;
+const el=id=>document.getElementById(id), txt=(id,str)=>el(id).textContent=str, dlg=el('dlg');
+let group='Все',hits=[],index=0,back=0;
+const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const changed=data.filter(a=>a.old), added=data.filter(a=>a.added);
+txt('subtitle',data.length+' PNG   ·   '+report.models+' моделей   ·   '+changed.length+' обновлённых   ·   '+added.length+' новых');
+txt('status','Проверка граней   ·   '+warnings.length+' моделей для осмотра   ·   '+report.coplanar+' совпадений');
+function isGroup(a,g){return g==='Все'||(g==='Новые и обновлённые'?!!(a.old||a.added):a.category===g)}
+function buttons(){
+ el('chips').replaceChildren();for(const name of ['Все','Новые и обновлённые','Город','Мебель','Жители','Предметы','Телефон']){
+ const btn=document.createElement('button');btn.innerHTML=name+'<span>'+data.filter(a=>isGroup(a,name)).length+'</span>';
+ btn.className=group===name?'on':'';btn.setAttribute('aria-pressed',group===name);btn.onclick=()=>{group=name;buttons();refresh()};el('chips').append(btn)}}
+function refresh(){
+ const words=el('query').value.toLowerCase().trim().split(/\s+/);
+ hits=data.filter(a=>isGroup(a,group)&&words.every(s=>s.startsWith('model=')?a.aliases.includes(s.slice(6)):[a.key,a.tags,a.label,...a.aliases].join(' ').toLowerCase().includes(s)));
+ if(el('order').value==='1')hits.sort((a,b)=>a.key.localeCompare(b.key,'ru',{numeric:true}));
+ if(el('order').value==='2')hits.sort((a,b)=>b.refs.length-a.refs.length);
+ txt('qty',hits.length+' из '+data.length);el('empty').hidden=hits.length!==0;
+ el('grid').innerHTML=hits.map((a,i)=>'<button data-idx="'+i+'" title="'+escapeText(a.key)+'" class="card"><div class="tile">'+(a.frames?trace(a.src,a.frames):'<img loading="lazy" alt="" src="'+a.src+'">')+''+(a.added?'<b>Новая</b>':a.old?'<b>14.1 R35</b>':'')+'</div><span class="tag">'+escapeText(a.key.split('/').pop())+'</span><div class="meta"><span>'+a.label+'</span><small>'+a.w+'×'+a.h+'</small></div></button>').join('');
+}
+function show(isBig){
+ dlg.className=isBig?'big':'';for (let key of ['prev','next','bg'])el(key).hidden=isBig;
+ if(!dlg.open) dlg.showModal(); dlg.scrollTop=0;
+}
+function trace(src,n){
+ const label=n===8?'Вентилятор':'Кардиограмма';
+ return '<div class="trace" role="img" aria-label="'+label+'" style="--frames:'+n+';--travel:'+(100*n/(n-1))+'%;background-image:url('+src+')"></div>'
+}
+
+function item(n){
+ index=(n+hits.length)%hits.length;const a=hits[index];
+ txt('name',a.label+' / '+a.key.split('/').pop()+'.png');
+ function img(t,src){return '<div class="panel"><b>'+t+'</b>'+(a.frames?trace(src,a.frames):'<img alt="'+t+'" src="'+src+'">')+'</div>'}
+ el('body').innerHTML='<div id="pair">'+(a.old?img('14.1 R34',a.old):'')+img('14.1 R35',a.src)+'</div><code>textures/'+escapeText(a.key)+'.png</code><p>'+a.w+' × '+a.h+' пикс. · Уникальных цветов без прозрачного фона — '+a.colors+'</p>'+(a.refs.length?'<strong>Связанные модели ('+a.refs.length+')</strong><div id="refs"></div>':'<p>Используется в клиентской отрисовке. Прямых ссылок из моделей нет.</p>');
+ if(a.refs.length)txt('refs',a.refs.join('\n'));el('pair').className=['','dark','light'][back];show(false);
+}
+el('bg').onclick=()=>{back=(back+1)%3;item(index)};
+el('prev').onclick=()=>item(index-1);el('next').onclick=()=>item(index+1);
+el('close').onclick=()=>dlg.close();dlg.onkeydown=e=>{if(!dlg.className&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();item(index+(e.key==='ArrowRight'?1:-1))}};
+el('grid').onclick=e=>{const b=e.target.closest('button');if(b)item(Number(b.dataset.idx))};
+el('query').oninput=refresh;el('order').onchange=refresh;
+el('compare').hidden=!boards.length;el('compare').onclick=()=>{txt('name','Торговые ряды · R35');el('body').innerHTML=boards.map(src=>'<img class="board" alt="Living Cities" src="'+src+'">').join('');show(true)};
+for(const [model,count] of warnings){
+ let btn=document.createElement('button');btn.textContent=model.split('/').pop()+' × '+count;
+ btn.onclick=()=>{group='Все';el('query').value='model='+model;buttons();refresh();el('query').focus()};el('issues').append(btn)}
+buttons();refresh();
+</script></html>

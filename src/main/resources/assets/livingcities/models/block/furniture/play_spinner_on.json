@@ -1,0 +1,79 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "dv_iron": "livingcities:block/furniture/dv_iron",
+  "particle": "#dv_iron"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0.25,
+    6
+   ],
+   "to": [
+    10,
+    3.5,
+    10
+   ],
+   "faces": {
+    "down": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "up": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ]
+    },
+    "north": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      12.5,
+      10,
+      15.75
+     ]
+    },
+    "south": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      12.5,
+      10,
+      15.75
+     ]
+    },
+    "west": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      12.5,
+      10,
+      15.75
+     ]
+    },
+    "east": {
+     "texture": "#dv_iron",
+     "uv": [
+      6,
+      12.5,
+      10,
+      15.75
+     ]
+    }
+   }
+  }
+ ]
+}

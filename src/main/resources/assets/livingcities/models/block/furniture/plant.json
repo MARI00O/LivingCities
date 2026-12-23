@@ -1,0 +1,186 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "plant": "livingcities:block/furniture/plant_ficus",
+  "pot": "livingcities:block/furniture/pot",
+  "soil": "livingcities:block/furniture/soil",
+  "particle": "#plant"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    6,
+    12
+   ],
+   "faces": {
+    "down": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ]
+    },
+    "north": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      10,
+      12,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      10,
+      12,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      10,
+      12,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#pot",
+     "uv": [
+      4,
+      10,
+      12,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    5.5,
+    5
+   ],
+   "to": [
+    11,
+    5.75,
+    11
+   ],
+   "faces": {
+    "up": {
+     "texture": "#soil",
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0.8,
+    5,
+    8
+   ],
+   "to": [
+    15.2,
+    21,
+    8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#plant",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#plant",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   },
+   "rotation": {
+    "angle": 45,
+    "axis": "y",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    8,
+    5,
+    0.8
+   ],
+   "to": [
+    8,
+    21,
+    15.2
+   ],
+   "faces": {
+    "west": {
+     "texture": "#plant",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#plant",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   },
+   "rotation": {
+    "angle": 45,
+    "axis": "y",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  }
+ ]
+}

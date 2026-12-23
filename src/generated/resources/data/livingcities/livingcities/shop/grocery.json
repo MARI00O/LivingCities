@@ -1,0 +1,121 @@
+{
+  "name": {
+    "translate": "shop.livingcities.grocery"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 140,
+      "item": {
+        "count": 1,
+        "id": "minecraft:apple"
+      },
+      "max_stock": 48,
+      "restock_amount": 24,
+      "sell_price_cents": 45
+    },
+    {
+      "buy_price_cents": 110,
+      "item": {
+        "count": 1,
+        "id": "minecraft:carrot"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 35
+    },
+    {
+      "buy_price_cents": 100,
+      "item": {
+        "count": 1,
+        "id": "minecraft:potato"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 30
+    },
+    {
+      "buy_price_cents": 100,
+      "item": {
+        "count": 1,
+        "id": "minecraft:beetroot"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 30
+    },
+    {
+      "buy_price_cents": 120,
+      "item": {
+        "count": 2,
+        "id": "minecraft:melon_slice"
+      },
+      "max_stock": 32,
+      "restock_amount": 16
+    },
+    {
+      "buy_price_cents": 160,
+      "item": {
+        "count": 4,
+        "id": "minecraft:sweet_berries"
+      },
+      "max_stock": 32,
+      "restock_amount": 16
+    },
+    {
+      "buy_price_cents": 150,
+      "item": {
+        "count": 2,
+        "id": "minecraft:egg"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 50
+    },
+    {
+      "buy_price_cents": 400,
+      "item": {
+        "count": 1,
+        "id": "minecraft:milk_bucket"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 380,
+      "item": {
+        "count": 1,
+        "id": "minecraft:cooked_cod"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 120
+    },
+    {
+      "buy_price_cents": 550,
+      "item": {
+        "count": 1,
+        "id": "minecraft:cooked_porkchop"
+      },
+      "max_stock": 16,
+      "restock_amount": 8,
+      "sell_price_cents": 180
+    },
+    {
+      "buy_price_cents": 450,
+      "item": {
+        "count": 1,
+        "id": "minecraft:mushroom_stew"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 80,
+      "item": {
+        "count": 1,
+        "id": "minecraft:sugar"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 30
+    }
+  ]
+}

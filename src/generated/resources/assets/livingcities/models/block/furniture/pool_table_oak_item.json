@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/pool_table_item",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_oak"
+  }
+}

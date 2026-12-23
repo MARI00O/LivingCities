@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "facing=east,half=lower,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 90
+    },
+    "facing=east,half=lower,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_lower",
+      "y": 90
+    },
+    "facing=east,half=upper,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 90
+    },
+    "facing=east,half=upper,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_upper",
+      "y": 90
+    },
+    "facing=north,half=lower,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack"
+    },
+    "facing=north,half=lower,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_lower"
+    },
+    "facing=north,half=lower,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_lower"
+    },
+    "facing=north,half=lower,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_lower"
+    },
+    "facing=north,half=lower,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_lower"
+    },
+    "facing=north,half=upper,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack"
+    },
+    "facing=north,half=upper,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_upper"
+    },
+    "facing=north,half=upper,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_upper"
+    },
+    "facing=north,half=upper,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_upper"
+    },
+    "facing=north,half=upper,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_upper"
+    },
+    "facing=south,half=lower,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 180
+    },
+    "facing=south,half=lower,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_lower",
+      "y": 180
+    },
+    "facing=south,half=upper,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 180
+    },
+    "facing=south,half=upper,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_upper",
+      "y": 180
+    },
+    "facing=west,half=lower,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 270
+    },
+    "facing=west,half=lower,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_lower",
+      "y": 270
+    },
+    "facing=west,half=upper,section=compact": {
+      "model": "livingcities:block/furniture/clothes_rack",
+      "y": 270
+    },
+    "facing=west,half=upper,section=left": {
+      "model": "livingcities:block/furniture/clothes_rack_left_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,section=middle": {
+      "model": "livingcities:block/furniture/clothes_rack_middle_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,section=right": {
+      "model": "livingcities:block/furniture/clothes_rack_right_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,section=single": {
+      "model": "livingcities:block/furniture/clothes_rack_single_upper",
+      "y": 270
+    }
+  }
+}

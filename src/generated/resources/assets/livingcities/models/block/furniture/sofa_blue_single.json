@@ -1,0 +1,7 @@
+{
+  "parent": "livingcities:block/furniture/sofa_single",
+  "textures": {
+    "fabric": "livingcities:block/furniture/upholstery_blue",
+    "padded": "livingcities:block/furniture/padded_blue"
+  }
+}

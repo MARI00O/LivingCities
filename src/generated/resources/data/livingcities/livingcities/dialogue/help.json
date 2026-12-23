@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.default.0",
+        "dialogue.livingcities.help_offer.default.1",
+        "dialogue.livingcities.help_offer.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "friend"
+        }
+      ],
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.friend.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "shy"
+          ]
+        }
+      ],
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.shy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.child.0",
+        "dialogue.livingcities.help_offer.child.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "elder"
+          ]
+        }
+      ],
+      "context": "help_offer",
+      "lines": [
+        "dialogue.livingcities.help_offer.elder.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "help_none",
+      "lines": [
+        "dialogue.livingcities.help_none.default.0",
+        "dialogue.livingcities.help_none.default.1",
+        "dialogue.livingcities.help_none.default.2"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "age",
+          "groups": [
+            "child"
+          ]
+        }
+      ],
+      "context": "help_none",
+      "lines": [
+        "dialogue.livingcities.help_none.child.0"
+      ],
+      "weight": 3.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "help_none",
+      "lines": [
+        "dialogue.livingcities.help_none.grumpy.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "help_limit",
+      "lines": [
+        "dialogue.livingcities.help_limit.default.0",
+        "dialogue.livingcities.help_limit.default.1"
+      ]
+    },
+    {
+      "context": "help_already",
+      "lines": [
+        "dialogue.livingcities.help_already.default.0",
+        "dialogue.livingcities.help_already.default.1"
+      ]
+    }
+  ]
+}

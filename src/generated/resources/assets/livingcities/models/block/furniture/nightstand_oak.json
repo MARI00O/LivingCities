@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/nightstand",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_oak"
+  }
+}

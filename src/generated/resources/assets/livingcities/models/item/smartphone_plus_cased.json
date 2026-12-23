@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "livingcities:item/phone_case_overlay",
+    "layer1": "livingcities:item/smartphone_plus"
+  }
+}

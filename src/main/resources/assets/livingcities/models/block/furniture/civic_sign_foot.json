@@ -1,0 +1,173 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "cv_back": "livingcities:block/furniture/cv_back",
+  "cv_brass": "livingcities:block/furniture/cv_brass",
+  "cv_navy": "livingcities:block/furniture/cv_navy",
+  "cv_title": "livingcities:block/furniture/cv_title",
+  "particle": "#cv_navy"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    3,
+    14.5
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cv_title",
+     "uv": [
+      8.0,
+      0,
+      16.0,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#cv_back",
+     "uv": [
+      0.0,
+      0,
+      8.0,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#cv_navy",
+     "uv": [
+      14.5,
+      3,
+      16,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2.625,
+    14.25
+   ],
+   "to": [
+    16,
+    3.0,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      0,
+      16,
+      1.75
+     ]
+    },
+    "up": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      14.25,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      13.0,
+      16,
+      13.375
+     ]
+    },
+    "south": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      13.0,
+      16,
+      13.375
+     ]
+    },
+    "west": {
+     "texture": "#cv_brass",
+     "uv": [
+      14.25,
+      13.0,
+      16,
+      13.375
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    13,
+    14.25
+   ],
+   "to": [
+    16,
+    13.375,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      0,
+      16,
+      1.75
+     ]
+    },
+    "up": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      14.25,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      2.625,
+      16,
+      3
+     ]
+    },
+    "south": {
+     "texture": "#cv_brass",
+     "uv": [
+      0,
+      2.625,
+      16,
+      3
+     ]
+    },
+    "west": {
+     "texture": "#cv_brass",
+     "uv": [
+      14.25,
+      2.625,
+      16,
+      3
+     ]
+    }
+   }
+  }
+ ]
+}

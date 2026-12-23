@@ -1,0 +1,302 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "fd_brass": "livingcities:block/furniture/fd_brass",
+  "fd_flame": "livingcities:block/furniture/lcw_flame",
+  "fd_pewter": "livingcities:block/furniture/fd_pewter",
+  "fd_red": "livingcities:block/furniture/fd_red",
+  "fd_station": "livingcities:block/furniture/fd_station",
+  "fd_wine": "livingcities:block/furniture/fd_wine",
+  "particle": "#fd_red"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    2,
+    15
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fd_pewter",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "up": {
+     "texture": "#fd_pewter",
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#fd_pewter",
+     "uv": [
+      0,
+      2,
+      16,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#fd_pewter",
+     "uv": [
+      0,
+      2,
+      16,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#fd_pewter",
+     "uv": [
+      0,
+      2,
+      1,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2.25,
+    14.625
+   ],
+   "to": [
+    15.75,
+    13.75,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fd_red",
+     "uv": [
+      0,
+      1,
+      15.75,
+      1.375
+     ]
+    },
+    "up": {
+     "texture": "#fd_red",
+     "uv": [
+      0,
+      14.625,
+      15.75,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#fd_station",
+     "uv": [
+      0.0,
+      0,
+      8.0,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#fd_red",
+     "uv": [
+      1,
+      2.25,
+      1.375,
+      13.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    4,
+    14.25
+   ],
+   "to": [
+    14,
+    12,
+    14.625
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fd_wine",
+     "uv": [
+      7,
+      1.375,
+      14,
+      1.75
+     ]
+    },
+    "up": {
+     "texture": "#fd_wine",
+     "uv": [
+      7,
+      14.25,
+      14,
+      14.625
+     ]
+    },
+    "north": {
+     "texture": "#fd_flame",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#fd_wine",
+     "uv": [
+      14.25,
+      4,
+      14.625,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#fd_wine",
+     "uv": [
+      1.375,
+      4,
+      1.75,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    14.75,
+    2.875,
+    14.125
+   ],
+   "to": [
+    15.25,
+    3.375,
+    14.625
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.75,
+      1.375,
+      15.25,
+      1.875
+     ]
+    },
+    "up": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.75,
+      14.125,
+      15.25,
+      14.625
+     ]
+    },
+    "north": {
+     "texture": "#fd_brass",
+     "uv": [
+      0.75,
+      12.625,
+      1.25,
+      13.125
+     ]
+    },
+    "west": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.125,
+      12.625,
+      14.625,
+      13.125
+     ]
+    },
+    "east": {
+     "texture": "#fd_brass",
+     "uv": [
+      1.375,
+      12.625,
+      1.875,
+      13.125
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    14.75,
+    12.625,
+    14.125
+   ],
+   "to": [
+    15.25,
+    13.125,
+    14.625
+   ],
+   "faces": {
+    "down": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.75,
+      1.375,
+      15.25,
+      1.875
+     ]
+    },
+    "up": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.75,
+      14.125,
+      15.25,
+      14.625
+     ]
+    },
+    "north": {
+     "texture": "#fd_brass",
+     "uv": [
+      0.75,
+      2.875,
+      1.25,
+      3.375
+     ]
+    },
+    "west": {
+     "texture": "#fd_brass",
+     "uv": [
+      14.125,
+      2.875,
+      14.625,
+      3.375
+     ]
+    },
+    "east": {
+     "texture": "#fd_brass",
+     "uv": [
+      1.375,
+      2.875,
+      1.875,
+      3.375
+     ]
+    }
+   }
+  }
+ ]
+}

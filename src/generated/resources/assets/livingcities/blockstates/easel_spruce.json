@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/easel_spruce",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/easel_spruce"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/easel_spruce",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/easel_spruce",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "context": "flirt_success",
+      "lines": [
+        "dialogue.livingcities.flirt_success.default.0",
+        "dialogue.livingcities.flirt_success.default.1",
+        "dialogue.livingcities.flirt_success.default.2",
+        "dialogue.livingcities.flirt_success.default.3"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "shy"
+          ]
+        }
+      ],
+      "context": "flirt_success",
+      "lines": [
+        "dialogue.livingcities.flirt_success.shy.0",
+        "dialogue.livingcities.flirt_success.shy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "min": "partner"
+        }
+      ],
+      "context": "flirt_success",
+      "lines": [
+        "dialogue.livingcities.flirt_success.partner.0",
+        "dialogue.livingcities.flirt_success.partner.1"
+      ],
+      "weight": 3.0
+    },
+    {
+      "context": "flirt_fail",
+      "lines": [
+        "dialogue.livingcities.flirt_fail.default.0",
+        "dialogue.livingcities.flirt_fail.default.1",
+        "dialogue.livingcities.flirt_fail.default.2",
+        "dialogue.livingcities.flirt_fail.default.3"
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "type": "traits",
+          "any": [
+            "grumpy"
+          ]
+        }
+      ],
+      "context": "flirt_fail",
+      "lines": [
+        "dialogue.livingcities.flirt_fail.grumpy.0",
+        "dialogue.livingcities.flirt_fail.grumpy.1"
+      ],
+      "weight": 2.0
+    },
+    {
+      "conditions": [
+        {
+          "type": "relationship",
+          "max": "stranger"
+        }
+      ],
+      "context": "flirt_fail",
+      "lines": [
+        "dialogue.livingcities.flirt_fail.stranger.0"
+      ],
+      "weight": 2.0
+    },
+    {
+      "context": "flirt_taken",
+      "lines": [
+        "dialogue.livingcities.flirt_taken.default.0",
+        "dialogue.livingcities.flirt_taken.default.1"
+      ]
+    },
+    {
+      "context": "flirt_limit",
+      "lines": [
+        "dialogue.livingcities.flirt_limit.default.0",
+        "dialogue.livingcities.flirt_limit.default.1"
+      ]
+    },
+    {
+      "context": "partner_yes",
+      "lines": [
+        "dialogue.livingcities.partner_yes.default.0",
+        "dialogue.livingcities.partner_yes.default.1",
+        "dialogue.livingcities.partner_yes.default.2"
+      ]
+    },
+    {
+      "context": "partner_no",
+      "lines": [
+        "dialogue.livingcities.partner_no.default.0",
+        "dialogue.livingcities.partner_no.default.1",
+        "dialogue.livingcities.partner_no.default.2"
+      ]
+    }
+  ]
+}

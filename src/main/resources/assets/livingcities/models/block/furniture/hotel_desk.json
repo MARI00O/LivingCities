@@ -1,0 +1,445 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "ly_brass": "livingcities:block/furniture/ly_brass",
+  "ly_bronze": "livingcities:block/furniture/ly_bronze",
+  "ly_crest": "livingcities:block/furniture/ly_crest",
+  "ly_edge": "livingcities:block/furniture/ly_edge",
+  "ly_flute": "livingcities:block/furniture/ly_flute",
+  "ly_gold": "livingcities:block/furniture/ly_gold",
+  "ly_ivory": "livingcities:block/furniture/ly_ivory",
+  "ly_marble": "livingcities:block/furniture/ly_marble",
+  "ly_panel": "livingcities:block/furniture/ly_panel",
+  "ly_plum": "livingcities:block/furniture/ly_plum",
+  "ly_rail": "livingcities:block/furniture/ly_rail",
+  "ly_staff": "livingcities:block/furniture/ly_staff",
+  "ly_stone": "livingcities:block/furniture/ly_stone",
+  "particle": "#ly_plum"
+ },
+ "elements": [
+  {
+   "from": [
+    0.25,
+    0,
+    1.25
+   ],
+   "to": [
+    15.75,
+    1,
+    14.75
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_stone",
+     "uv": [
+      0.25,
+      1.25,
+      15.75,
+      14.75
+     ]
+    },
+    "north": {
+     "texture": "#ly_stone",
+     "uv": [
+      0.25,
+      15,
+      15.75,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#ly_stone",
+     "uv": [
+      0.25,
+      15,
+      15.75,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_stone",
+     "uv": [
+      1.25,
+      15,
+      14.75,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#ly_stone",
+     "uv": [
+      1.25,
+      15,
+      14.75,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1,
+    1
+   ],
+   "to": [
+    16,
+    1.5,
+    15
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_brass",
+     "uv": [
+      0,
+      1,
+      16,
+      15
+     ]
+    },
+    "up": {
+     "texture": "#ly_brass",
+     "uv": [
+      0,
+      1,
+      16,
+      15
+     ]
+    },
+    "north": {
+     "texture": "#ly_brass",
+     "uv": [
+      0,
+      14.5,
+      16,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#ly_brass",
+     "uv": [
+      0,
+      14.5,
+      16,
+      15
+     ]
+    },
+    "west": {
+     "texture": "#ly_brass",
+     "uv": [
+      1,
+      14.5,
+      15,
+      15
+     ]
+    },
+    "east": {
+     "texture": "#ly_brass",
+     "uv": [
+      1,
+      14.5,
+      15,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1.5,
+    1.5
+   ],
+   "to": [
+    16,
+    13.25,
+    14.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ly_flute",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#ly_staff",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_flute",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#ly_flute",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    13.25,
+    0.875
+   ],
+   "to": [
+    16,
+    14,
+    15.125
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_gold",
+     "uv": [
+      0,
+      0.875,
+      16,
+      15.125
+     ]
+    },
+    "north": {
+     "texture": "#ly_rail",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#ly_rail",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_gold",
+     "uv": [
+      0.875,
+      2,
+      15.125,
+      2.75
+     ]
+    },
+    "east": {
+     "texture": "#ly_gold",
+     "uv": [
+      0.875,
+      2,
+      15.125,
+      2.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_ivory",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#ly_marble",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#ly_edge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#ly_edge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_edge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#ly_edge",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3.75,
+    3.75,
+    1
+   ],
+   "to": [
+    12.25,
+    11.625,
+    1.5
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_bronze",
+     "uv": [
+      3.75,
+      14.5,
+      12.25,
+      15
+     ]
+    },
+    "up": {
+     "texture": "#ly_bronze",
+     "uv": [
+      3.75,
+      1,
+      12.25,
+      1.5
+     ]
+    },
+    "north": {
+     "texture": "#ly_panel",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_bronze",
+     "uv": [
+      1,
+      4.375,
+      1.5,
+      12.25
+     ]
+    },
+    "east": {
+     "texture": "#ly_bronze",
+     "uv": [
+      14.5,
+      4.375,
+      15,
+      12.25
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.25,
+    5,
+    0.875
+   ],
+   "to": [
+    10.75,
+    10.5,
+    1
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ly_plum",
+     "uv": [
+      5.25,
+      15,
+      10.75,
+      15.125
+     ]
+    },
+    "up": {
+     "texture": "#ly_plum",
+     "uv": [
+      5.25,
+      0.875,
+      10.75,
+      1
+     ]
+    },
+    "north": {
+     "texture": "#ly_crest",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#ly_plum",
+     "uv": [
+      0.875,
+      5.5,
+      1,
+      11
+     ]
+    },
+    "east": {
+     "texture": "#ly_plum",
+     "uv": [
+      15,
+      5.5,
+      15.125,
+      11
+     ]
+    }
+   }
+  }
+ ]
+}

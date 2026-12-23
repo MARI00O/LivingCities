@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=east,signal=green": {
+      "model": "livingcities:block/traffic_light_green",
+      "y": 90
+    },
+    "facing=east,signal=red": {
+      "model": "livingcities:block/traffic_light_red",
+      "y": 90
+    },
+    "facing=east,signal=yellow": {
+      "model": "livingcities:block/traffic_light_yellow",
+      "y": 90
+    },
+    "facing=north,signal=green": {
+      "model": "livingcities:block/traffic_light_green"
+    },
+    "facing=north,signal=red": {
+      "model": "livingcities:block/traffic_light_red"
+    },
+    "facing=north,signal=yellow": {
+      "model": "livingcities:block/traffic_light_yellow"
+    },
+    "facing=south,signal=green": {
+      "model": "livingcities:block/traffic_light_green",
+      "y": 180
+    },
+    "facing=south,signal=red": {
+      "model": "livingcities:block/traffic_light_red",
+      "y": 180
+    },
+    "facing=south,signal=yellow": {
+      "model": "livingcities:block/traffic_light_yellow",
+      "y": 180
+    },
+    "facing=west,signal=green": {
+      "model": "livingcities:block/traffic_light_green",
+      "y": 270
+    },
+    "facing=west,signal=red": {
+      "model": "livingcities:block/traffic_light_red",
+      "y": 270
+    },
+    "facing=west,signal=yellow": {
+      "model": "livingcities:block/traffic_light_yellow",
+      "y": 270
+    }
+  }
+}

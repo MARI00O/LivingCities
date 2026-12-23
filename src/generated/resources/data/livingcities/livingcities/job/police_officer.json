@@ -1,0 +1,272 @@
+{
+  "description": {
+    "translate": "job.livingcities.police_officer.description"
+  },
+  "employers": [
+    "police_officer"
+  ],
+  "icon": "minecraft:iron_sword",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.police_officer.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.police_officer.q0.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.police_officer.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.police_officer.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.police_officer.q1.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.police_officer.q1.a1"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.police_officer.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.police_officer.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.police_officer.level.0"
+      },
+      "wage": 1700
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.police_officer.level.1"
+      },
+      "wage": 2200,
+      "xp": 90
+    },
+    {
+      "shifts": 9,
+      "title": {
+        "translate": "job.livingcities.police_officer.level.2"
+      },
+      "wage": 2900,
+      "xp": 250
+    },
+    {
+      "shifts": 20,
+      "title": {
+        "translate": "job.livingcities.police_officer.level.3"
+      },
+      "wage": 3700,
+      "xp": 550
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.police_officer.name"
+  },
+  "pass_score": 3,
+  "requirements": {
+    "min_reputation": 100,
+    "no_fine": true
+  },
+  "shift": {
+    "end": 22,
+    "start": 14
+  },
+  "task": {
+    "type": "patrol",
+    "entries": [
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.wallet"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.statement"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.lost_child"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.stay_with_child"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.noise"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.warn"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.accident"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.secure"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.directions"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.directions"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.suspicious"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.check"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.cat"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.firefighters"
+          }
+        ]
+      },
+      {
+        "label": {
+          "translate": "job.livingcities.police_officer.report.found_bag"
+        },
+        "parts": [
+          {
+            "translate": "job.livingcities.police_officer.reaction.lost_property"
+          }
+        ]
+      }
+    ],
+    "pay": 300,
+    "range": 72,
+    "size": 5,
+    "xp": 4
+  },
+  "workplaces": [
+    "police_station"
+  ]
+}

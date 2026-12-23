@@ -1,0 +1,1575 @@
+{
+  "air_valve": {
+    "sounds": [
+      "livingcities:air_valve_1",
+      "livingcities:air_valve_2"
+    ],
+    "subtitle": "subtitles.livingcities.air_valve"
+  },
+  "appliance": {
+    "sounds": [
+      "livingcities:appliance_1",
+      "livingcities:appliance_2"
+    ],
+    "subtitle": "subtitles.livingcities.appliance"
+  },
+  "appliance_stop": {
+    "sounds": [
+      "livingcities:appliance_stop_1",
+      "livingcities:appliance_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.appliance_stop"
+  },
+  "arcade_prize": {
+    "sounds": [
+      "livingcities:arcade_prize_1"
+    ],
+    "subtitle": "subtitles.livingcities.arcade_prize"
+  },
+  "arcade_score": {
+    "sounds": [
+      "livingcities:arcade_score_1"
+    ],
+    "subtitle": "subtitles.livingcities.arcade_score"
+  },
+  "archive_catch": {
+    "sounds": [
+      "livingcities:archive_catch_1",
+      "livingcities:archive_catch_2"
+    ],
+    "subtitle": "subtitles.livingcities.archive_catch"
+  },
+  "archive_slide": {
+    "sounds": [
+      "livingcities:archive_slide_1",
+      "livingcities:archive_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.archive_slide"
+  },
+  "armory_latch": {
+    "sounds": [
+      "livingcities:armory_latch_1",
+      "livingcities:armory_latch_2"
+    ],
+    "subtitle": "subtitles.livingcities.armory_latch"
+  },
+  "armory_unlock": {
+    "sounds": [
+      "livingcities:armory_unlock_1",
+      "livingcities:armory_unlock_2"
+    ],
+    "subtitle": "subtitles.livingcities.armory_unlock"
+  },
+  "atm_cash": {
+    "sounds": [
+      "livingcities:atm_cash_1",
+      "livingcities:atm_cash_2"
+    ],
+    "subtitle": "subtitles.livingcities.atm_cash"
+  },
+  "atm_deposit": {
+    "sounds": [
+      "livingcities:atm_deposit_1",
+      "livingcities:atm_deposit_2"
+    ],
+    "subtitle": "subtitles.livingcities.atm_deposit"
+  },
+  "atm_done": {
+    "sounds": [
+      "livingcities:atm_done_1"
+    ],
+    "subtitle": "subtitles.livingcities.atm_done"
+  },
+  "atm_error": {
+    "sounds": [
+      "livingcities:atm_error_1"
+    ],
+    "subtitle": "subtitles.livingcities.atm_error"
+  },
+  "atm_key": {
+    "sounds": [
+      "livingcities:atm_key_1",
+      "livingcities:atm_key_2"
+    ],
+    "subtitle": "subtitles.livingcities.atm_key"
+  },
+  "atm_prompt": {
+    "sounds": [
+      "livingcities:atm_prompt_1"
+    ],
+    "subtitle": "subtitles.livingcities.atm_prompt"
+  },
+  "atm_read": {
+    "sounds": [
+      "livingcities:atm_read_1",
+      "livingcities:atm_read_2"
+    ],
+    "subtitle": "subtitles.livingcities.atm_read"
+  },
+  "bag_crease": {
+    "sounds": [
+      "livingcities:bag_crease_1",
+      "livingcities:bag_crease_2",
+      "livingcities:bag_crease_3"
+    ],
+    "subtitle": "subtitles.livingcities.bag_crease"
+  },
+  "bag_set": {
+    "sounds": [
+      "livingcities:bag_set_1",
+      "livingcities:bag_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.bag_set"
+  },
+  "bag_unfold": {
+    "sounds": [
+      "livingcities:bag_unfold_1",
+      "livingcities:bag_unfold_2",
+      "livingcities:bag_unfold_3"
+    ],
+    "subtitle": "subtitles.livingcities.bag_unfold"
+  },
+  "bandage_wrap": {
+    "sounds": [
+      "livingcities:bandage_wrap_1",
+      "livingcities:bandage_wrap_2",
+      "livingcities:bandage_wrap_3"
+    ],
+    "subtitle": "subtitles.livingcities.bandage_wrap"
+  },
+  "bay_drawer": {
+    "sounds": [
+      "livingcities:bay_drawer_1",
+      "livingcities:bay_drawer_2"
+    ],
+    "subtitle": "subtitles.livingcities.bay_drawer"
+  },
+  "bay_stop": {
+    "sounds": [
+      "livingcities:bay_stop_1",
+      "livingcities:bay_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.bay_stop"
+  },
+  "belt_drive": {
+    "sounds": [
+      "livingcities:belt_drive_1",
+      "livingcities:belt_drive_2"
+    ],
+    "subtitle": "subtitles.livingcities.belt_drive"
+  },
+  "bench_flex": {
+    "sounds": [
+      "livingcities:bench_flex_1",
+      "livingcities:bench_flex_2",
+      "livingcities:bench_flex_3"
+    ],
+    "subtitle": "subtitles.livingcities.bench_flex"
+  },
+  "bill_feed": {
+    "sounds": [
+      "livingcities:bill_feed_1",
+      "livingcities:bill_feed_2",
+      "livingcities:bill_feed_3"
+    ],
+    "subtitle": "subtitles.livingcities.bill_feed"
+  },
+  "bin_empty": {
+    "sounds": [
+      "livingcities:bin_empty_1",
+      "livingcities:bin_empty_2"
+    ],
+    "subtitle": "subtitles.livingcities.bin_empty"
+  },
+  "bin_latch": {
+    "sounds": [
+      "livingcities:bin_latch_1",
+      "livingcities:bin_latch_2"
+    ],
+    "subtitle": "subtitles.livingcities.bin_latch"
+  },
+  "bin_unlatch": {
+    "sounds": [
+      "livingcities:bin_unlatch_1",
+      "livingcities:bin_unlatch_2"
+    ],
+    "subtitle": "subtitles.livingcities.bin_unlatch"
+  },
+  "book_set": {
+    "sounds": [
+      "livingcities:book_set_1",
+      "livingcities:book_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.book_set"
+  },
+  "book_tap": {
+    "sounds": [
+      "livingcities:book_tap_1",
+      "livingcities:book_tap_2"
+    ],
+    "subtitle": "subtitles.livingcities.book_tap"
+  },
+  "breaker_off": {
+    "sounds": [
+      "livingcities:breaker_off_1",
+      "livingcities:breaker_off_2"
+    ],
+    "subtitle": "subtitles.livingcities.breaker_off"
+  },
+  "breaker_on": {
+    "sounds": [
+      "livingcities:breaker_on_1",
+      "livingcities:breaker_on_2"
+    ],
+    "subtitle": "subtitles.livingcities.breaker_on"
+  },
+  "brochure": {
+    "sounds": [
+      "livingcities:brochure_1",
+      "livingcities:brochure_2",
+      "livingcities:brochure_3"
+    ],
+    "subtitle": "subtitles.livingcities.brochure"
+  },
+  "camera_pan": {
+    "sounds": [
+      "livingcities:camera_pan_1",
+      "livingcities:camera_pan_2"
+    ],
+    "subtitle": "subtitles.livingcities.camera_pan"
+  },
+  "camera_stop": {
+    "sounds": [
+      "livingcities:camera_stop_1",
+      "livingcities:camera_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.camera_stop"
+  },
+  "card_accept": {
+    "sounds": [
+      "livingcities:card_accept_1"
+    ],
+    "subtitle": "subtitles.livingcities.card_accept"
+  },
+  "cart_close": {
+    "sounds": [
+      "livingcities:cart_close_1",
+      "livingcities:cart_close_2"
+    ],
+    "subtitle": "subtitles.livingcities.cart_close"
+  },
+  "cart_open": {
+    "sounds": [
+      "livingcities:cart_open_1",
+      "livingcities:cart_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.cart_open"
+  },
+  "cart_wheels": {
+    "sounds": [
+      "livingcities:cart_wheels_1",
+      "livingcities:cart_wheels_2"
+    ],
+    "subtitle": "subtitles.livingcities.cart_wheels"
+  },
+  "case_unzip": {
+    "sounds": [
+      "livingcities:case_unzip_1",
+      "livingcities:case_unzip_2"
+    ],
+    "subtitle": "subtitles.livingcities.case_unzip"
+  },
+  "case_zip": {
+    "sounds": [
+      "livingcities:case_zip_1",
+      "livingcities:case_zip_2"
+    ],
+    "subtitle": "subtitles.livingcities.case_zip"
+  },
+  "cash_drawer": {
+    "sounds": [
+      "livingcities:cash_drawer_1",
+      "livingcities:cash_drawer_2"
+    ],
+    "subtitle": "subtitles.livingcities.cash_drawer"
+  },
+  "cash_register": {
+    "sounds": [
+      "livingcities:cash_register"
+    ],
+    "subtitle": "subtitles.livingcities.cash_register"
+  },
+  "cast_lift": {
+    "sounds": [
+      "livingcities:cast_lift_1",
+      "livingcities:cast_lift_2"
+    ],
+    "subtitle": "subtitles.livingcities.cast_lift"
+  },
+  "cast_set": {
+    "sounds": [
+      "livingcities:cast_set_1",
+      "livingcities:cast_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.cast_set"
+  },
+  "cast_tap": {
+    "sounds": [
+      "livingcities:cast_tap_1",
+      "livingcities:cast_tap_2",
+      "livingcities:cast_tap_3"
+    ],
+    "subtitle": "subtitles.livingcities.cast_tap"
+  },
+  "chalk_erase": {
+    "sounds": [
+      "livingcities:chalk_erase_1",
+      "livingcities:chalk_erase_2"
+    ],
+    "subtitle": "subtitles.livingcities.chalk_erase"
+  },
+  "chalk_write": {
+    "sounds": [
+      "livingcities:chalk_write_1",
+      "livingcities:chalk_write_2",
+      "livingcities:chalk_write_3"
+    ],
+    "subtitle": "subtitles.livingcities.chalk_write"
+  },
+  "chart_accept": {
+    "sounds": [
+      "livingcities:chart_accept_1",
+      "livingcities:chart_accept_2"
+    ],
+    "subtitle": "subtitles.livingcities.chart_accept"
+  },
+  "chart_open": {
+    "sounds": [
+      "livingcities:chart_open_1",
+      "livingcities:chart_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.chart_open"
+  },
+  "chart_review": {
+    "sounds": [
+      "livingcities:chart_review_1",
+      "livingcities:chart_review_2"
+    ],
+    "subtitle": "subtitles.livingcities.chart_review"
+  },
+  "clock_chime": {
+    "sounds": [
+      "livingcities:clock_chime_1"
+    ],
+    "subtitle": "subtitles.livingcities.clock_chime"
+  },
+  "clock_tick": {
+    "sounds": [
+      "livingcities:clock_tick_1",
+      "livingcities:clock_tick_2"
+    ],
+    "subtitle": "subtitles.livingcities.clock_tick"
+  },
+  "coffee_sip": {
+    "sounds": [
+      "livingcities:coffee_sip_1",
+      "livingcities:coffee_sip_2",
+      "livingcities:coffee_sip_3"
+    ],
+    "subtitle": "subtitles.livingcities.coffee_sip"
+  },
+  "compressor_run": {
+    "sounds": [
+      "livingcities:compressor_run_1",
+      "livingcities:compressor_run_2"
+    ],
+    "subtitle": "subtitles.livingcities.compressor_run"
+  },
+  "computer_off": {
+    "sounds": [
+      "livingcities:computer_off_1"
+    ],
+    "subtitle": "subtitles.livingcities.computer_off"
+  },
+  "computer_on": {
+    "sounds": [
+      "livingcities:computer_on_1"
+    ],
+    "subtitle": "subtitles.livingcities.computer_on"
+  },
+  "cuff_chain": {
+    "sounds": [
+      "livingcities:cuff_chain_1",
+      "livingcities:cuff_chain_2",
+      "livingcities:cuff_chain_3"
+    ],
+    "subtitle": "subtitles.livingcities.cuff_chain"
+  },
+  "cup_clink": {
+    "sounds": [
+      "livingcities:cup_clink_1",
+      "livingcities:cup_clink_2"
+    ],
+    "subtitle": "subtitles.livingcities.cup_clink"
+  },
+  "cupboard": {
+    "sounds": [
+      "livingcities:cupboard_1",
+      "livingcities:cupboard_2"
+    ],
+    "subtitle": "subtitles.livingcities.cupboard"
+  },
+  "cupboard_stop": {
+    "sounds": [
+      "livingcities:cupboard_stop_1",
+      "livingcities:cupboard_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.cupboard_stop"
+  },
+  "curtain": {
+    "sounds": [
+      "livingcities:curtain_1",
+      "livingcities:curtain_2"
+    ],
+    "subtitle": "subtitles.livingcities.curtain"
+  },
+  "dart": {
+    "sounds": [
+      "livingcities:dart_1",
+      "livingcities:dart_2"
+    ],
+    "subtitle": "subtitles.livingcities.dart"
+  },
+  "desk_chime": {
+    "sounds": [
+      "livingcities:desk_chime_1",
+      "livingcities:desk_chime_2",
+      "livingcities:desk_chime_3"
+    ],
+    "subtitle": "subtitles.livingcities.desk_chime"
+  },
+  "device_plug": {
+    "sounds": [
+      "livingcities:device_plug_1"
+    ],
+    "subtitle": "subtitles.livingcities.device_plug"
+  },
+  "device_unplug": {
+    "sounds": [
+      "livingcities:device_unplug_1"
+    ],
+    "subtitle": "subtitles.livingcities.device_unplug"
+  },
+  "diagnostic_beep": {
+    "sounds": [
+      "livingcities:diagnostic_beep"
+    ],
+    "subtitle": "subtitles.livingcities.diagnostic_beep"
+  },
+  "dispatch_in": {
+    "sounds": [
+      "livingcities:dispatch_in_1",
+      "livingcities:dispatch_in_2",
+      "livingcities:dispatch_in_3"
+    ],
+    "subtitle": "subtitles.livingcities.dispatch_in"
+  },
+  "dispatch_out": {
+    "sounds": [
+      "livingcities:dispatch_out_1",
+      "livingcities:dispatch_out_2"
+    ],
+    "subtitle": "subtitles.livingcities.dispatch_out"
+  },
+  "dock_call": {
+    "sounds": [
+      "livingcities:dock_call_1",
+      "livingcities:dock_call_2"
+    ],
+    "subtitle": "subtitles.livingcities.dock_call"
+  },
+  "door_glide": {
+    "sounds": [
+      "livingcities:door_glide_1",
+      "livingcities:door_glide_2"
+    ],
+    "subtitle": "subtitles.livingcities.door_glide"
+  },
+  "door_seal": {
+    "sounds": [
+      "livingcities:door_seal_1",
+      "livingcities:door_seal_2"
+    ],
+    "subtitle": "subtitles.livingcities.door_seal"
+  },
+  "drain_drip": {
+    "sounds": [
+      "livingcities:drain_drip_1",
+      "livingcities:drain_drip_2",
+      "livingcities:drain_drip_3"
+    ],
+    "subtitle": "subtitles.livingcities.drain_drip"
+  },
+  "drawer_stop": {
+    "sounds": [
+      "livingcities:drawer_stop_1",
+      "livingcities:drawer_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.drawer_stop"
+  },
+  "encode_card": {
+    "sounds": [
+      "livingcities:encode_card_1",
+      "livingcities:encode_card_2"
+    ],
+    "subtitle": "subtitles.livingcities.encode_card"
+  },
+  "entry_chime": {
+    "sounds": [
+      "livingcities:entry_chime_1",
+      "livingcities:entry_chime_2"
+    ],
+    "subtitle": "subtitles.livingcities.entry_chime"
+  },
+  "entry_key": {
+    "sounds": [
+      "livingcities:entry_key_1",
+      "livingcities:entry_key_2",
+      "livingcities:entry_key_3"
+    ],
+    "subtitle": "subtitles.livingcities.entry_key"
+  },
+  "entry_reply": {
+    "sounds": [
+      "livingcities:entry_reply_1",
+      "livingcities:entry_reply_2"
+    ],
+    "subtitle": "subtitles.livingcities.entry_reply"
+  },
+  "espresso": {
+    "sounds": [
+      "livingcities:espresso_1",
+      "livingcities:espresso_2"
+    ],
+    "subtitle": "subtitles.livingcities.espresso"
+  },
+  "evidence_open": {
+    "sounds": [
+      "livingcities:evidence_open_1",
+      "livingcities:evidence_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.evidence_open"
+  },
+  "evidence_seal": {
+    "sounds": [
+      "livingcities:evidence_seal_1",
+      "livingcities:evidence_seal_2"
+    ],
+    "subtitle": "subtitles.livingcities.evidence_seal"
+  },
+  "fabric_rustle": {
+    "sounds": [
+      "livingcities:fabric_rustle_1",
+      "livingcities:fabric_rustle_2"
+    ],
+    "subtitle": "subtitles.livingcities.fabric_rustle"
+  },
+  "fan_start": {
+    "sounds": [
+      "livingcities:fan_start_1"
+    ],
+    "subtitle": "subtitles.livingcities.fan_start"
+  },
+  "fan_stop": {
+    "sounds": [
+      "livingcities:fan_stop_1"
+    ],
+    "subtitle": "subtitles.livingcities.fan_stop"
+  },
+  "file_lift": {
+    "sounds": [
+      "livingcities:file_lift_1",
+      "livingcities:file_lift_2"
+    ],
+    "subtitle": "subtitles.livingcities.file_lift"
+  },
+  "file_return": {
+    "sounds": [
+      "livingcities:file_return_1",
+      "livingcities:file_return_2"
+    ],
+    "subtitle": "subtitles.livingcities.file_return"
+  },
+  "fire_crackle": {
+    "sounds": [
+      "livingcities:fire_crackle_1",
+      "livingcities:fire_crackle_2",
+      "livingcities:fire_crackle_3"
+    ],
+    "subtitle": "subtitles.livingcities.fire_crackle"
+  },
+  "fire_out": {
+    "sounds": [
+      "livingcities:fire_out_1",
+      "livingcities:fire_out_2"
+    ],
+    "subtitle": "subtitles.livingcities.fire_out"
+  },
+  "fountain_ripple": {
+    "sounds": [
+      "livingcities:fountain_ripple_1",
+      "livingcities:fountain_ripple_2",
+      "livingcities:fountain_ripple_3"
+    ],
+    "subtitle": "subtitles.livingcities.fountain_ripple"
+  },
+  "fountain_start": {
+    "sounds": [
+      "livingcities:fountain_start_1",
+      "livingcities:fountain_start_2"
+    ],
+    "subtitle": "subtitles.livingcities.fountain_start"
+  },
+  "fountain_stop": {
+    "sounds": [
+      "livingcities:fountain_stop_1",
+      "livingcities:fountain_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.fountain_stop"
+  },
+  "freezer_slide": {
+    "sounds": [
+      "livingcities:freezer_slide_1",
+      "livingcities:freezer_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.freezer_slide"
+  },
+  "freezer_stop": {
+    "sounds": [
+      "livingcities:freezer_stop_1",
+      "livingcities:freezer_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.freezer_stop"
+  },
+  "fridge_open": {
+    "sounds": [
+      "livingcities:fridge_open_1",
+      "livingcities:fridge_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.fridge_open"
+  },
+  "fridge_shut": {
+    "sounds": [
+      "livingcities:fridge_shut_1",
+      "livingcities:fridge_shut_2"
+    ],
+    "subtitle": "subtitles.livingcities.fridge_shut"
+  },
+  "furniture_move": {
+    "sounds": [
+      "livingcities:furniture_move_1",
+      "livingcities:furniture_move_2"
+    ],
+    "subtitle": "subtitles.livingcities.furniture_move"
+  },
+  "glass_lift": {
+    "sounds": [
+      "livingcities:glass_lift_1",
+      "livingcities:glass_lift_2"
+    ],
+    "subtitle": "subtitles.livingcities.glass_lift"
+  },
+  "glass_set": {
+    "sounds": [
+      "livingcities:glass_set_1",
+      "livingcities:glass_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.glass_set"
+  },
+  "glass_slide": {
+    "sounds": [
+      "livingcities:glass_slide_1",
+      "livingcities:glass_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.glass_slide"
+  },
+  "glass_stop": {
+    "sounds": [
+      "livingcities:glass_stop_1",
+      "livingcities:glass_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.glass_stop"
+  },
+  "glass_tap": {
+    "sounds": [
+      "livingcities:glass_tap_1",
+      "livingcities:glass_tap_2"
+    ],
+    "subtitle": "subtitles.livingcities.glass_tap"
+  },
+  "grate_step": {
+    "sounds": [
+      "livingcities:grate_step_1",
+      "livingcities:grate_step_2",
+      "livingcities:grate_step_3",
+      "livingcities:grate_step_4"
+    ],
+    "subtitle": "subtitles.livingcities.grate_step"
+  },
+  "grip_bar": {
+    "sounds": [
+      "livingcities:grip_bar_1",
+      "livingcities:grip_bar_2"
+    ],
+    "subtitle": "subtitles.livingcities.grip_bar"
+  },
+  "guest_call": {
+    "sounds": [
+      "livingcities:guest_call_1",
+      "livingcities:guest_call_2"
+    ],
+    "subtitle": "subtitles.livingcities.guest_call"
+  },
+  "guitar": {
+    "sounds": [
+      "livingcities:guitar_1"
+    ],
+    "subtitle": "subtitles.livingcities.guitar"
+  },
+  "gumball_roll": {
+    "sounds": [
+      "livingcities:gumball_roll_1",
+      "livingcities:gumball_roll_2"
+    ],
+    "subtitle": "subtitles.livingcities.gumball_roll"
+  },
+  "hat": {
+    "sounds": [
+      "livingcities:hat_1",
+      "livingcities:hat_2"
+    ],
+    "subtitle": "subtitles.livingcities.hat"
+  },
+  "hose_dry": {
+    "sounds": [
+      "livingcities:hose_dry_1",
+      "livingcities:hose_dry_2"
+    ],
+    "subtitle": "subtitles.livingcities.hose_dry"
+  },
+  "hose_stream": {
+    "sounds": [
+      "livingcities:hose_stream_1",
+      "livingcities:hose_stream_2",
+      "livingcities:hose_stream_3"
+    ],
+    "subtitle": "subtitles.livingcities.hose_stream"
+  },
+  "hydrant_test": {
+    "sounds": [
+      "livingcities:hydrant_test_1",
+      "livingcities:hydrant_test_2"
+    ],
+    "subtitle": "subtitles.livingcities.hydrant_test"
+  },
+  "ignite": {
+    "sounds": [
+      "livingcities:ignite_1",
+      "livingcities:ignite_2"
+    ],
+    "subtitle": "subtitles.livingcities.ignite"
+  },
+  "jack_lower": {
+    "sounds": [
+      "livingcities:jack_lower_1",
+      "livingcities:jack_lower_2"
+    ],
+    "subtitle": "subtitles.livingcities.jack_lower"
+  },
+  "jack_raise": {
+    "sounds": [
+      "livingcities:jack_raise_1",
+      "livingcities:jack_raise_2"
+    ],
+    "subtitle": "subtitles.livingcities.jack_raise"
+  },
+  "jar_lid": {
+    "sounds": [
+      "livingcities:jar_lid_1",
+      "livingcities:jar_lid_2"
+    ],
+    "subtitle": "subtitles.livingcities.jar_lid"
+  },
+  "kettle_pour": {
+    "sounds": [
+      "livingcities:kettle_pour_1",
+      "livingcities:kettle_pour_2"
+    ],
+    "subtitle": "subtitles.livingcities.kettle_pour"
+  },
+  "key_hook": {
+    "sounds": [
+      "livingcities:key_hook_1",
+      "livingcities:key_hook_2",
+      "livingcities:key_hook_3"
+    ],
+    "subtitle": "subtitles.livingcities.key_hook"
+  },
+  "kick": {
+    "sounds": [
+      "livingcities:kick_1"
+    ],
+    "subtitle": "subtitles.livingcities.kick"
+  },
+  "kit_clasp": {
+    "sounds": [
+      "livingcities:kit_clasp_1",
+      "livingcities:kit_clasp_2"
+    ],
+    "subtitle": "subtitles.livingcities.kit_clasp"
+  },
+  "leaf_brush": {
+    "sounds": [
+      "livingcities:leaf_brush_1",
+      "livingcities:leaf_brush_2",
+      "livingcities:leaf_brush_3"
+    ],
+    "subtitle": "subtitles.livingcities.leaf_brush"
+  },
+  "line_fold": {
+    "sounds": [
+      "livingcities:line_fold_1",
+      "livingcities:line_fold_2"
+    ],
+    "subtitle": "subtitles.livingcities.line_fold"
+  },
+  "line_hang": {
+    "sounds": [
+      "livingcities:line_hang_1",
+      "livingcities:line_hang_2"
+    ],
+    "subtitle": "subtitles.livingcities.line_hang"
+  },
+  "lock_accept": {
+    "sounds": [
+      "livingcities:lock_accept_1",
+      "livingcities:lock_accept_2"
+    ],
+    "subtitle": "subtitles.livingcities.lock_accept"
+  },
+  "lock_deny": {
+    "sounds": [
+      "livingcities:lock_deny_1"
+    ],
+    "subtitle": "subtitles.livingcities.lock_deny"
+  },
+  "locker_close": {
+    "sounds": [
+      "livingcities:locker_close_1",
+      "livingcities:locker_close_2"
+    ],
+    "subtitle": "subtitles.livingcities.locker_close"
+  },
+  "locker_open": {
+    "sounds": [
+      "livingcities:locker_open_1",
+      "livingcities:locker_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.locker_open"
+  },
+  "map_select": {
+    "sounds": [
+      "livingcities:map_select_1",
+      "livingcities:map_select_2"
+    ],
+    "subtitle": "subtitles.livingcities.map_select"
+  },
+  "mat_step": {
+    "sounds": [
+      "livingcities:mat_step_1",
+      "livingcities:mat_step_2",
+      "livingcities:mat_step_3"
+    ],
+    "subtitle": "subtitles.livingcities.mat_step"
+  },
+  "metal_drawer": {
+    "sounds": [
+      "livingcities:metal_drawer_1",
+      "livingcities:metal_drawer_2"
+    ],
+    "subtitle": "subtitles.livingcities.metal_drawer"
+  },
+  "metal_lift": {
+    "sounds": [
+      "livingcities:metal_lift_1",
+      "livingcities:metal_lift_2"
+    ],
+    "subtitle": "subtitles.livingcities.metal_lift"
+  },
+  "metal_set": {
+    "sounds": [
+      "livingcities:metal_set_1",
+      "livingcities:metal_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.metal_set"
+  },
+  "metal_tap": {
+    "sounds": [
+      "livingcities:metal_tap_1",
+      "livingcities:metal_tap_2"
+    ],
+    "subtitle": "subtitles.livingcities.metal_tap"
+  },
+  "microwave_done": {
+    "sounds": [
+      "livingcities:microwave_done_1"
+    ],
+    "subtitle": "subtitles.livingcities.microwave_done"
+  },
+  "mill_cut": {
+    "sounds": [
+      "livingcities:mill_cut_1",
+      "livingcities:mill_cut_2",
+      "livingcities:mill_cut_3"
+    ],
+    "subtitle": "subtitles.livingcities.mill_cut"
+  },
+  "model_light": {
+    "sounds": [
+      "livingcities:model_light_1",
+      "livingcities:model_light_2",
+      "livingcities:model_light_3"
+    ],
+    "subtitle": "subtitles.livingcities.model_light"
+  },
+  "monitor_off": {
+    "sounds": [
+      "livingcities:monitor_off_1",
+      "livingcities:monitor_off_2"
+    ],
+    "subtitle": "subtitles.livingcities.monitor_off"
+  },
+  "monitor_on": {
+    "sounds": [
+      "livingcities:monitor_on_1",
+      "livingcities:monitor_on_2"
+    ],
+    "subtitle": "subtitles.livingcities.monitor_on"
+  },
+  "order_ready": {
+    "sounds": [
+      "livingcities:order_ready_1",
+      "livingcities:order_ready_2"
+    ],
+    "subtitle": "subtitles.livingcities.order_ready"
+  },
+  "oven_ready": {
+    "sounds": [
+      "livingcities:oven_ready_1"
+    ],
+    "subtitle": "subtitles.livingcities.oven_ready"
+  },
+  "pack_rustle": {
+    "sounds": [
+      "livingcities:pack_rustle_1",
+      "livingcities:pack_rustle_2",
+      "livingcities:pack_rustle_3"
+    ],
+    "subtitle": "subtitles.livingcities.pack_rustle"
+  },
+  "paper_turn": {
+    "sounds": [
+      "livingcities:paper_turn_1",
+      "livingcities:paper_turn_2"
+    ],
+    "subtitle": "subtitles.livingcities.paper_turn"
+  },
+  "parcel_open": {
+    "sounds": [
+      "livingcities:parcel_open_1",
+      "livingcities:parcel_open_2",
+      "livingcities:parcel_open_3"
+    ],
+    "subtitle": "subtitles.livingcities.parcel_open"
+  },
+  "parcel_shut": {
+    "sounds": [
+      "livingcities:parcel_shut_1",
+      "livingcities:parcel_shut_2",
+      "livingcities:parcel_shut_3"
+    ],
+    "subtitle": "subtitles.livingcities.parcel_shut"
+  },
+  "pastry_bite": {
+    "sounds": [
+      "livingcities:pastry_bite_1",
+      "livingcities:pastry_bite_2",
+      "livingcities:pastry_bite_3"
+    ],
+    "subtitle": "subtitles.livingcities.pastry_bite"
+  },
+  "payment_declined": {
+    "sounds": [
+      "livingcities:payment_declined_1"
+    ],
+    "subtitle": "subtitles.livingcities.payment_declined"
+  },
+  "pedals": {
+    "sounds": [
+      "livingcities:pedals_1",
+      "livingcities:pedals_2"
+    ],
+    "subtitle": "subtitles.livingcities.pedals"
+  },
+  "pencil_check": {
+    "sounds": [
+      "livingcities:pencil_check_1",
+      "livingcities:pencil_check_2"
+    ],
+    "subtitle": "subtitles.livingcities.pencil_check"
+  },
+  "pencil_rub": {
+    "sounds": [
+      "livingcities:pencil_rub_1",
+      "livingcities:pencil_rub_2"
+    ],
+    "subtitle": "subtitles.livingcities.pencil_rub"
+  },
+  "piano": {
+    "sounds": [
+      "livingcities:piano_1"
+    ],
+    "subtitle": "subtitles.livingcities.piano"
+  },
+  "plan_flip": {
+    "sounds": [
+      "livingcities:plan_flip_1",
+      "livingcities:plan_flip_2"
+    ],
+    "subtitle": "subtitles.livingcities.plan_flip"
+  },
+  "planter_set": {
+    "sounds": [
+      "livingcities:planter_set_1",
+      "livingcities:planter_set_2",
+      "livingcities:planter_set_3"
+    ],
+    "subtitle": "subtitles.livingcities.planter_set"
+  },
+  "portfolio_slide": {
+    "sounds": [
+      "livingcities:portfolio_slide_1",
+      "livingcities:portfolio_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.portfolio_slide"
+  },
+  "portfolio_stop": {
+    "sounds": [
+      "livingcities:portfolio_stop_1",
+      "livingcities:portfolio_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.portfolio_stop"
+  },
+  "post_fix": {
+    "sounds": [
+      "livingcities:post_fix_1",
+      "livingcities:post_fix_2"
+    ],
+    "subtitle": "subtitles.livingcities.post_fix"
+  },
+  "post_free": {
+    "sounds": [
+      "livingcities:post_free_1",
+      "livingcities:post_free_2"
+    ],
+    "subtitle": "subtitles.livingcities.post_free"
+  },
+  "post_tap": {
+    "sounds": [
+      "livingcities:post_tap_1",
+      "livingcities:post_tap_2",
+      "livingcities:post_tap_3"
+    ],
+    "subtitle": "subtitles.livingcities.post_tap"
+  },
+  "powder_burst": {
+    "sounds": [
+      "livingcities:powder_burst_1",
+      "livingcities:powder_burst_2",
+      "livingcities:powder_burst_3"
+    ],
+    "subtitle": "subtitles.livingcities.powder_burst"
+  },
+  "press_stroke": {
+    "sounds": [
+      "livingcities:press_stroke_1",
+      "livingcities:press_stroke_2",
+      "livingcities:press_stroke_3"
+    ],
+    "subtitle": "subtitles.livingcities.press_stroke"
+  },
+  "pump_test": {
+    "sounds": [
+      "livingcities:pump_test_1",
+      "livingcities:pump_test_2"
+    ],
+    "subtitle": "subtitles.livingcities.pump_test"
+  },
+  "punch": {
+    "sounds": [
+      "livingcities:punch_1",
+      "livingcities:punch_2"
+    ],
+    "subtitle": "subtitles.livingcities.punch"
+  },
+  "rail_hang": {
+    "sounds": [
+      "livingcities:rail_hang_1",
+      "livingcities:rail_hang_2",
+      "livingcities:rail_hang_3"
+    ],
+    "subtitle": "subtitles.livingcities.rail_hang"
+  },
+  "rail_take": {
+    "sounds": [
+      "livingcities:rail_take_1",
+      "livingcities:rail_take_2",
+      "livingcities:rail_take_3"
+    ],
+    "subtitle": "subtitles.livingcities.rail_take"
+  },
+  "register_key": {
+    "sounds": [
+      "livingcities:register_key_1",
+      "livingcities:register_key_2"
+    ],
+    "subtitle": "subtitles.livingcities.register_key"
+  },
+  "register_ready": {
+    "sounds": [
+      "livingcities:register_ready_1"
+    ],
+    "subtitle": "subtitles.livingcities.register_ready"
+  },
+  "report_return": {
+    "sounds": [
+      "livingcities:report_return_1",
+      "livingcities:report_return_2"
+    ],
+    "subtitle": "subtitles.livingcities.report_return"
+  },
+  "report_stamp": {
+    "sounds": [
+      "livingcities:report_stamp_1",
+      "livingcities:report_stamp_2"
+    ],
+    "subtitle": "subtitles.livingcities.report_stamp"
+  },
+  "roller_run": {
+    "sounds": [
+      "livingcities:roller_run_1",
+      "livingcities:roller_run_2",
+      "livingcities:roller_run_3"
+    ],
+    "subtitle": "subtitles.livingcities.roller_run"
+  },
+  "roller_stop": {
+    "sounds": [
+      "livingcities:roller_stop_1",
+      "livingcities:roller_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.roller_stop"
+  },
+  "root_ball": {
+    "sounds": [
+      "livingcities:root_ball_1",
+      "livingcities:root_ball_2"
+    ],
+    "subtitle": "subtitles.livingcities.root_ball"
+  },
+  "round_roll": {
+    "sounds": [
+      "livingcities:round_roll_1",
+      "livingcities:round_roll_2",
+      "livingcities:round_roll_3"
+    ],
+    "subtitle": "subtitles.livingcities.round_roll"
+  },
+  "safe_open": {
+    "sounds": [
+      "livingcities:safe_open_1",
+      "livingcities:safe_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.safe_open"
+  },
+  "safe_shut": {
+    "sounds": [
+      "livingcities:safe_shut_1",
+      "livingcities:safe_shut_2"
+    ],
+    "subtitle": "subtitles.livingcities.safe_shut"
+  },
+  "sash_latch": {
+    "sounds": [
+      "livingcities:sash_latch_1",
+      "livingcities:sash_latch_2",
+      "livingcities:sash_latch_3"
+    ],
+    "subtitle": "subtitles.livingcities.sash_latch"
+  },
+  "sash_slide": {
+    "sounds": [
+      "livingcities:sash_slide_1",
+      "livingcities:sash_slide_2",
+      "livingcities:sash_slide_3"
+    ],
+    "subtitle": "subtitles.livingcities.sash_slide"
+  },
+  "school_ring": {
+    "sounds": [
+      "livingcities:school_ring_1",
+      "livingcities:school_ring_2"
+    ],
+    "subtitle": "subtitles.livingcities.school_ring"
+  },
+  "shade_in": {
+    "sounds": [
+      "livingcities:shade_in_1",
+      "livingcities:shade_in_2"
+    ],
+    "subtitle": "subtitles.livingcities.shade_in"
+  },
+  "shade_out": {
+    "sounds": [
+      "livingcities:shade_out_1",
+      "livingcities:shade_out_2"
+    ],
+    "subtitle": "subtitles.livingcities.shade_out"
+  },
+  "shower_slide": {
+    "sounds": [
+      "livingcities:shower_slide_1",
+      "livingcities:shower_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.shower_slide"
+  },
+  "shower_stop": {
+    "sounds": [
+      "livingcities:shower_stop_1",
+      "livingcities:shower_stop_2"
+    ],
+    "subtitle": "subtitles.livingcities.shower_stop"
+  },
+  "shredder": {
+    "sounds": [
+      "livingcities:shredder_1",
+      "livingcities:shredder_2"
+    ],
+    "subtitle": "subtitles.livingcities.shredder"
+  },
+  "sizzle": {
+    "sounds": [
+      "livingcities:sizzle_1",
+      "livingcities:sizzle_2"
+    ],
+    "subtitle": "subtitles.livingcities.sizzle"
+  },
+  "slide_glide": {
+    "sounds": [
+      "livingcities:slide_glide_1",
+      "livingcities:slide_glide_2"
+    ],
+    "subtitle": "subtitles.livingcities.slide_glide"
+  },
+  "snare": {
+    "sounds": [
+      "livingcities:snare_1",
+      "livingcities:snare_2"
+    ],
+    "subtitle": "subtitles.livingcities.snare"
+  },
+  "stamp_press": {
+    "sounds": [
+      "livingcities:stamp_press_1",
+      "livingcities:stamp_press_2",
+      "livingcities:stamp_press_3"
+    ],
+    "subtitle": "subtitles.livingcities.stamp_press"
+  },
+  "station_call": {
+    "sounds": [
+      "livingcities:station_call_1",
+      "livingcities:station_call_2"
+    ],
+    "subtitle": "subtitles.livingcities.station_call"
+  },
+  "station_poll": {
+    "sounds": [
+      "livingcities:station_poll_1",
+      "livingcities:station_poll_2"
+    ],
+    "subtitle": "subtitles.livingcities.station_poll"
+  },
+  "station_reset": {
+    "sounds": [
+      "livingcities:station_reset_1"
+    ],
+    "subtitle": "subtitles.livingcities.station_reset"
+  },
+  "step_pump": {
+    "sounds": [
+      "livingcities:step_pump_1",
+      "livingcities:step_pump_2"
+    ],
+    "subtitle": "subtitles.livingcities.step_pump"
+  },
+  "stitch": {
+    "sounds": [
+      "livingcities:stitch_1",
+      "livingcities:stitch_2",
+      "livingcities:stitch_3"
+    ],
+    "subtitle": "subtitles.livingcities.stitch"
+  },
+  "stone_set": {
+    "sounds": [
+      "livingcities:stone_set_1",
+      "livingcities:stone_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.stone_set"
+  },
+  "stone_shift": {
+    "sounds": [
+      "livingcities:stone_shift_1",
+      "livingcities:stone_shift_2"
+    ],
+    "subtitle": "subtitles.livingcities.stone_shift"
+  },
+  "stone_tap": {
+    "sounds": [
+      "livingcities:stone_tap_1",
+      "livingcities:stone_tap_2",
+      "livingcities:stone_tap_3"
+    ],
+    "subtitle": "subtitles.livingcities.stone_tap"
+  },
+  "swing_creak": {
+    "sounds": [
+      "livingcities:swing_creak_1",
+      "livingcities:swing_creak_2",
+      "livingcities:swing_creak_3",
+      "livingcities:swing_creak_4"
+    ],
+    "subtitle": "subtitles.livingcities.swing_creak"
+  },
+  "swing_lock": {
+    "sounds": [
+      "livingcities:swing_lock_1",
+      "livingcities:swing_lock_2",
+      "livingcities:swing_lock_3"
+    ],
+    "subtitle": "subtitles.livingcities.swing_lock"
+  },
+  "switch_off": {
+    "sounds": [
+      "livingcities:switch_off_1",
+      "livingcities:switch_off_2"
+    ],
+    "subtitle": "subtitles.livingcities.switch_off"
+  },
+  "switch_on": {
+    "sounds": [
+      "livingcities:switch_on_1",
+      "livingcities:switch_on_2"
+    ],
+    "subtitle": "subtitles.livingcities.switch_on"
+  },
+  "teller_bell": {
+    "sounds": [
+      "livingcities:teller_bell_1",
+      "livingcities:teller_bell_2"
+    ],
+    "subtitle": "subtitles.livingcities.teller_bell"
+  },
+  "terminal_boot": {
+    "sounds": [
+      "livingcities:terminal_boot_1",
+      "livingcities:terminal_boot_2"
+    ],
+    "subtitle": "subtitles.livingcities.terminal_boot"
+  },
+  "terminal_sleep": {
+    "sounds": [
+      "livingcities:terminal_sleep_1",
+      "livingcities:terminal_sleep_2"
+    ],
+    "subtitle": "subtitles.livingcities.terminal_sleep"
+  },
+  "tire_set": {
+    "sounds": [
+      "livingcities:tire_set_1",
+      "livingcities:tire_set_2",
+      "livingcities:tire_set_3"
+    ],
+    "subtitle": "subtitles.livingcities.tire_set"
+  },
+  "tire_vent": {
+    "sounds": [
+      "livingcities:tire_vent_1",
+      "livingcities:tire_vent_2",
+      "livingcities:tire_vent_3"
+    ],
+    "subtitle": "subtitles.livingcities.tire_vent"
+  },
+  "toaster_down": {
+    "sounds": [
+      "livingcities:toaster_down_1"
+    ],
+    "subtitle": "subtitles.livingcities.toaster_down"
+  },
+  "toaster_pop": {
+    "sounds": [
+      "livingcities:toaster_pop_1"
+    ],
+    "subtitle": "subtitles.livingcities.toaster_pop"
+  },
+  "tool_lock": {
+    "sounds": [
+      "livingcities:tool_lock_1",
+      "livingcities:tool_lock_2"
+    ],
+    "subtitle": "subtitles.livingcities.tool_lock"
+  },
+  "tool_slide": {
+    "sounds": [
+      "livingcities:tool_slide_1",
+      "livingcities:tool_slide_2"
+    ],
+    "subtitle": "subtitles.livingcities.tool_slide"
+  },
+  "tray_set": {
+    "sounds": [
+      "livingcities:tray_set_1",
+      "livingcities:tray_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.tray_set"
+  },
+  "treadmill": {
+    "sounds": [
+      "livingcities:treadmill_1",
+      "livingcities:treadmill_2"
+    ],
+    "subtitle": "subtitles.livingcities.treadmill"
+  },
+  "tv_off": {
+    "sounds": [
+      "livingcities:tv_off_1"
+    ],
+    "subtitle": "subtitles.livingcities.tv_off"
+  },
+  "tv_on": {
+    "sounds": [
+      "livingcities:tv_on_1"
+    ],
+    "subtitle": "subtitles.livingcities.tv_on"
+  },
+  "vacancy_start": {
+    "sounds": [
+      "livingcities:vacancy_start_1",
+      "livingcities:vacancy_start_2"
+    ],
+    "subtitle": "subtitles.livingcities.vacancy_start"
+  },
+  "valve_close": {
+    "sounds": [
+      "livingcities:valve_close_1",
+      "livingcities:valve_close_2"
+    ],
+    "subtitle": "subtitles.livingcities.valve_close"
+  },
+  "valve_open": {
+    "sounds": [
+      "livingcities:valve_open_1",
+      "livingcities:valve_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.valve_open"
+  },
+  "vending_drop": {
+    "sounds": [
+      "livingcities:vending_drop_1",
+      "livingcities:vending_drop_2"
+    ],
+    "subtitle": "subtitles.livingcities.vending_drop"
+  },
+  "water_bottle": {
+    "sounds": [
+      "livingcities:water_bottle_1",
+      "livingcities:water_bottle_2"
+    ],
+    "subtitle": "subtitles.livingcities.water_bottle"
+  },
+  "water_flow": {
+    "sounds": [
+      "livingcities:water_flow_1",
+      "livingcities:water_flow_2"
+    ],
+    "subtitle": "subtitles.livingcities.water_flow"
+  },
+  "weights": {
+    "sounds": [
+      "livingcities:weights_1",
+      "livingcities:weights_2"
+    ],
+    "subtitle": "subtitles.livingcities.weights"
+  },
+  "weld_arc": {
+    "sounds": [
+      "livingcities:weld_arc_1",
+      "livingcities:weld_arc_2",
+      "livingcities:weld_arc_3"
+    ],
+    "subtitle": "subtitles.livingcities.weld_arc"
+  },
+  "wood_drawer": {
+    "sounds": [
+      "livingcities:wood_drawer_1",
+      "livingcities:wood_drawer_2"
+    ],
+    "subtitle": "subtitles.livingcities.wood_drawer"
+  },
+  "wood_lift": {
+    "sounds": [
+      "livingcities:wood_lift_1",
+      "livingcities:wood_lift_2"
+    ],
+    "subtitle": "subtitles.livingcities.wood_lift"
+  },
+  "wood_set": {
+    "sounds": [
+      "livingcities:wood_set_1",
+      "livingcities:wood_set_2"
+    ],
+    "subtitle": "subtitles.livingcities.wood_set"
+  },
+  "wood_tap": {
+    "sounds": [
+      "livingcities:wood_tap_1",
+      "livingcities:wood_tap_2"
+    ],
+    "subtitle": "subtitles.livingcities.wood_tap"
+  },
+  "zip_close": {
+    "sounds": [
+      "livingcities:zip_close_1",
+      "livingcities:zip_close_2"
+    ],
+    "subtitle": "subtitles.livingcities.zip_close"
+  },
+  "zip_open": {
+    "sounds": [
+      "livingcities:zip_open_1",
+      "livingcities:zip_open_2"
+    ],
+    "subtitle": "subtitles.livingcities.zip_open"
+  }
+}

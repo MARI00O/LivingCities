@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/fire_desk",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/fire_desk"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/fire_desk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/fire_desk",
+      "y": 270
+    }
+  }
+}

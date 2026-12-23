@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "age",
+      "groups": [
+        "adult",
+        "elder"
+      ]
+    }
+  ],
+  "cooldown_days": 3,
+  "description": {
+    "translate": "quest.livingcities.fetch_flowers.description"
+  },
+  "objective": {
+    "type": "fetch",
+    "items": {
+      "count": 5,
+      "ingredient": {
+        "tag": "minecraft:small_flowers"
+      }
+    }
+  },
+  "reward": {
+    "friendship": 8,
+    "money": 2000,
+    "reputation": 3
+  },
+  "title": {
+    "translate": "quest.livingcities.fetch_flowers.title"
+  }
+}

@@ -1,0 +1,259 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "gs_bark": "livingcities:block/furniture/gs_bark",
+  "gs_box": "livingcities:block/furniture/gs_box",
+  "gs_hedge": "livingcities:block/furniture/gs_hedge",
+  "gs_leaf": "livingcities:block/furniture/gs_leaf",
+  "particle": "#gs_bark"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    16,
+    2.25,
+    13
+   ],
+   "faces": {
+    "down": {
+     "texture": "#gs_bark",
+     "uv": [
+      0,
+      3,
+      16,
+      13
+     ]
+    },
+    "north": {
+     "texture": "#gs_bark",
+     "uv": [
+      0,
+      13.75,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#gs_bark",
+     "uv": [
+      0,
+      13.75,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#gs_bark",
+     "uv": [
+      3,
+      13.75,
+      13,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#gs_bark",
+     "uv": [
+      3,
+      13.75,
+      13,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2.25,
+    1.75
+   ],
+   "to": [
+    16,
+    9,
+    14.25
+   ],
+   "faces": {
+    "down": {
+     "texture": "#gs_box",
+     "uv": [
+      0,
+      1.75,
+      16,
+      14.25
+     ]
+    },
+    "up": {
+     "texture": "#gs_box",
+     "uv": [
+      0,
+      1.75,
+      16,
+      14.25
+     ]
+    },
+    "north": {
+     "texture": "#gs_box",
+     "uv": [
+      0,
+      7,
+      16,
+      13.75
+     ]
+    },
+    "south": {
+     "texture": "#gs_box",
+     "uv": [
+      0,
+      7,
+      16,
+      13.75
+     ]
+    },
+    "west": {
+     "texture": "#gs_box",
+     "uv": [
+      1.75,
+      7,
+      14.25,
+      13.75
+     ]
+    },
+    "east": {
+     "texture": "#gs_box",
+     "uv": [
+      1.75,
+      7,
+      14.25,
+      13.75
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    9,
+    2.5
+   ],
+   "to": [
+    16,
+    11,
+    13.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#gs_hedge",
+     "uv": [
+      0,
+      2.5,
+      16,
+      13.5
+     ]
+    },
+    "north": {
+     "texture": "#gs_hedge",
+     "uv": [
+      0,
+      5,
+      16,
+      7
+     ]
+    },
+    "south": {
+     "texture": "#gs_hedge",
+     "uv": [
+      0,
+      5,
+      16,
+      7
+     ]
+    },
+    "west": {
+     "texture": "#gs_hedge",
+     "uv": [
+      2.5,
+      5,
+      13.5,
+      7
+     ]
+    },
+    "east": {
+     "texture": "#gs_hedge",
+     "uv": [
+      2.5,
+      5,
+      13.5,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    3.5
+   ],
+   "to": [
+    16,
+    11.75,
+    12.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#gs_leaf",
+     "uv": [
+      0,
+      3.5,
+      16,
+      12.5
+     ]
+    },
+    "north": {
+     "texture": "#gs_leaf",
+     "uv": [
+      0,
+      4.25,
+      16,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#gs_leaf",
+     "uv": [
+      0,
+      4.25,
+      16,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#gs_leaf",
+     "uv": [
+      3.5,
+      4.25,
+      12.5,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#gs_leaf",
+     "uv": [
+      3.5,
+      4.25,
+      12.5,
+      5
+     ]
+    }
+   }
+  }
+ ]
+}

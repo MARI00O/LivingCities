@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/exercise_bike",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/exercise_bike"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/exercise_bike",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/exercise_bike",
+      "y": 270
+    }
+  }
+}

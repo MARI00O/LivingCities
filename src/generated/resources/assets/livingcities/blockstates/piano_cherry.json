@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/piano_cherry",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/piano_cherry"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/piano_cherry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/piano_cherry",
+      "y": 270
+    }
+  }
+}

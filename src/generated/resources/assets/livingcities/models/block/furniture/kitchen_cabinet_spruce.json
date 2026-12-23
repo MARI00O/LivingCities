@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/kitchen_cabinet",
+  "textures": {
+    "wood": "livingcities:block/furniture/cabinet_spruce"
+  }
+}

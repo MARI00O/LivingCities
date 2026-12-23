@@ -1,0 +1,53 @@
+{
+  "description": {
+    "translate": "job.livingcities.farmer.description"
+  },
+  "icon": "minecraft:wheat",
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.farmer.level.0"
+      },
+      "wage": 1000
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.farmer.level.1"
+      },
+      "wage": 1300,
+      "xp": 50
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.farmer.level.2"
+      },
+      "wage": 1700,
+      "xp": 150
+    },
+    {
+      "shifts": 16,
+      "title": {
+        "translate": "job.livingcities.farmer.level.3"
+      },
+      "wage": 2200,
+      "xp": 350
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.farmer.name"
+  },
+  "shift": {
+    "end": 14,
+    "start": 6
+  },
+  "task": {
+    "type": "harvest",
+    "pay": 40,
+    "size": 1
+  },
+  "workplaces": [
+    "park"
+  ]
+}

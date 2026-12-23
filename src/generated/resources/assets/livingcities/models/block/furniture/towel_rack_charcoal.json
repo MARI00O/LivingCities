@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/towel_rack",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_charcoal"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "name": {
+    "translate": "shop.livingcities.gas_station"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 2,
+        "id": "minecraft:coal"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 150
+    },
+    {
+      "buy_price_cents": 550,
+      "item": {
+        "count": 2,
+        "id": "minecraft:charcoal"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 120
+    },
+    {
+      "buy_price_cents": 6000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:minecart"
+      },
+      "max_stock": 4,
+      "restock_amount": 2,
+      "sell_price_cents": 1500
+    },
+    {
+      "buy_price_cents": 1200,
+      "item": {
+        "count": 8,
+        "id": "minecraft:rail"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 320,
+      "item": {
+        "count": 8,
+        "id": "minecraft:torch"
+      },
+      "max_stock": 32,
+      "restock_amount": 16
+    },
+    {
+      "buy_price_cents": 280,
+      "item": {
+        "count": 1,
+        "id": "minecraft:bread"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 1000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:map"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 3000,
+      "item": {
+        "count": 1,
+        "id": "minecraft:compass"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 4500,
+      "item": {
+        "count": 1,
+        "id": "minecraft:lava_bucket"
+      },
+      "max_stock": 2,
+      "restock_amount": 1
+    },
+    {
+      "buy_price_cents": 29900,
+      "item": {
+        "count": 1,
+        "id": "livingcities:smartphone_lite"
+      },
+      "max_stock": 2,
+      "restock_amount": 1
+    },
+    {
+      "buy_price_cents": 2500,
+      "item": {
+        "count": 1,
+        "id": "livingcities:phone_charger"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    }
+  ]
+}

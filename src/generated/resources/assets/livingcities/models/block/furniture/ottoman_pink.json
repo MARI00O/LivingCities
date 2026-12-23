@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/ottoman",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_pink"
+  }
+}

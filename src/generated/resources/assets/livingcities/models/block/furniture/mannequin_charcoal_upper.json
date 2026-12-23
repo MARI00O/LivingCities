@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/mannequin_upper",
+  "textures": {
+    "fabric": "livingcities:block/furniture/at_fabric_charcoal"
+  }
+}

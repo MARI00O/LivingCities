@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/curtains",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_pink"
+  }
+}

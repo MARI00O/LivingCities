@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/plant_ficus",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/plant_ficus"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/plant_ficus",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/plant_ficus",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/built_in_oven",
+  "textures": {
+    "finish": "livingcities:block/furniture/finish_black"
+  }
+}

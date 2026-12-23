@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "livingcities:block/asphalt",
+        "weight": 8
+      },
+      {
+        "model": "livingcities:block/asphalt_grain",
+        "weight": 6,
+        "y": 90
+      },
+      {
+        "model": "livingcities:block/asphalt_repair"
+      },
+      {
+        "model": "livingcities:block/asphalt_repair",
+        "y": 90
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "livingcities:block/diagnostic_terminal_front",
+    "side": "livingcities:block/diagnostic_terminal_side",
+    "top": "livingcities:block/diagnostic_terminal_top"
+  }
+}

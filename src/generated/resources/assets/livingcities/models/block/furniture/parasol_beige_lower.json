@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/parasol_lower",
+  "textures": {
+    "fabric": "livingcities:block/furniture/fabric_beige"
+  }
+}

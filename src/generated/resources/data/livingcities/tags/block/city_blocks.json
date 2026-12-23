@@ -1,0 +1,28 @@
+{
+  "values": [
+    "livingcities:atm",
+    "livingcities:shop_counter",
+    "livingcities:park_bench",
+    "livingcities:city_bench",
+    "livingcities:job_board",
+    "livingcities:property_board",
+    "livingcities:asphalt",
+    "livingcities:road_line_white",
+    "livingcities:road_line_yellow",
+    "livingcities:crosswalk",
+    "livingcities:sidewalk",
+    "livingcities:curb",
+    "livingcities:lamp_post",
+    "livingcities:street_lamp",
+    "livingcities:traffic_light",
+    "livingcities:bus_stop_sign",
+    "livingcities:trash_bin",
+    "livingcities:wheeled_bin",
+    "livingcities:fire_hydrant",
+    "livingcities:shelter_window",
+    "livingcities:shelter_end",
+    "livingcities:shelter_timetable",
+    "livingcities:shelter_roof",
+    "livingcities:furniture_catalog"
+  ]
+}

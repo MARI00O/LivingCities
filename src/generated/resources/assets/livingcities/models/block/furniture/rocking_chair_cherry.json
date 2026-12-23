@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/rocking_chair",
+  "textures": {
+    "wood": "livingcities:block/furniture/wood_cherry"
+  }
+}

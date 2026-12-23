@@ -1,0 +1,20 @@
+{
+  "description": {
+    "translate": "quest.livingcities.deliver_parcel.description"
+  },
+  "objective": {
+    "type": "delivery",
+    "item_name": {
+      "translate": "quest.livingcities.item.parcel"
+    }
+  },
+  "reward": {
+    "friendship": 6,
+    "money": 2500,
+    "reputation": 5
+  },
+  "title": {
+    "translate": "quest.livingcities.deliver_parcel.title"
+  },
+  "weight": 1.5
+}

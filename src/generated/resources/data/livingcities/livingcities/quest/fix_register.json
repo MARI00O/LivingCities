@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "occupation",
+      "occupations": [
+        "shopkeeper",
+        "worker"
+      ]
+    },
+    {
+      "type": "has_workplace"
+    }
+  ],
+  "cooldown_days": 4,
+  "description": {
+    "translate": "quest.livingcities.fix_register.description"
+  },
+  "objective": {
+    "type": "fix",
+    "items": [
+      {
+        "count": 2,
+        "ingredient": {
+          "item": "minecraft:iron_ingot"
+        }
+      },
+      {
+        "ingredient": {
+          "item": "minecraft:redstone"
+        }
+      }
+    ],
+    "target": "workplace"
+  },
+  "reward": {
+    "friendship": 8,
+    "money": 4500,
+    "reputation": 6
+  },
+  "title": {
+    "translate": "quest.livingcities.fix_register.title"
+  }
+}

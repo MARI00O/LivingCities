@@ -1,0 +1,195 @@
+{
+  "description": {
+    "translate": "job.livingcities.bank_clerk.description"
+  },
+  "employers": [
+    "banker"
+  ],
+  "icon": "minecraft:gold_ingot",
+  "interview": [
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.motivation.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.motivation"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a0"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.late.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.interview.late.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.late"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a0"
+          }
+        },
+        {
+          "score": 1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a1"
+          }
+        },
+        {
+          "score": -1,
+          "text": {
+            "translate": "job.livingcities.interview.teamwork.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.interview.teamwork"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q0.a0"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q0.a1"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q0.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.bank_clerk.q0"
+      }
+    },
+    {
+      "answers": [
+        {
+          "score": 2,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q1.a0"
+          }
+        },
+        {
+          "score": -2,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q1.a1"
+          }
+        },
+        {
+          "score": 0,
+          "text": {
+            "translate": "job.livingcities.bank_clerk.q1.a2"
+          }
+        }
+      ],
+      "question": {
+        "translate": "job.livingcities.bank_clerk.q1"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "title": {
+        "translate": "job.livingcities.bank_clerk.level.0"
+      },
+      "wage": 1600
+    },
+    {
+      "shifts": 3,
+      "title": {
+        "translate": "job.livingcities.bank_clerk.level.1"
+      },
+      "wage": 2000,
+      "xp": 80
+    },
+    {
+      "shifts": 8,
+      "title": {
+        "translate": "job.livingcities.bank_clerk.level.2"
+      },
+      "wage": 2600,
+      "xp": 220
+    },
+    {
+      "shifts": 18,
+      "title": {
+        "translate": "job.livingcities.bank_clerk.level.3"
+      },
+      "wage": 3400,
+      "xp": 500
+    }
+  ],
+  "name": {
+    "translate": "job.livingcities.bank_clerk.name"
+  },
+  "pass_score": 3,
+  "requirements": {
+    "min_reputation": 25,
+    "no_fine": true
+  },
+  "shift": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "end": 17,
+    "start": 9
+  },
+  "task": {
+    "type": "cash_count",
+    "pay": 250,
+    "xp": 3
+  },
+  "workplaces": [
+    "bank"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "name": {
+    "translate": "shop.livingcities.pharmacy"
+  },
+  "offers": [
+    {
+      "buy_price_cents": 600,
+      "item": {
+        "count": 1,
+        "id": "minecraft:honey_bottle"
+      },
+      "max_stock": 16,
+      "restock_amount": 8
+    },
+    {
+      "buy_price_cents": 300,
+      "item": {
+        "count": 3,
+        "id": "minecraft:glass_bottle"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 60
+    },
+    {
+      "buy_price_cents": 1200,
+      "item": {
+        "count": 1,
+        "id": "minecraft:golden_carrot"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 1800,
+      "item": {
+        "count": 1,
+        "id": "minecraft:glistering_melon_slice"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 450,
+      "item": {
+        "count": 1,
+        "id": "minecraft:milk_bucket"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    },
+    {
+      "buy_price_cents": 800,
+      "item": {
+        "count": 1,
+        "id": "minecraft:suspicious_stew"
+      },
+      "max_stock": 4,
+      "restock_amount": 2
+    },
+    {
+      "buy_price_cents": 200,
+      "item": {
+        "count": 4,
+        "id": "minecraft:paper"
+      },
+      "max_stock": 32,
+      "restock_amount": 16,
+      "sell_price_cents": 50
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:spider_eye"
+      },
+      "restock_amount": 32,
+      "sell_price_cents": 120
+    },
+    {
+      "buy_price_cents": 950,
+      "item": {
+        "count": 1,
+        "id": "livingcities:bandage"
+      },
+      "max_stock": 24,
+      "restock_amount": 12
+    },
+    {
+      "buy_price_cents": 2400,
+      "item": {
+        "count": 1,
+        "id": "livingcities:first_aid_kit"
+      },
+      "max_stock": 8,
+      "restock_amount": 4
+    }
+  ]
+}

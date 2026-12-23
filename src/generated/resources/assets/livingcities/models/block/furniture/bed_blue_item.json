@@ -1,0 +1,6 @@
+{
+  "parent": "livingcities:block/furniture/bed_item",
+  "textures": {
+    "fabric": "livingcities:block/furniture/quilt_blue"
+  }
+}

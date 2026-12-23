@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/property_board",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/property_board"
+    },
+    "facing=south": {
+      "model": "livingcities:block/property_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/property_board",
+      "y": 270
+    }
+  }
+}

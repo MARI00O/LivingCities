@@ -1,0 +1,185 @@
+{
+ "credit": "LivingCities furniture - original model, see tools/furnigen",
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "calendar": "livingcities:block/furniture/calendar",
+  "chrome": "livingcities:block/furniture/chrome",
+  "paper": "livingcities:block/furniture/paper",
+  "particle": "#paper"
+ },
+ "elements": [
+  {
+   "from": [
+    3.5,
+    2,
+    15.25
+   ],
+   "to": [
+    12.5,
+    13,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#paper",
+     "uv": [
+      3.5,
+      0,
+      12.5,
+      0.75
+     ]
+    },
+    "up": {
+     "texture": "#paper",
+     "uv": [
+      3.5,
+      15.25,
+      12.5,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#calendar",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#paper",
+     "uv": [
+      3.5,
+      3,
+      12.5,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#paper",
+     "uv": [
+      15.25,
+      3,
+      16,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#paper",
+     "uv": [
+      0,
+      3,
+      0.75,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    13,
+    15.5
+   ],
+   "to": [
+    8.5,
+    14,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      0,
+      8.5,
+      0.5
+     ]
+    },
+    "up": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      15.5,
+      8.5,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      2,
+      8.5,
+      3
+     ]
+    },
+    "south": {
+     "texture": "#chrome",
+     "uv": [
+      7.5,
+      2,
+      8.5,
+      3
+     ]
+    },
+    "west": {
+     "texture": "#chrome",
+     "uv": [
+      15.5,
+      2,
+      16,
+      3
+     ]
+    },
+    "east": {
+     "texture": "#chrome",
+     "uv": [
+      0,
+      2,
+      0.5,
+      3
+     ]
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.7,
+    0.7,
+    0.7
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    -6
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}

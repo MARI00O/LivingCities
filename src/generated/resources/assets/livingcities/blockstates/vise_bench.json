@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "livingcities:block/furniture/vise_bench",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "livingcities:block/furniture/vise_bench"
+    },
+    "facing=south": {
+      "model": "livingcities:block/furniture/vise_bench",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "livingcities:block/furniture/vise_bench",
+      "y": 270
+    }
+  }
+}
