@@ -11,7 +11,7 @@
 
 *Explore generated cities with scheduled residents, banking, smartphones, real estate, businesses, cafés, and interactive retail.*
 
-[Features](#key-features) • [Latest Changes](#whats-new-in-r42-dev) • [Build & HotSwap](#running-and-building) • [Quick Test](#quick-test-commands) • [Changelog](CHANGELOG.md) • [Roadmap](ROADMAP.md)
+[Features](#key-features) • [Latest Changes](#whats-new-in-r42-dev) • [Build & HotSwap](#running-and-building) • [Quick Test](#quick-test-commands) • [Changelog](CHANGELOG.md) • [Roadmap](docs/ROADMAP.md)
 
 </div>
 
@@ -94,7 +94,8 @@
 ## Documentation & Releases
 
 - **[CHANGELOG.md](CHANGELOG.md)** — Full version history from Stage 1 through Stage 14.1 R41.
-- **[ROADMAP.md](ROADMAP.md)** — Planned milestones (Social Life, City Look, Transport, Smartphone, Economy, Events).
-- **[PROJECT_CONTEXT.md](PROJECT_CONTEXT.md)** — Architecture notes and technical constraints.
+- **[docs/ROADMAP.md](docs/ROADMAP.md)** — Planned milestones (Social Life, City Look, Transport, Smartphone, Economy, Events).
+- **[docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md)** — Architecture notes and technical constraints.
+- **[docs/releases/](docs/releases/)** — Detailed release guides and per-version file changelogs (`Stage 14` – `R41`).
 - **Releases** — Built `.jar` files and archived legacy builds are hosted under GitHub **Releases** to keep git history fast and lightweight.
 
