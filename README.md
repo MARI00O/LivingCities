@@ -8,12 +8,44 @@
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.255-E67E22?style=for-the-badge)](https://neoforged.net/)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
 [![Multiplayer](https://img.shields.io/badge/LAN-2--4%20Players-3498DB?style=for-the-badge)](#running-and-building)
+[![Download](https://img.shields.io/badge/Download-Latest%20Release-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MARI00O/LivingCities/releases/latest)
 
 *Explore generated cities with scheduled residents, banking, smartphones, real estate, businesses, cafés, and interactive retail.*
 
-[Features](#key-features) • [Latest Changes](#whats-new-in-r42-dev) • [Build & HotSwap](#running-and-building) • [Quick Test](#quick-test-commands) • [Changelog](CHANGELOG.md) • [Roadmap](docs/ROADMAP.md)
+[Showcase](#visual-showcase) • [Features](#key-features) • [Latest Changes](#whats-new-in-r42-dev) • [Architecture](#system-architecture) • [Build & HotSwap](#running-and-building) • [Changelog](CHANGELOG.md) • [Roadmap](docs/ROADMAP.md)
+
+<br>
+
+<img src="docs/images/atelier.jpg" alt="LivingCities Tailor Atelier Showcase" width="100%">
 
 </div>
+
+---
+
+## Visual Showcase
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/rack.jpg" alt="Modular Garment Rails" width="100%"><br>
+      <sub><b>Atelier Wardrobe & Modular Garment Rails</b> — 16 wearable styles, fitting & shoplifting</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/street.jpg" alt="Street Fixtures and ATM" width="100%"><br>
+      <sub><b>Street Life & Terminals</b> — ATMs, vending machines, traffic lights & street furniture</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/counter.jpg" alt="Retail Counter and Card Reader" width="100%"><br>
+      <sub><b>Retail & Card Payments</b> — City shops, player businesses & live style discounts</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/fitting.jpg" alt="Fitting Booth and Mannequin" width="100%"><br>
+      <sub><b>Fitting Booths & Mannequins</b> — Interactive fitting curtains, mirrors & display outfits</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -39,6 +71,22 @@
 - **Atelier Fitting & Shoplifting (`ShopliftingService`, `GarmentRailBlock`, `FurnitureService`)**
   - Taking a garment from a city store rail starts a **fitting session** (limit: 1 unpaid item at a time); hanging it back closes the session cleanly.
   - Leaving the store (> 10 blocks) or logging out triggers shoplifting resolution: line-of-sight witness stops & confiscates the item (`1x` fine, or `2x` if hidden/dropped), otherwise a `60%` security camera check (`2x` fine) vs. clean getaway.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    Player["Player"] -->|"Wears Garment.Clothing"| Shop["ShopMenu / ShopService"]
+    Shop -->|"Style Discount (-5% / -10%)"| Bank["BankService & BankAccount"]
+    Player -->|"Fits / Takes from Rail"| Rail["GarmentRailBlock"]
+    Rail -->|"Tracks Fitting"| Guard["ShopliftingService"]
+    Guard -->|"Line-of-Sight Check"| Citizen["CitizenEntity"]
+    Guard -->|"1x / 2x Fine on Escape"| Bank
+    Player -->|"Apps & Balance"| Phone["Smartphone UI"]
+    Phone <--> Bank
+```
 
 ---
 
