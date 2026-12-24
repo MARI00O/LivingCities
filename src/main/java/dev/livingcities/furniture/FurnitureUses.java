@@ -62,8 +62,7 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 /**
  * What working furniture does (Stage 13): crafting stations, cooking, water, drinks, vending, music, instruments,
@@ -71,19 +70,32 @@ import java.util.Optional;
  * keeps working without a block entity (state lives in the block state or in scheduled ticks).
  */
 public final class FurnitureUses {
-    /** Ticks between two warmth pulses of a lit fireplace. */
+    /**
+     * Ticks between two warmth pulses of a lit fireplace.
+     */
     public static final int WARMTH_INTERVAL = 40;
-    /** Silence between two radio songs, in ticks. */
+    /**
+     * Silence between two radio songs, in ticks.
+     */
     private static final int MUSIC_GAP = 60;
     private static final List<net.minecraft.world.item.Item> SNACKS = List.of(Items.COOKIE, Items.BREAD, Items.APPLE,
             Items.BAKED_POTATO, Items.HONEY_BOTTLE, Items.PUMPKIN_PIE, Items.MELON_SLICE);
+
+    private static final long TRAINING_COOLDOWN = 100L;
+
+    private record TrainingStats(long lastTrainingTick, int sets) {
+    }
+
+    private static final Map<UUID, TrainingStats> TRAINING_STATS = new HashMap<>();
 
     private FurnitureUses() {
     }
 
     // ------------------------------------------------------------------------------------------------ with an item
 
-    /** Uses of the held item on a piece (cooking, filling); anything else falls through to {@link #use}. */
+    /**
+     * Uses of the held item on a piece (cooking, filling); anything else falls through to {@link #use}.
+     */
     public static ItemInteractionResult useItem(FurnitureType type, ItemStack stack, BlockState state, Level level, BlockPos pos,
                                                 Player player, InteractionHand hand) {
         return switch (type.use()) {
@@ -155,7 +167,9 @@ public final class FurnitureUses {
 
     // ------------------------------------------------------------------------------------------------ empty hand
 
-    /** The use of a piece clicked without a special item; {@code PASS} if it has none. */
+    /**
+     * The use of a piece clicked without a special item; {@code PASS} if it has none.
+     */
     public static InteractionResult use(FurnitureType type, Block block, BlockState state, Level level, BlockPos pos, Player player,
                                         BlockHitResult hit) {
         Use use = type.use();
@@ -180,23 +194,27 @@ public final class FurnitureUses {
         }
         ContainerLevelAccess access = ContainerLevelAccess.create(level, pos);
         switch (use) {
-            case CRAFT -> player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Crafting(id, inventory, access, block),
-                    Component.translatable("container.crafting")));
+            case CRAFT ->
+                    player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Crafting(id, inventory, access, block),
+                            Component.translatable("container.crafting")));
             case LOOM -> {
                 if (player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Loom(id, inventory, access, block),
                         Component.translatable("container.loom"))).isPresent()) {
-                    LCSounds.STITCH.play(server,pos,.35F);
+                    LCSounds.STITCH.play(server, pos, .35F);
                 }
             }
-            case CARTOGRAPHY -> player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Cartography(id, inventory, access, block),
-                    Component.translatable("container.cartography_table")));
-            case TRASH -> player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Trash(id, inventory, access, block),
-                    Component.translatable(LCLang.FURNITURE_USE_TRASH_TITLE)));
+            case CARTOGRAPHY ->
+                    player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Cartography(id, inventory, access, block),
+                            Component.translatable("container.cartography_table")));
+            case TRASH ->
+                    player.openMenu(new SimpleMenuProvider((id, inventory, p) -> new Trash(id, inventory, access, block),
+                            Component.translatable(LCLang.FURNITURE_USE_TRASH_TITLE)));
             case COFFEE -> drink(serverPlayer, pos, true);
             case TEA -> drink(serverPlayer, pos, false);
             case SNACK -> vend(serverPlayer, pos, LCGameplayConfig.FURNITURE.snackPrice.get(),
                     new ItemStack(SNACKS.get(server.random.nextInt(SNACKS.size()))), type);
-            case GUMBALL -> vend(serverPlayer, pos, LCGameplayConfig.FURNITURE.gumballPrice.get(), new ItemStack(Items.SWEET_BERRIES), type);
+            case GUMBALL ->
+                    vend(serverPlayer, pos, LCGameplayConfig.FURNITURE.gumballPrice.get(), new ItemStack(Items.SWEET_BERRIES), type);
             case INSTRUMENT -> play(type, state, server, pos, hit);
             case CLOCK -> clock(serverPlayer, server, pos, type);
             case CALENDAR -> calendar(serverPlayer, server, pos);
@@ -237,7 +255,9 @@ public final class FurnitureUses {
         actionBar(player, Component.translatable(LCLang.FURNITURE_USE_BOUGHT, name, Money.text(price, player)));
     }
 
-    /** Takes money: cash first, then the player's own debit card. Free uses (price 0) always succeed. */
+    /**
+     * Takes money: cash first, then the player's own debit card. Free uses (price 0) always succeed.
+     */
     private static boolean pay(ServerPlayer player, long price, FurnitureType type) {
         if (price <= 0) {
             return true;
@@ -252,7 +272,9 @@ public final class FurnitureUses {
         return paid;
     }
 
-    /** Note from where the front was hit: left (low) to right (high); drums pick a sound by height instead. */
+    /**
+     * Note from where the front was hit: left (low) to right (high); drums pick a sound by height instead.
+     */
     private static void play(FurnitureType type, BlockState state, ServerLevel level, BlockPos pos, BlockHitResult hit) {
         Direction facing = state.getValue(FurnitureBlock.FACING);
         Vec3 local = hit.getLocation().subtract(pos.getX() + 0.5D, pos.getY(), pos.getZ() + 0.5D);
@@ -343,17 +365,31 @@ public final class FurnitureUses {
             actionBar(player, Component.translatable(LCLang.FURNITURE_USE_TOO_HUNGRY).withStyle(ChatFormatting.RED));
             return;
         }
+        long now = level.getGameTime();
+        UUID playerId = player.getUUID();
+        TrainingStats prev = TRAINING_STATS.get(playerId);
+        if (prev != null && now - prev.lastTrainingTick() < TRAINING_COOLDOWN) {
+            long elapsed = now - prev.lastTrainingTick();
+            long ticksLeft = TRAINING_COOLDOWN - elapsed;
+            long secondsLeft = (ticksLeft + 19) / 20;
+            actionBar(player, Component.literal("Передохни немного! " + secondsLeft + " сек.").withStyle(ChatFormatting.YELLOW));
+            return;
+        }
+        int sets = (prev == null) ? 1 : prev.sets() + 1;
+        TRAINING_STATS.put(playerId, new TrainingStats(now, sets));
         int seconds = LCGameplayConfig.FURNITURE.workoutSeconds.get();
         player.causeFoodExhaustion(LCGameplayConfig.FURNITURE.workoutExhaustion.get().floatValue());
         player.addEffect(new MobEffectInstance(strength ? MobEffects.DAMAGE_BOOST : MobEffects.MOVEMENT_SPEED, seconds * 20, 0));
-        actionBar(player, Component.translatable(strength ? LCLang.FURNITURE_USE_STRENGTH : LCLang.FURNITURE_USE_CARDIO, seconds));
+        actionBar(player, Component.translatable(strength ? LCLang.FURNITURE_USE_STRENGTH : LCLang.FURNITURE_USE_CARDIO, seconds).append(Component.literal(" (#" + sets + ")").withStyle(ChatFormatting.GRAY)));
         FurnitureSounds.exercise(type.id()).play(level, pos, 0.48F);
         level.sendParticles(ParticleTypes.CLOUD, player.getX(), player.getY() + 1.0D, player.getZ(), 3, 0.3D, 0.3D, 0.3D, 0.01D);
     }
 
     // ------------------------------------------------------------------------------------------------ switching, ticks
 
-    /** A toggle piece was switched by a player (radios start or stop their music). */
+    /**
+     * A toggle piece was switched by a player (radios start or stop their music).
+     */
     public static void switched(FurnitureType type, Block block, ServerLevel level, BlockPos pos, boolean lit) {
         if (type.use() == Use.MUSIC) {
             if (lit) {
@@ -364,7 +400,9 @@ public final class FurnitureUses {
         }
     }
 
-    /** Scheduled tick of a lit piece: the next radio song or a warmth pulse. */
+    /**
+     * Scheduled tick of a lit piece: the next radio song or a warmth pulse.
+     */
     public static void tick(FurnitureType type, Block block, BlockState state, ServerLevel level, BlockPos pos) {
         if (!state.hasProperty(FurnitureBlock.LIT) || !state.getValue(FurnitureBlock.LIT)) {
             return;
@@ -388,7 +426,9 @@ public final class FurnitureUses {
         level.scheduleTick(pos, block, song.get().value().lengthInTicks() + MUSIC_GAP);
     }
 
-    /** Thaws freezing players nearby and, if enabled, heals them a little. */
+    /**
+     * Thaws freezing players nearby and, if enabled, heals them a little.
+     */
     private static void warm(ServerLevel level, BlockPos pos) {
         int radius = LCGameplayConfig.FURNITURE.warmthRadius.get();
         boolean heal = LCGameplayConfig.FURNITURE.warmthHealing.get();
@@ -404,7 +444,9 @@ public final class FurnitureUses {
 
     // ------------------------------------------------------------------------------------------------ client effects
 
-    /** Flames, smoke, bubbles and notes of lit pieces (client only). */
+    /**
+     * Flames, smoke, bubbles and notes of lit pieces (client only).
+     */
     public static void animate(FurnitureType type, BlockState state, Level level, BlockPos pos, RandomSource random) {
         if (!state.hasProperty(FurnitureBlock.LIT) || !state.getValue(FurnitureBlock.LIT)) {
             return;
@@ -463,7 +505,9 @@ public final class FurnitureUses {
 
     // ------------------------------------------------------------------------------------------------ tooltips
 
-    /** Tooltip lines about the use of a type. */
+    /**
+     * Tooltip lines about the use of a type.
+     */
     public static void tooltip(FurnitureType type, List<Component> tooltip, TooltipFlag flag) {
         LCGameplayConfig.Furniture config = LCGameplayConfig.FURNITURE;
         Component line = switch (type.use()) {
@@ -474,17 +518,21 @@ public final class FurnitureUses {
             case CRAFT -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CRAFT);
             case LOOM -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_LOOM);
             case CARTOGRAPHY -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CARTOGRAPHY);
-            case COOK -> Component.translatable(type.form() == Form.TOGGLE ? LCLang.FURNITURE_TOOLTIP_USE_COOK_LIT : LCLang.FURNITURE_TOOLTIP_USE_COOK);
+            case COOK ->
+                    Component.translatable(type.form() == Form.TOGGLE ? LCLang.FURNITURE_TOOLTIP_USE_COOK_LIT : LCLang.FURNITURE_TOOLTIP_USE_COOK);
             case WATER -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_WATER);
             case COFFEE -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_COFFEE, config.coffeeSeconds.get());
             case TEA -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_TEA, config.teaSeconds.get());
-            case SNACK -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_SNACK, Money.text(config.snackPrice.get(), Money.localStyle()));
-            case GUMBALL -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_GUMBALL, Money.text(config.gumballPrice.get(), Money.localStyle()));
+            case SNACK ->
+                    Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_SNACK, Money.text(config.snackPrice.get(), Money.localStyle()));
+            case GUMBALL ->
+                    Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_GUMBALL, Money.text(config.gumballPrice.get(), Money.localStyle()));
             case MUSIC -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_MUSIC);
             case INSTRUMENT -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_INSTRUMENT);
             case CLOCK -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CLOCK);
             case CALENDAR -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CALENDAR);
-            case ARCADE -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_ARCADE, Money.text(config.arcadePrice.get(), Money.localStyle()));
+            case ARCADE ->
+                    Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_ARCADE, Money.text(config.arcadePrice.get(), Money.localStyle()));
             case DARTS -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_DARTS);
             case CARDIO -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CARDIO, config.workoutSeconds.get());
             case STRENGTH -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_STRENGTH, config.workoutSeconds.get());
@@ -507,7 +555,9 @@ public final class FurnitureUses {
 
     // ------------------------------------------------------------------------------------------------ menus
 
-    /** A crafting grid that stays open while the furniture piece is there (vanilla checks for a crafting table). */
+    /**
+     * A crafting grid that stays open while the furniture piece is there (vanilla checks for a crafting table).
+     */
     private static final class Crafting extends CraftingMenu {
         private final ContainerLevelAccess access;
         private final Block block;
@@ -556,7 +606,9 @@ public final class FurnitureUses {
         }
     }
 
-    /** One row of slots; whatever is inside when the bin is closed is destroyed. */
+    /**
+     * One row of slots; whatever is inside when the bin is closed is destroyed.
+     */
     private static final class Trash extends ChestMenu {
         private final ContainerLevelAccess access;
         private final Block block;
