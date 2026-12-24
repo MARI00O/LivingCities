@@ -737,11 +737,13 @@ public final class FurnitureService {
         if (event.getEntity() instanceof ServerPlayer player) {
             ShopliftingService.onLogout(player);
         }
+        FurnitureUses.onLogout(event.getEntity().getUUID());
     }
 
     private static void onServerStopped(ServerStoppedEvent event) {
         SESSIONS.clear();
         STORE_SESSIONS.clear();
         ShopliftingService.clear();
+        FurnitureUses.clearAll();
     }
 }

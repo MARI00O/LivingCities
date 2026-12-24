@@ -83,6 +83,13 @@ public final class FurnitureUses {
 
     private static final long TRAINING_COOLDOWN = 100L;
 
+    public static void onLogout (UUID playerId) {
+        TRAINING_STATS.remove(playerId);
+    }
+    public static void  clearAll() {
+        TRAINING_STATS.clear();
+    }
+
     private record TrainingStats(long lastTrainingTick, int sets) {
     }
 

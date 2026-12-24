@@ -306,7 +306,7 @@ public final class FurnitureCatalog {
                 .shape(3,0,3, 13,1.5,13, 6,1.5,5, 10,6,11, 4,6,1, 12,8,15, 5,8,0, 11,15,5);
         type("pull_up_bar", OUTDOOR, VariantSet.NONE, Form.TALL, Material.METAL, 145).use(Use.STRENGTH)
                 .shape(0, 0, 5.5, 16, 1.0, 10.5)
-                .upper(0, 13.5, 6.5, 16, 16, 9.5);
+                .upper(0, 19.4, 7.2, 16, 20.8, 8.8);
         type("park_stepper", OUTDOOR, VariantSet.NONE, Form.TALL, Material.METAL, 265).use(Use.CARDIO)
                 .shape(1,0,1, 15,2,15, 2,2,1.5, 14,6,11, 6.5,2,11, 9.5,16,14)
                 .upper(6.5,0,11, 9.5,6,14, 1,4,5, 15,6,14, 5,6,10, 11,10,14);
