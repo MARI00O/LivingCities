@@ -72,6 +72,17 @@
 - **Atelier Fitting & Shoplifting (`ShopliftingService`, `GarmentRailBlock`, `FurnitureService`)**
   - Taking a garment from a city store rail starts a **fitting session** (limit: 1 unpaid item at a time); hanging it back closes the session cleanly.
   - Leaving the store (> 10 blocks) or logging out triggers shoplifting resolution: line-of-sight witness stops & confiscates the item (`1x` fine, or `2x` if hidden/dropped), otherwise a `60%` security camera check (`2x` fine) vs. clean getaway.
+- **LC Bank 32×32 Euro Currency Redesign (`textures/item/coin_*`, `banknote_*`)**
+  - Redesigned all 4 coins (`1`, `5`, `10`, `25`) as a 3D milled-edge Euro set (copper, gold, bimetallic `10` & `25`) and all 6 banknotes (`1`–`100`) with unique architectural engravings in the matte `LC Bank` / Riverside palette.
+- **Strict R39-Style Intercom Panel (`entry_panel`, `tools/furnigen/entry.py`)**
+  - Refreshed the outdoor intercom (`entry_panel` / `entry_panel_on`) to match the stricter R39 industrial graphite aesthetic: brushed dark aluminum chassis, compact optical lens + speaker grille, OLED status screen, anti-vandal keypad, contactless NFC reader, and brass/emerald call button.
+- **Workout Cooldown & Set Counter (`FurnitureUses`)**
+  - Added per-player server-side rate limiting (`5s` / `100` ticks cooldown with live countdown in the action bar) and workout set counter (`#1`, `#2`, ...) for gym equipment (`STRENGTH` & `CARDIO`).
+- **Style C Realistic Outdoor, Lobby & Retail Redesign**
+  - Redesigned **8 urban & retail models** with isolated, memory-optimized high-detail atlases (`256×256` / `512×128` / `512×256`) in a clean, natural modern-city aesthetic:
+    - **Park & Fitness:** full-scale `pull_up_bar` (with workout base mat), `park_stepper` (hydraulic pistons & monochrome solar LCD), and 9-part animated `park_swing` (oak timber seat & 3D chain links).
+    - **Building & Lobby:** `porch_light` (`OFF` / `2700K ON`), `parcel_locker` (smart European street kiosk), `air_unit` (`OFF` / spinning `ON` AC with condenser & insulated pipes), and `notice_case` (cork lobby board with posters & tear-off flyers).
+    - **Retail:** `harvest_crate` (stepped oak produce stand with individual 3D apples, carrots, pears, oranges & chalkboard price tags).
 
 ---
 

@@ -6,16 +6,14 @@
   "enx_bezel": "livingcities:block/furniture/enx_bezel",
   "enx_call": "livingcities:block/furniture/enx_call",
   "enx_camera": "livingcities:block/furniture/enx_camera",
-  "enx_cap": "livingcities:block/furniture/enx_cap",
   "enx_digits": "livingcities:block/furniture/enx_digits",
-  "enx_flank": "livingcities:block/furniture/enx_flank",
-  "enx_forest": "livingcities:block/furniture/enx_forest",
-  "enx_gold": "livingcities:block/furniture/enx_gold",
-  "enx_iron": "livingcities:block/furniture/enx_iron",
+  "enx_panel_btn": "livingcities:block/furniture/enx_panel_btn",
+  "enx_panel_cap": "livingcities:block/furniture/enx_panel_cap",
+  "enx_panel_chassis": "livingcities:block/furniture/enx_panel_chassis",
+  "enx_panel_side": "livingcities:block/furniture/enx_panel_side",
   "enx_reader": "livingcities:block/furniture/enx_reader",
   "enx_ready": "livingcities:block/furniture/enx_ready",
-  "enx_steel": "livingcities:block/furniture/enx_steel",
-  "particle": "#enx_iron"
+  "particle": "#enx_panel_chassis"
  },
  "elements": [
   {
@@ -31,7 +29,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.875,
       0,
@@ -40,7 +38,7 @@
      ]
     },
     "north": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.875,
       4.5,
@@ -49,7 +47,7 @@
      ]
     },
     "south": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.875,
       4.5,
@@ -58,7 +56,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       15.25,
       4.5,
@@ -67,7 +65,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       0,
       4.5,
@@ -90,7 +88,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_steel",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.75,
       0.75,
@@ -108,7 +106,7 @@
      ]
     },
     "south": {
-     "texture": "#enx_steel",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.75,
       4.5,
@@ -117,7 +115,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_flank",
+     "texture": "#enx_panel_side",
      "uv": [
       0,
       0,
@@ -126,7 +124,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_flank",
+     "texture": "#enx_panel_side",
      "uv": [
       0,
       0,
@@ -149,7 +147,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_forest",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.5,
       0,
@@ -158,7 +156,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_forest",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.5,
       12.875,
@@ -167,7 +165,7 @@
      ]
     },
     "north": {
-     "texture": "#enx_cap",
+     "texture": "#enx_panel_cap",
      "uv": [
       0,
       0,
@@ -176,7 +174,7 @@
      ]
     },
     "south": {
-     "texture": "#enx_forest",
+     "texture": "#enx_panel_chassis",
      "uv": [
       4.5,
       4,
@@ -185,7 +183,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_forest",
+     "texture": "#enx_panel_chassis",
      "uv": [
       12.875,
       4,
@@ -194,7 +192,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_forest",
+     "texture": "#enx_panel_chassis",
      "uv": [
       0,
       4,
@@ -217,7 +215,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.5,
       2.25,
@@ -226,7 +224,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.5,
       13.5,
@@ -244,7 +242,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       13.5,
       5.125,
@@ -253,7 +251,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       2.25,
       5.125,
@@ -276,7 +274,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.75,
       2.25,
@@ -285,7 +283,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.75,
       13.5,
@@ -303,7 +301,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       13.5,
       8.625,
@@ -312,7 +310,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       2.25,
       8.625,
@@ -335,7 +333,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.5,
       2.25,
@@ -344,7 +342,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       5.5,
       13.5,
@@ -362,7 +360,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       13.5,
       10.25,
@@ -371,7 +369,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       2.25,
       10.25,
@@ -394,7 +392,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       8.875,
       2.25,
@@ -403,7 +401,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       8.875,
       13.5,
@@ -421,7 +419,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       13.5,
       10.375,
@@ -430,7 +428,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_iron",
+     "texture": "#enx_panel_chassis",
      "uv": [
       2.25,
       10.375,
@@ -453,7 +451,7 @@
    ],
    "faces": {
     "down": {
-     "texture": "#enx_gold",
+     "texture": "#enx_panel_btn",
      "uv": [
       8.875,
       2.25,
@@ -462,7 +460,7 @@
      ]
     },
     "up": {
-     "texture": "#enx_gold",
+     "texture": "#enx_panel_btn",
      "uv": [
       8.875,
       13,
@@ -480,7 +478,7 @@
      ]
     },
     "west": {
-     "texture": "#enx_gold",
+     "texture": "#enx_panel_btn",
      "uv": [
       13,
       12.375,
@@ -489,7 +487,7 @@
      ]
     },
     "east": {
-     "texture": "#enx_gold",
+     "texture": "#enx_panel_btn",
      "uv": [
       2.25,
       12.375,

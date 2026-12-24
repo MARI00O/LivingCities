@@ -35,14 +35,14 @@ class Model:
 def panel(on):
     m=Model()
     b=m.add
-    b(4.875,1.25,15.25,11.125,11.5,16,'iron')
-    b(4.75,1.5,13.75,11.25,11.5,15.25,'steel','bezel',side='flank')
-    b(4.5,11.5,12.875,11.5,12,16,'forest','cap')
-    b(5.5,7.625,13.5,10.5,10.875,13.75,'iron','camera')
-    b(5.75,6,13.5,10.25,7.375,13.75,'iron','ring' if on else 'ready',lit=on)
-    b(5.5,2.25,13.5,8.5,5.75,13.75,'iron','digits')
-    b(8.875,3.875,13.5,10.5,5.625,13.75,'iron','reader')
-    b(8.875,2.375,13.25 if on else 13,10.5,3.625,13.75,'gold','accept' if on else 'call',lit=on)
+    b(4.875,1.25,15.25,11.125,11.5,16,'panel_chassis')
+    b(4.75,1.5,13.75,11.25,11.5,15.25,'panel_chassis','bezel',side='panel_side')
+    b(4.5,11.5,12.875,11.5,12,16,'panel_chassis','panel_cap')
+    b(5.5,7.625,13.5,10.5,10.875,13.75,'panel_chassis','camera')
+    b(5.75,6,13.5,10.25,7.375,13.75,'panel_chassis','ring' if on else 'ready',lit=on)
+    b(5.5,2.25,13.5,8.5,5.75,13.75,'panel_chassis','digits')
+    b(8.875,3.875,13.5,10.5,5.625,13.75,'panel_chassis','reader')
+    b(8.875,2.375,13.25 if on else 13,10.5,3.625,13.75,'mint' if on else 'panel_btn','accept' if on else 'call',lit=on)
     return m
 
 
@@ -372,6 +372,102 @@ def paint():
     edge('#526975',ink,silver)
     for x in (2,27):r(x,10,x+2,19,ink);r(x,10,x+1,16,silver)
     save('grate_rim',im)
+    paint_strict_panel(save)
+
+
+def paint_strict_panel(save):
+    """R39-aligned strict industrial graphite redesign for entry_panel (leaves other entry blocks untouched)."""
+    ink, dark, body, mid, edge_c, steel = '#141b20', '#1f282e', '#323c43', '#46535c', '#63727c', '#8a99a0'
+    teal, teal2, scr, mint, nfc = '#1c6e68', '#289f8e', '#0f252e', '#b9ffd1', '#c3e6dc'
+    brass, red, grn, wht = '#cfa45e', '#a84638', '#2d7a64', '#e6f4ea'
+    def mk(w, h, bg, hi=None, lo=None):
+        im = Image.new('RGB', (w, h), bg)
+        d = ImageDraw.Draw(im)
+        if hi: d.line([(0,0),(w-1,0)], fill=hi); d.line([(0,0),(0,h-1)], fill=hi)
+        if lo: d.line([(0,h-1),(w-1,h-1)], fill=lo); d.line([(w-1,0),(w-1,h-1)], fill=lo)
+        return im, d
+    # Chassis & idle call-button sides (16x16)
+    im, d = mk(16, 16, dark, mid, ink); save('panel_chassis', im)
+    im, d = mk(16, 16, body, edge_c, ink); save('panel_btn', im)
+    # Brushed graphite front bezel (32x32)
+    im, d = mk(32, 32, body, edge_c, ink)
+    for y in range(1, 31):
+        if y % 3 == 0: d.line([(1,y),(30,y)], fill='#2d363d')
+    d.rectangle((1,1,30,30), outline=dark)
+    d.line([(2,2),(2,29)], fill=mid); d.line([(29,2),(29,29)], fill=dark)
+    for sx, sy in ((2,2),(29,2),(2,29),(29,29)): d.point((sx, sy), fill=ink)
+    save('bezel', im)
+    # Panel side wall with subtle ventilation slots (16x32)
+    im, d = mk(16, 32, '#283138', mid, ink)
+    for y in range(6, 16, 3):
+        d.line([(4,y),(11,y)], fill=ink); d.line([(4,y+1),(11,y+1)], fill=mid)
+    save('panel_side', im)
+    # Strict dark graphite visor cap with slim R39 teal trim (32x16)
+    im, d = mk(32, 16, dark, mid, ink)
+    d.rectangle((2,5,29,9), fill=teal); d.line([(2,5),(29,5)], fill=teal2)
+    save('panel_cap', im)
+    # Upper module: compact optical camera + perforated speaker grille (64x32, power-of-2, matches 5x3.25 ratio)
+    im, d = mk(64, 32, dark, mid, ink)
+    cx, cy = 18.5, 15.5
+    for y in range(32):
+        for x in range(64):
+            dist = hypot(x - cx, (y - cy) * 1.18)
+            if dist < 10.6:
+                col = ink if dist > 9.3 else (edge_c if dist > 7.4 else (ink if dist > 5.4 else '#10202b'))
+                if dist < 3.8: col = '#0a141c'
+                d.point((x, y), fill=col)
+    d.rectangle((15,11,17,13), fill='#98c6ce'); d.point((15,14), fill='#5b8f9c'); d.rectangle((21,18,22,19), fill='#265263')
+    d.rectangle((4,4,6,5), fill=red)
+    for y in range(6, 26, 4):
+        d.rectangle((36,y,58,y+1), fill=ink); d.line([(36,y+2),(58,y+2)], fill='#2d3840')
+    save('camera', im)
+    # OLED display: ready & ring (64x16, matches 4.5x1.375 ratio)
+    for active in (False, True):
+        im, d = mk(64, 16, scr, mid, ink)
+        d.rectangle((1,1,62,3), fill=teal2 if active else teal)
+        if active:
+            for i, h in enumerate([3, 6, 9, 5, 9, 7, 4]):
+                bx = 10 + i * 6
+                d.rectangle((bx, 10 - h//2, bx+3, 10 + (h-1)//2), fill=mint)
+            d.rectangle((53,5,57,13), fill=brass)
+        else:
+            for i in range(4):
+                bx = 16 + i * 9
+                d.rectangle((bx, 8, bx+5, 10), fill='#6eb8b0')
+        save('ring' if active else 'ready', im)
+    # Anti-vandal recessed metallic keypad 3x4 with clean X and check (32x32)
+    im, d = mk(32, 32, ink)
+    glyphs = ['010110010010111','111001111100111','111001111001111','101101111001001',
+              '111100111001111','111100111101111','111001010010010','111101111101111',
+              '111101111001111','000101010101000','111101101101111','001001101010010']
+    for i, bits in enumerate(glyphs):
+        kx, ky = 2 + (i % 3) * 10, 1 + (i // 3) * 8
+        bg = red if i == 9 else (grn if i == 11 else mid)
+        hi = '#cb6556' if i == 9 else ('#45a389' if i == 11 else edge_c)
+        lo = '#69261d' if i == 9 else ('#1a4d3f' if i == 11 else dark)
+        d.rectangle((kx,ky,kx+7,ky+6), fill=bg)
+        d.line([(kx,ky),(kx+7,ky)], fill=hi); d.line([(kx,ky+6),(kx+7,ky+6)], fill=lo)
+        for n, bit in enumerate(bits):
+            if bit == '1': d.point((kx + 2 + n % 3, ky + 1 + n // 3), fill=wht)
+    save('digits', im)
+    # Contactless NFC reader (32x32, exact R39 wave style)
+    im, d = mk(32, 32, dark, mid, ink)
+    for y in range(4, 28):
+        for x in range(4, 28):
+            u, v = x / 32.0, y / 32.0
+            dist = hypot((u - 0.28) * 1.3, v - 0.5)
+            if u > 0.36 and abs(v - 0.5) < u * 0.52 and int(dist * 14) % 2 == 0 and dist < 0.68:
+                d.point((x, y), fill=nfc)
+    d.rectangle((6,13,7,18), fill=teal2)
+    save('reader', im)
+    # Call / Accept button (32x32)
+    for active in (False, True):
+        im, d = mk(32, 32, teal2 if active else body, mint if active else edge_c, teal if active else ink)
+        fg = wht if active else brass
+        d.line([(7,14),(10,9),(21,9),(24,14)], fill=fg, width=3)
+        d.rectangle((6,12,11,17), fill=fg); d.rectangle((20,12,25,17), fill=fg)
+        d.rectangle((10,21,21,23), fill=mint if active else steel)
+        save('accept' if active else 'call', im)
 
 
 if __name__=='__main__':
