@@ -1,5 +1,8 @@
 package dev.livingcities.furniture;
 
+import dev.livingcities.LivingCities;
+import dev.livingcities.city.CityRegistry;
+import dev.livingcities.city.PlotType;
 import dev.livingcities.config.LCGameplayConfig;
 import dev.livingcities.economy.BankService;
 import dev.livingcities.economy.CashHelper;
@@ -8,8 +11,15 @@ import dev.livingcities.economy.TransactionType;
 import dev.livingcities.economy.card.DebitCardItem;
 import dev.livingcities.furniture.FurnitureType.Form;
 import dev.livingcities.furniture.FurnitureType.Use;
+import dev.livingcities.job.JobDefinition;
+import dev.livingcities.job.JobService;
+import dev.livingcities.job.Workplace;
 import dev.livingcities.lang.LCLang;
+import dev.livingcities.network.LCNetwork;
+import dev.livingcities.network.s2c.WaypointPayload;
 import dev.livingcities.shop.ShopBlockEntity;
+import dev.livingcities.social.CityLookup;
+import dev.livingcities.social.CityRef;
 import dev.livingcities.time.GameCalendar;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -19,9 +29,12 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import dev.livingcities.registry.LCSounds;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.Container;
@@ -82,12 +95,25 @@ public final class FurnitureUses {
             Items.BAKED_POTATO, Items.HONEY_BOTTLE, Items.PUMPKIN_PIE, Items.MELON_SLICE);
 
     private static final long TRAINING_COOLDOWN = 100L;
+    private static final long TRAINING_TIMER = 2400L;
+    private static final long WATER_COOLER_COOLDOWN = 200L;
+    private static final String[] NOTICE_JOBS = {
+            "janitor", "courier", "cook", "construction_worker",
+            "cashier", "medic", "police_officer", "farmer"
+    };
+    private static final String[] NOTICE_PHONES = {
+            "555-014", "555-027", "555-039", "555-051",
+            "555-064", "555-072", "555-091", "555-083"
+    };
+    private static final Map<UUID, Long> COOLER_LAST_USE = new HashMap<>();
 
     public static void onLogout (UUID playerId) {
         TRAINING_STATS.remove(playerId);
+        COOLER_LAST_USE.remove(playerId);
     }
     public static void  clearAll() {
         TRAINING_STATS.clear();
+        COOLER_LAST_USE.clear();
     }
 
     private record TrainingStats(long lastTrainingTick, int sets) {
@@ -190,7 +216,7 @@ public final class FurnitureUses {
             }
             return InteractionResult.sidedSuccess(level.isClientSide());
         }
-        if (use == Use.NONE || use == Use.COOK || use == Use.WATER || use == Use.MUSIC) {
+        if (use == Use.NONE || use == Use.COOK || (use == Use.WATER && !type.id().equals("water_cooler")) || use == Use.MUSIC) {
             return InteractionResult.PASS;
         }
         if (level.isClientSide()) {
@@ -218,6 +244,7 @@ public final class FurnitureUses {
                             Component.translatable(LCLang.FURNITURE_USE_TRASH_TITLE)));
             case COFFEE -> drink(serverPlayer, pos, true);
             case TEA -> drink(serverPlayer, pos, false);
+            case WATER -> drinkWater(serverPlayer, server, pos);
             case SNACK -> vend(serverPlayer, pos, LCGameplayConfig.FURNITURE.snackPrice.get(),
                     new ItemStack(SNACKS.get(server.random.nextInt(SNACKS.size()))), type);
             case GUMBALL ->
@@ -225,6 +252,7 @@ public final class FurnitureUses {
             case INSTRUMENT -> play(type, state, server, pos, hit);
             case CLOCK -> clock(serverPlayer, server, pos, type);
             case CALENDAR -> calendar(serverPlayer, server, pos);
+            case NOTICE -> noticeBoard(serverPlayer, server, pos, state);
             case ARCADE -> arcade(serverPlayer, server, pos);
             case DARTS -> darts(serverPlayer, server, pos);
             case CARDIO, STRENGTH -> workout(serverPlayer, server, pos, type);
@@ -246,6 +274,23 @@ public final class FurnitureUses {
         player.getFoodData().eat(1, 0.2F);
         (coffee ? LCSounds.ESPRESSO : LCSounds.KETTLE_POUR).play(player.level(), pos, 0.47F);
         actionBar(player, Component.translatable(coffee ? LCLang.FURNITURE_USE_COFFEE : LCLang.FURNITURE_USE_TEA));
+    }
+
+    private static void drinkWater(ServerPlayer player, ServerLevel level, BlockPos pos) {
+        long now = level.getGameTime();
+        UUID playerId = player.getUUID();
+        Long prev = COOLER_LAST_USE.get(playerId);
+        if (prev != null && now - prev < WATER_COOLER_COOLDOWN) {
+            long secondsLeft = (WATER_COOLER_COOLDOWN - (now - prev) + 19) / 20;
+            actionBar(player, Component.translatable(LCLang.FURNITURE_USE_COOLER_COOLDOWN, secondsLeft).withStyle(ChatFormatting.YELLOW));
+            return;
+        }
+        COOLER_LAST_USE.put(playerId, now);
+        player.getFoodData().eat(1, 0.25F);
+        player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 100, 0));
+        level.playSound(null, pos, SoundEvents.GENERIC_DRINK, SoundSource.PLAYERS, 0.55F, 1.05F);
+        level.sendParticles(ParticleTypes.SPLASH, pos.getX() + 0.5D, pos.getY() + 0.65D, pos.getZ() + 0.5D, 5, 0.15D, 0.1D, 0.15D, 0.02D);
+        actionBar(player, Component.translatable(LCLang.FURNITURE_USE_COOLER_DRINK).withStyle(ChatFormatting.AQUA));
     }
 
     private static void vend(ServerPlayer player, BlockPos pos, long price, ItemStack goods, FurnitureType type) {
@@ -328,6 +373,100 @@ public final class FurnitureUses {
         LCSounds.PAPER_TURN.play(level, pos, 0.37F);
     }
 
+    static int noticeWeather(ServerLevel level) {
+        if (level.isThundering()) {
+            return 2;
+        }
+        return level.isRaining() ? 1 : 0;
+    }
+
+    static int noticeFlyer(ServerLevel level) {
+        return Math.floorMod(GameCalendar.day(level.getServer()), NOTICE_JOBS.length);
+    }
+
+    static void syncNoticeBoard(ServerLevel level, BlockPos pos, BlockState state) {
+        if (!state.hasProperty(FurnitureBlock.BOARD_WEATHER) || !state.hasProperty(FurnitureBlock.BOARD_FLYER)) {
+            return;
+        }
+        int weather = noticeWeather(level);
+        int flyer = noticeFlyer(level);
+        if (state.getValue(FurnitureBlock.BOARD_WEATHER) != weather || state.getValue(FurnitureBlock.BOARD_FLYER) != flyer) {
+            level.setBlock(pos, state.setValue(FurnitureBlock.BOARD_WEATHER, weather).setValue(FurnitureBlock.BOARD_FLYER, flyer), Block.UPDATE_ALL);
+        }
+    }
+
+    private static void noticeBoard(ServerPlayer player, ServerLevel level, BlockPos pos, BlockState state) {
+        syncNoticeBoard(level, pos, state);
+        LCSounds.PAPER_TURN.play(level, pos, 0.30F);
+        MinecraftServer server = level.getServer();
+        int weather = noticeWeather(level);
+        int flyer = noticeFlyer(level);
+        ResourceLocation jobId = LivingCities.id(NOTICE_JOBS[flyer]);
+        JobDefinition job = JobService.definition(server, jobId);
+        Workplace workplace = job != null ? JobService.nearestWorkplace(player, job) : null;
+
+        if (player.isShiftKeyDown()) {
+            if (job != null && workplace != null) {
+                Component label = job.name().copy().append(" — ").append(workplace.label(server, player.getLanguage()));
+                LCNetwork.sendToPlayer(player, new WaypointPayload(workplace.anchor(), label, 20 * 120));
+                actionBar(player, Component.translatable(LCLang.FURNITURE_NOTICE_WAYPOINT, job.name()).withStyle(ChatFormatting.GREEN));
+            } else {
+                JobService.openCenter(player, pos);
+            }
+            return;
+        }
+
+        List<Component> lines = new ArrayList<>();
+        lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_HEADER).withStyle(ChatFormatting.GOLD));
+
+        CityRef cityRef = CityLookup.cityAt(level, pos);
+        Component cityName = CityLookup.name(server, cityRef, player.getLanguage());
+        var building = CityRegistry.cityAt(level, pos).flatMap(c -> c.plotAt(pos.getX(), pos.getZ()))
+                .filter(plot -> plot.type() == PlotType.APARTMENT_BUILDING);
+        var locLine = Component.translatable(LCLang.FURNITURE_NOTICE_DISTRICT, cityName.copy().withStyle(ChatFormatting.WHITE))
+                .withStyle(ChatFormatting.GRAY);
+        building.ifPresent(plot -> locLine.append(
+                Component.translatable(LCLang.FURNITURE_NOTICE_BUILDING, plot.floors(), plot.units().size()).withStyle(ChatFormatting.DARK_GRAY)));
+        lines.add(locLine);
+
+        long dayTime = server.overworld().getDayTime();
+        long day = GameCalendar.dayOf(dayTime);
+        Component weekday = Component.translatable(LCLang.WEEKDAYS[GameCalendar.dayOfWeek(day)]);
+        lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_TIME,
+                Component.literal(GameCalendar.formatHour(GameCalendar.hourOf(dayTime))).withStyle(ChatFormatting.YELLOW),
+                weekday.copy().withStyle(ChatFormatting.WHITE),
+                day + 1).withStyle(ChatFormatting.GRAY));
+
+        Component weatherText = switch (weather) {
+            case 2 -> Component.translatable(LCLang.FURNITURE_NOTICE_WEATHER_STORM).withStyle(ChatFormatting.RED);
+            case 1 -> Component.translatable(LCLang.FURNITURE_NOTICE_WEATHER_RAIN).withStyle(ChatFormatting.AQUA);
+            default -> Component.translatable(LCLang.FURNITURE_NOTICE_WEATHER_CLEAR).withStyle(ChatFormatting.GREEN);
+        };
+        lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_WEATHER, weatherText).withStyle(ChatFormatting.GRAY));
+
+        if (job != null) {
+            long wage = job.levels().isEmpty() ? 0L : job.levels().getFirst().wage();
+            lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB,
+                    job.name().copy().withStyle(ChatFormatting.YELLOW),
+                    Component.literal(NOTICE_PHONES[flyer]).withStyle(ChatFormatting.GRAY)).withStyle(ChatFormatting.GOLD));
+            String shiftStr = String.format("%02d:00–%02d:00", job.shift().start(), job.shift().end());
+            lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB_PAY,
+                    Money.text(wage, player).copy().withStyle(ChatFormatting.GREEN),
+                    shiftStr).withStyle(ChatFormatting.GRAY));
+            if (workplace != null) {
+                int dist = (int) Math.round(Math.sqrt(pos.distSqr(workplace.anchor())));
+                lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB_PLACE,
+                        workplace.label(server, player.getLanguage()).copy().withStyle(ChatFormatting.WHITE),
+                        dist).withStyle(ChatFormatting.GRAY));
+            }
+        }
+        lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_HINT).withStyle(ChatFormatting.DARK_GRAY));
+
+        for (Component line : lines) {
+            player.sendSystemMessage(line);
+        }
+    }
+
     private static void arcade(ServerPlayer player, ServerLevel level, BlockPos pos) {
         long price = LCGameplayConfig.FURNITURE.arcadePrice.get();
         if (!pay(player, price, FurnitureCatalog.type("arcade_machine"))) {
@@ -379,17 +518,24 @@ public final class FurnitureUses {
             long elapsed = now - prev.lastTrainingTick();
             long ticksLeft = TRAINING_COOLDOWN - elapsed;
             long secondsLeft = (ticksLeft + 19) / 20;
-            actionBar(player, Component.literal("Передохни немного! " + secondsLeft + " сек.").withStyle(ChatFormatting.YELLOW));
+            actionBar(player, Component.translatable(LCLang.FURNITURE_USE_WORKOUT_COOLDOWN, secondsLeft).withStyle(ChatFormatting.YELLOW));
             return;
         }
-        int sets = (prev == null) ? 1 : prev.sets() + 1;
+
+        boolean expired = prev == null || now - prev.lastTrainingTick() > TRAINING_TIMER;
+        int sets = expired ? 1 : prev.sets() + 1;
+        boolean combo = sets >= 3;
+        int amplifier = combo ? 1 : 0;
+
         TRAINING_STATS.put(playerId, new TrainingStats(now, sets));
         int seconds = LCGameplayConfig.FURNITURE.workoutSeconds.get();
         player.causeFoodExhaustion(LCGameplayConfig.FURNITURE.workoutExhaustion.get().floatValue());
-        player.addEffect(new MobEffectInstance(strength ? MobEffects.DAMAGE_BOOST : MobEffects.MOVEMENT_SPEED, seconds * 20, 0));
-        actionBar(player, Component.translatable(strength ? LCLang.FURNITURE_USE_STRENGTH : LCLang.FURNITURE_USE_CARDIO, seconds).append(Component.literal(" (#" + sets + ")").withStyle(ChatFormatting.GRAY)));
+        player.addEffect(new MobEffectInstance(strength ? MobEffects.DAMAGE_BOOST : MobEffects.MOVEMENT_SPEED, seconds * 20, amplifier));
+        ChatFormatting color = combo ? ChatFormatting.GOLD : ChatFormatting.GRAY;
+        Component suffix = Component.translatable(combo ? LCLang.FURNITURE_USE_WORKOUT_COMBO : LCLang.FURNITURE_USE_WORKOUT_SET, sets).withStyle(color);
+        actionBar(player, Component.translatable(strength ? LCLang.FURNITURE_USE_STRENGTH : LCLang.FURNITURE_USE_CARDIO, seconds).append(suffix));
         FurnitureSounds.exercise(type.id()).play(level, pos, 0.48F);
-        level.sendParticles(ParticleTypes.CLOUD, player.getX(), player.getY() + 1.0D, player.getZ(), 3, 0.3D, 0.3D, 0.3D, 0.01D);
+        level.sendParticles(combo ? ParticleTypes.HAPPY_VILLAGER : ParticleTypes.CLOUD, player.getX(), player.getY() + 1.0D, player.getZ(), 3, 0.3D, 0.3D, 0.3D, 0.01D);
     }
 
     // ------------------------------------------------------------------------------------------------ switching, ticks
@@ -527,7 +673,7 @@ public final class FurnitureUses {
             case CARTOGRAPHY -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CARTOGRAPHY);
             case COOK ->
                     Component.translatable(type.form() == Form.TOGGLE ? LCLang.FURNITURE_TOOLTIP_USE_COOK_LIT : LCLang.FURNITURE_TOOLTIP_USE_COOK);
-            case WATER -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_WATER);
+            case WATER -> Component.translatable(type.id().equals("water_cooler") ? LCLang.FURNITURE_TOOLTIP_USE_COOLER : LCLang.FURNITURE_TOOLTIP_USE_WATER);
             case COFFEE -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_COFFEE, config.coffeeSeconds.get());
             case TEA -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_TEA, config.teaSeconds.get());
             case SNACK ->
@@ -544,6 +690,7 @@ public final class FurnitureUses {
             case CARDIO -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_CARDIO, config.workoutSeconds.get());
             case STRENGTH -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_STRENGTH, config.workoutSeconds.get());
             case TRASH -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_TRASH);
+            case NOTICE -> Component.translatable(LCLang.FURNITURE_TOOLTIP_USE_NOTICE);
         };
         if (line != null) {
             tooltip.add(line.copy().withStyle(ChatFormatting.GOLD));

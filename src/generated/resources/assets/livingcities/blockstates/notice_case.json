@@ -1,19 +1,468 @@
 {
-  "variants": {
-    "facing=east": {
-      "model": "livingcities:block/furniture/notice_case",
-      "y": 90
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_case_base"
+      }
     },
-    "facing=north": {
-      "model": "livingcities:block/furniture/notice_case"
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_case_base",
+        "y": 90
+      }
     },
-    "facing=south": {
-      "model": "livingcities:block/furniture/notice_case",
-      "y": 180
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_case_base",
+        "y": 180
+      }
     },
-    "facing=west": {
-      "model": "livingcities:block/furniture/notice_case",
-      "y": 270
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_case_base",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "weather": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "weather": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "weather": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "3"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "4"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_4"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "5"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_5"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "6"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_6"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flyer": "7"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_7"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "weather": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "weather": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "weather": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "3"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "4"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "5"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "6"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flyer": "7"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_7",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "weather": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "weather": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "weather": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "3"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "4"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "5"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "6"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flyer": "7"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_7",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "weather": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "weather": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "weather": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_weather_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "0"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "1"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "2"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "3"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "4"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "5"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "6"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flyer": "7"
+      },
+      "apply": {
+        "model": "livingcities:block/furniture/notice_job_7",
+        "y": 270
+      }
     }
-  }
+  ]
 }

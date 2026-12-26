@@ -92,7 +92,9 @@ public final class FurnitureType {
         /** Opens the existing shop counter underneath the register. */
         REGISTER,
         CHALKBOARD,
-        SCHOOL_BELL
+        SCHOOL_BELL,
+        NOTICE
+
     }
 
     private final String id;

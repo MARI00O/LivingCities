@@ -42,6 +42,7 @@ import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
@@ -67,6 +68,8 @@ import java.util.Map;
 public class FurnitureBlock extends Block {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
     public static final BooleanProperty BLANK = BooleanProperty.create("blank");
+    public static final IntegerProperty BOARD_WEATHER = IntegerProperty.create("weather", 0, 2);
+    public static final IntegerProperty BOARD_FLYER = IntegerProperty.create("flyer", 0, 7);
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
     public static final EnumProperty<SofaShape> SHAPE = EnumProperty.create("shape", SofaShape.class);
@@ -137,6 +140,9 @@ public class FurnitureBlock extends Block {
         if (type.use() == FurnitureType.Use.CHALKBOARD) {
             state = state.setValue(BLANK, false);
         }
+        if (type.use() == FurnitureType.Use.NOTICE) {
+            state = state.setValue(BOARD_WEATHER, 0).setValue(BOARD_FLYER, 0);
+        }
         if (type.id().equals("pearl_fountain") || type.id().equals("plan_easel") || type.id().equals("vacancy_kiosk") || FactoryEquipment.tall(type.id()) || type.id().equals("fuel_pump") || type.id().equals("pallet_jack")) state = state.setValue(LIT, false);
         registerDefaultState(state);
     }
@@ -169,6 +175,9 @@ public class FurnitureBlock extends Block {
         if (constructing.id().equals("clothes_rack")) builder.add(ClothesRack.SECTION);
         if (constructing.use() == FurnitureType.Use.CHALKBOARD) {
             builder.add(BLANK);
+        }
+        if (constructing.use() == FurnitureType.Use.NOTICE) {
+            builder.add(BOARD_WEATHER, BOARD_FLYER);
         }
         if (constructing.id().equals("pearl_fountain") || constructing.id().equals("plan_easel") || constructing.id().equals("vacancy_kiosk") || FactoryEquipment.tall(constructing.id()) || constructing.id().equals("fuel_pump") || constructing.id().equals("pallet_jack")) builder.add(LIT);
         switch (constructing.form()) {
@@ -549,7 +558,7 @@ public class FurnitureBlock extends Block {
 
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
-        if (EntryEquipment.endpoint(type.id()) || type.id().equals("notice_case")) {
+        if (EntryEquipment.endpoint(type.id())) {
             if (level instanceof ServerLevel server) EntryEquipment.use(server, pos, state, player, type.id());
             return InteractionResult.sidedSuccess(level.isClientSide());
         }
@@ -689,6 +698,9 @@ public class FurnitureBlock extends Block {
         if (type.use() == FurnitureType.Use.SCHOOL_BELL && !oldState.is(this) && level instanceof ServerLevel server) {
             server.scheduleTick(pos, this, SchoolEquipment.INTERVAL);
         }
+        if (type.use() == FurnitureType.Use.NOTICE && !oldState.is(this) && level instanceof ServerLevel server) {
+            server.scheduleTick(pos, this, 1);
+        }
         if (!level.isClientSide() && type.hasWarmth() && state.hasProperty(LIT) && state.getValue(LIT)
                 && !(oldState.is(this) && oldState.getValue(LIT))) {
             level.scheduleTick(pos, this, FurnitureUses.WARMTH_INTERVAL);
@@ -724,6 +736,11 @@ public class FurnitureBlock extends Block {
         }
         if (type.use() == FurnitureType.Use.SCHOOL_BELL) {
             SchoolEquipment.tick(state, level, pos);
+            return;
+        }
+        if (type.use() == FurnitureType.Use.NOTICE) {
+            FurnitureUses.syncNoticeBoard(level, pos, state);
+            level.scheduleTick(pos, this, 100);
             return;
         }
         if (type.id().equals("fire_dispatch")) {
@@ -763,7 +780,7 @@ public class FurnitureBlock extends Block {
             tooltip.add(Component.translatable("tooltip.livingcities.engine_module").withStyle(ChatFormatting.GRAY));
         }
         if ((this instanceof BalconyFixtureBlock && (type.form() == Form.TOGGLE || type.id().equals("rain_shoe")))
-                || EntryEquipment.endpoint(type.id()) || type.id().equals("notice_case")
+                || EntryEquipment.endpoint(type.id())
                 || type.id().equals("play_spinner") || type.id().equals("play_slide") || type.id().equals("pearl_fountain") || EstateEquipment.handles(type.id()) || CivicEquipment.handles(type.id()) || FactoryEquipment.handles(type.id()) || DepotEquipment.handles(type.id()) || HotelEquipment.handles(type.id()) || type.id().equals("hotel_door") || ForecourtEquipment.handles(type.id()) || BankEquipment.handles(type.id()) || FireEquipment.handles(type.id())
                 || type.id().equals("police_terminal") || type.id().equals("police_camera") || type.id().equals("patrol_radio")) {
             tooltip.add(Component.translatable("tooltip.livingcities." + type.id()).withStyle(ChatFormatting.GRAY));

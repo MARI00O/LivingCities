@@ -285,7 +285,7 @@ public final class FurnitureCatalog {
                 .shape(1.25,3,10,14.75,10,16);
         type("parcel_locker", OUTDOOR, VariantSet.NONE, Form.SIMPLE, Material.METAL, 195).storage(2)
                 .shape(.75,0,4.75,15.25,15.375,16);
-        type("notice_case", OUTDOOR, VariantSet.NONE, Form.SIMPLE, Material.METAL, 78).mount(Mount.WALL)
+        type("notice_case", OUTDOOR, VariantSet.NONE, Form.SIMPLE, Material.METAL, 78).mount(Mount.WALL).use(Use.NOTICE)
                 .shape(.5,1.5,13.5,15.5,14.5,16);
         type("air_unit", OUTDOOR, VariantSet.NONE, Form.TOGGLE, Material.METAL, 235).mount(Mount.WALL)
                 .shape(.25,1,7.25,16,13.25,16);
