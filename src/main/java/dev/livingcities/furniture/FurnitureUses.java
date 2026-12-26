@@ -289,7 +289,7 @@ public final class FurnitureUses {
         player.getFoodData().eat(1, 0.25F);
         player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 100, 0));
         level.playSound(null, pos, SoundEvents.GENERIC_DRINK, SoundSource.PLAYERS, 0.55F, 1.05F);
-        level.sendParticles(ParticleTypes.SPLASH, pos.getX() + 0.5D, pos.getY() + 0.65D, pos.getZ() + 0.5D, 5, 0.15D, 0.1D, 0.15D, 0.02D);
+        level.sendParticles(ParticleTypes.SPLASH, pos.getX() + 0.5D, pos.getY() + 0.76D, pos.getZ() + 0.5D, 5, 0.14D, 0.08D, 0.14D, 0.02D);
         actionBar(player, Component.translatable(LCLang.FURNITURE_USE_COOLER_DRINK).withStyle(ChatFormatting.AQUA));
     }
 

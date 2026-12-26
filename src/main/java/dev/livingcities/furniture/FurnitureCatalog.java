@@ -171,7 +171,7 @@ public final class FurnitureCatalog {
                         0.5, 0, 13.75, 1.75, 14, 15, 0.5, 0, 2.25, 1.75, 1.5, 13.75, 1.75, 7, 14, 10, 14, 15);
         type("filing_cabinet", OFFICE, VariantSet.finish("steel", "white"), Form.SIMPLE, Material.METAL, 110).storage(2)
                 .shape(2, 0, 0, 14, 16, 16);
-        type("water_cooler", OFFICE, VariantSet.NONE, Form.SIMPLE, Material.STONE, 150).shape(4, 0, 3, 12, 16, 12);
+        type("water_cooler", OFFICE, VariantSet.NONE, Form.SIMPLE, Material.STONE, 150).shape(4.1, 0, 4.1, 11.9, 24, 11.9);
         type("whiteboard", OFFICE, VariantSet.NONE, Form.SIMPLE, Material.WOOD, 80).mount(Mount.WALL)
                 .shape(0, 2, 13.5, 16, 15, 16);
         type("printer", OFFICE, VariantSet.NONE, Form.SIMPLE, Material.METAL, 250)
