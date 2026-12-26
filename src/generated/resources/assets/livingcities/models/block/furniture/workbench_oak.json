@@ -1,6 +1,6 @@
 {
   "parent": "livingcities:block/furniture/workbench",
   "textures": {
-    "wood": "livingcities:block/furniture/wood_oak"
+    "wood": "livingcities:block/furniture/wb_wood_oak"
   }
 }
