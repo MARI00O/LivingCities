@@ -13,7 +13,7 @@
 
 *Explore generated cities with scheduled residents, banking, smartphones, real estate, businesses, cafés, and interactive retail.*
 
-[Showcase](#visual-showcase) • [Features](#key-features) • [Latest Changes](#whats-new-in-r42-dev) • [Architecture](#system-architecture) • [Build & HotSwap](#running-and-building) • [Changelog](CHANGELOG.md) • [Roadmap](docs/ROADMAP.md)
+[Showcase](#visual-showcase) • [Features](#key-features) • [Latest Changes](#whats-new-in-0150) • [Architecture](#system-architecture) • [Build & HotSwap](#running-and-building) • [Changelog](CHANGELOG.md) • [Roadmap](docs/ROADMAP.md)
 
 <br>
 
@@ -64,25 +64,25 @@
 
 ---
 
-## What's New in R42 (Dev)
+## What's New in 0.15.0
 
-- **Style Discount (`Garment`, `ShopService`, `ShopMenu`, `ShopScreen`)**
-  - Wearing **1** atelier garment gives **5% off** at city shops and cafés; wearing a **full outfit** (top + trousers) gives **10% off**.
-  - Live green discount badge (`-5%` / `-10%`) in the shop header and strikethrough original price in buy tooltips, with built-in anti-dupe protection against buy/sell arbitrage.
-- **Atelier Fitting & Shoplifting (`ShopliftingService`, `GarmentRailBlock`, `FurnitureService`)**
-  - Taking a garment from a city store rail starts a **fitting session** (limit: 1 unpaid item at a time); hanging it back closes the session cleanly.
-  - Leaving the store (> 10 blocks) or logging out triggers shoplifting resolution: line-of-sight witness stops & confiscates the item (`1x` fine, or `2x` if hidden/dropped), otherwise a `60%` security camera check (`2x` fine) vs. clean getaway.
-- **LC Bank 32×32 Euro Currency Redesign (`textures/item/coin_*`, `banknote_*`)**
-  - Redesigned all 4 coins (`1`, `5`, `10`, `25`) as a 3D milled-edge Euro set (copper, gold, bimetallic `10` & `25`) and all 6 banknotes (`1`–`100`) with unique architectural engravings in the matte `LC Bank` / Riverside palette.
-- **Strict R39-Style Intercom Panel (`entry_panel`, `tools/furnigen/entry.py`)**
-  - Refreshed the outdoor intercom (`entry_panel` / `entry_panel_on`) to match the stricter R39 industrial graphite aesthetic: brushed dark aluminum chassis, compact optical lens + speaker grille, OLED status screen, anti-vandal keypad, contactless NFC reader, and brass/emerald call button.
-- **Workout Cooldown & Set Counter (`FurnitureUses`)**
-  - Added per-player server-side rate limiting (`5s` / `100` ticks cooldown with live countdown in the action bar) and workout set counter (`#1`, `#2`, ...) for gym equipment (`STRENGTH` & `CARDIO`).
-- **Style C Realistic Outdoor, Lobby & Retail Redesign**
-  - Redesigned **8 urban & retail models** with isolated, memory-optimized high-detail atlases (`256×256` / `512×128` / `512×256`) in a clean, natural modern-city aesthetic:
-    - **Park & Fitness:** full-scale `pull_up_bar` (with workout base mat), `park_stepper` (hydraulic pistons & monochrome solar LCD), and 9-part animated `park_swing` (oak timber seat & 3D chain links).
-    - **Building & Lobby:** `porch_light` (`OFF` / `2700K ON`), `parcel_locker` (smart European street kiosk), `air_unit` (`OFF` / spinning `ON` AC with condenser & insulated pipes), and `notice_case` (cork lobby board with posters & tear-off flyers).
-    - **Retail:** `harvest_crate` (stepped oak produce stand with individual 3D apples, carrots, pears, oranges & chalkboard price tags).
+- **Dynamic Lobby Bulletin Board (`notice_case`, `FurnitureBlock`, `FurnitureUses`)**
+  - Right-click for a live district digest: city & apartment info (`CityLookup`), date/time (`GameCalendar`), real-time weather, and a real **Job of the Day** from `JobService` (hourly wage, shift hours, phone number, nearest workplace distance).
+  - `Shift + right-click` sets a live GPS waypoint (`WaypointPayload`) directly to the job's entrance (or opens the Job Center).
+  - The 3D corkboard automatically swaps its mounted weather card (Clear / Rain / Thunderstorm) and **8 readable profession flyers** (`Janitor`, `Courier`, `Cook`, `Construction Worker`, `Cashier`, `Medic`, `Police Officer`, `Farmer`) via `BlockState` + `multipart`.
+- **Workout Streak & Combo (`FurnitureUses`, `FurnitureService`)**
+  - Server-side `5s` cooldown with live action-bar countdown, set counter (`#1`, `#2`, ...), `2 min` streak timer (`sets >= 3` grants Strength II / Speed II, golden `COMBO!` suffix, and `HAPPY_VILLAGER` particles), plus memory-leak cleanup on logout/stop.
+- **Interactive Water Cooler (`water_cooler`)**
+  - Right-click with an empty hand for a refreshing glass of cool spring water (`Regeneration` boost, drink sound, splash particles, `10s` cooldown); right-click with an empty bottle continues filling bottles.
+- **Full Localization (`en_us` & `ru_ru`)**
+  - All new workout, bulletin board, and water cooler strings and tooltips are localized in `LCLang`, `LCTranslations`, `en_us.json`, and `ru_ru.json`.
+- **Style Discount, Atelier Shoplifting & 32×32 Euro Currency**
+  - Wearing 1 atelier garment grants `-5%`, full outfit `-10%` at city shops/cafés; fitting sessions & shoplifting witness/camera fines; redesigned 32×32 Euro coins, matte engraved banknotes, and strict R39 intercom (`entry_panel`).
+- **Style C Realistic 3D Models & HQ Textures (`zfight = 0`, compact `256×256` / `512×256` atlases)**
+  - **Park & Playground:** full-scale `pull_up_bar` (aligned hitbox + rubber mat), `park_stepper`, 9-part animated `park_swing`, `sandpit`, `spring_pony`.
+  - **Building, Office & Police:** `porch_light` (`OFF`/`ON`), `parcel_locker`, `air_unit` (`OFF`/`ON`), dynamic `notice_case`, `police_terminal` (`OFF`/`ON`), translucent `water_cooler`, `office_stamp` (`OFF`/`ON`).
+  - **Retail & Workshop:** `harvest_crate`, `magazine_rack`, `pantry_rack`, `builder_bin`, `tool_cart`, `tool_wall`, `vise_bench`, and `workbench` (all 6 wood species with smooth `64×64` grain).
+  - **Botanicals:** all **8 potted plants** redesigned with bespoke 3D foliage and pots (`plant_ficus`, `plant_monstera`, `plant_cactus`, `plant_palm`, `plant_fern`, `plant_flowers`, `citrus_planter`, `garden_cypress`).
 
 ---
 

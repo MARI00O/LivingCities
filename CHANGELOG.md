@@ -4,14 +4,20 @@ All notable changes in chronological order (newest first).
 
 ---
 
-## Stage 14.1 R42 (Dev) • Atelier gameplay, workout system & Style C redesign
+## [0.15.0] — 2026-12-26 • Style C Redesign & Interactive Furniture
 
-- **Style Discount:** wearing 1 atelier garment gives -5% at city shops/cafés; full outfit (top + trousers) gives -10%, with live header badge, strikethrough tooltip price, and buy/sell anti-dupe protection.
-- **Atelier Fitting & Shoplifting:** taking clothing from city store rails starts a 1-item fitting session; leaving the store (> 10 blocks) or logging out triggers witness confiscation (1x/2x fine) or 60% security camera fine (2x).
-- **Workout Cooldown & Set Counter:** server-side per-player 5s cooldown with live action-bar countdown and workout set counter (#1, #2, ...) on strength & cardio equipment.
-- **32×32 Euro Currency & Strict R39 Intercom:** redesigned all 4 Euro coins and 6 matte engraved banknotes, plus refreshed entry_panel / entry_panel_on.
-- **Style C Realistic Models:** redesigned pull_up_bar, park_stepper, park_swing, porch_light, parcel_locker, ir_unit, 
-otice_case, harvest_crate, magazine_rack, and pantry_rack with isolated, optimized high-detail atlases.
+- **SemVer Transition:** transitioned from legacy Stage 14.1 RXX numbering to Semantic Versioning (0.15.0).
+- **Dynamic Lobby Bulletin Board (notice_case):** right-click for a live district digest (city/apartment info via CityLookup, calendar date/time, real-time weather, and a real Job of the Day from JobService with hourly wage, shift hours, and nearest workplace distance); Shift + right-click sets a live GPS waypoint or opens the Job Center. The 3D corkboard automatically switches its mounted weather card (Clear / Rain / Thunderstorm) and 8 readable profession flyers (Janitor, Courier, Cook, Construction Worker, Cashier, Medic, Police Officer, Farmer) via BlockState + multipart.
+- **Workout Streak & Combo System:** server-side 5s cooldown, set counter (#1, #2, ...), 2-minute combo streak (sets >= 3 grants Strength II / Speed II, golden COMBO! suffix, and HAPPY_VILLAGER particles), plus memory-leak cleanup on logout and server stop.
+- **Interactive Water Cooler (water_cooler):** right-click with an empty hand for a refreshing glass of cool spring water (short Regeneration boost, drink sound, splash particles, 10s cooldown); right-click with an empty bottle still fills it.
+- **Full Localization (en_us & ru_ru):** migrated all new workout, bulletin board, and water cooler messages and tooltips into LCLang and LCTranslations.
+- **Style Discount & Atelier Shoplifting:** wearing 1 atelier garment gives -5% at city shops/cafés; full outfit gives -10%, with fitting sessions, witness confiscation, and security camera fines.
+- **32×32 Euro Currency & Strict R39 Intercom:** redesigned all 4 Euro coins, 6 matte engraved banknotes, and entry_panel / entry_panel_on.
+- **Style C Realistic 3D Models & HQ Textures (zfight = 0, optimized 256×256 / 512×256 atlases):**
+  - *Park & Playground:* pull_up_bar (full player-height scale + aligned hitbox), park_stepper, park_swing, sandpit, spring_pony.
+  - *Building, Office & Police:* porch_light, parcel_locker, air_unit, notice_case (modular dynamic), police_terminal (OFF/ON), water_cooler (translucent 19L bottle), office_stamp (OFF/ON).
+  - *Retail & Workshop:* harvest_crate, magazine_rack, pantry_rack, builder_bin, tool_cart, tool_wall, vise_bench, workbench (all 6 wood species with smooth 64×64 grain).
+  - *Botanicals:* all 8 potted plants redesigned with bespoke 3D foliage and pots (plant_ficus, plant_monstera, plant_cactus, plant_palm, plant_fern, plant_flowers, citrus_planter, garden_cypress).
 
 ## Stage 14.1 R41 • Working garment rails
 
