@@ -40,6 +40,10 @@ public final class LCPhoneLang {
     public static final String CALL_OTHER_HUNG_UP = "livingcities.phone.call_other_hung_up";
     public static final String CALL_UNAVAILABLE = "livingcities.phone.call_unavailable";
     public static final String CALL_UNKNOWN = "livingcities.phone.call_unknown";
+    public static final String CALL_JOB_HELLO = "livingcities.phone.call_job_hello";
+    public static final String CALL_JOB_NO_ADDRESS = "livingcities.phone.call_job_no_address";
+    public static final String OPT_JOB_ROUTE = "livingcities.phone.opt_job_route";
+    public static final String OPT_JOB_DETAILS = "livingcities.phone.opt_job_details";
     public static final String CASE_NONE = "livingcities.phone.case_none";
     public static final String CASE_PUT_ON = "livingcities.phone.case_put_on";
     public static final String CASE_TOOLTIP = "livingcities.phone.case_tooltip";

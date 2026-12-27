@@ -1,13 +1,10 @@
 package dev.livingcities.client.job;
 
 import dev.livingcities.job.JobDefinition;
-import dev.livingcities.lang.LCLang;
 import dev.livingcities.network.s2c.JobSyncPayload;
 import dev.livingcities.registry.LCDatapackRegistries;
-import dev.livingcities.time.GameCalendar;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.Nullable;
 
@@ -63,31 +60,12 @@ public final class ClientJobCache {
         return definition == null ? Component.literal(id.toString()) : definition.name();
     }
 
-    /** "Mon–Fri", "Mon, Wed, Fri" or "every day". */
     public static Component days(JobDefinition.Shift shift) {
-        List<Integer> days = shift.days().stream().distinct().sorted().toList();
-        if (days.isEmpty() || days.size() == GameCalendar.DAYS_PER_WEEK) {
-            return Component.translatable(LCLang.WORK_EVERY_DAY);
-        }
-        boolean contiguous = days.get(days.size() - 1) - days.get(0) == days.size() - 1;
-        if (contiguous && days.size() > 2) {
-            return Component.translatable(LCLang.WEEKDAYS[days.get(0)]).append("–")
-                    .append(Component.translatable(LCLang.WEEKDAYS[days.get(days.size() - 1)]));
-        }
-        MutableComponent text = Component.empty();
-        for (int i = 0; i < days.size(); i++) {
-            if (i > 0) {
-                text.append(", ");
-            }
-            text.append(Component.translatable(LCLang.WEEKDAYS[days.get(i)]));
-        }
-        return text;
+        return shift.daysText();
     }
 
-    /** "Shift: 08:00–16:00 · Mon–Sat". */
     public static Component schedule(JobDefinition.Shift shift) {
-        return Component.translatable(LCLang.WORK_SCHEDULE, GameCalendar.formatHour(shift.start()), GameCalendar.formatHour(shift.end()),
-                days(shift));
+        return shift.schedule();
     }
 
     /** "3:05" for a number of worked ticks (1000 ticks = one in-game hour). */

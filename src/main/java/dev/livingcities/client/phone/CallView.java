@@ -55,6 +55,7 @@ public final class CallView extends PhoneView {
             }
             call = last;
         }
+        boolean updated = last != call;
         last = call;
         ui.g.fillGradient(ui.x, ui.y - 12, ui.right(), ui.bottom() + 10, 0xFF26303F, 0xFF12151B);
         Component name = ClientPhone.text(call, "name");
@@ -113,7 +114,7 @@ public final class CallView extends PhoneView {
             ly = bubble(ui, ClientPhone.text(line, "text"), line.getBoolean("mine"), ly) + 3;
         }
         ui.endScroll(ly);
-        if (state == ClientPhone.CALL_ACTIVE) {
+        if (state == ClientPhone.CALL_ACTIVE && updated) {
             ui.scrollToEnd("lines");
         }
         int oy = listBottom + 2;

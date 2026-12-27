@@ -16,10 +16,16 @@ import dev.livingcities.economy.Money;
 import dev.livingcities.economy.TransactionType;
 import dev.livingcities.family.FamilyNeed;
 import dev.livingcities.family.FamilyService;
+import dev.livingcities.furniture.NoticeJob;
+import dev.livingcities.job.JobDefinition;
 import dev.livingcities.job.JobService;
+import dev.livingcities.job.Workplace;
+import dev.livingcities.lang.LCLang;
 import dev.livingcities.lang.LCPhoneLang;
 import dev.livingcities.property.PropertyInfo;
 import dev.livingcities.quest.QuestService;
+import dev.livingcities.social.CityLookup;
+import dev.livingcities.social.CityRef;
 import dev.livingcities.social.Relationship;
 import dev.livingcities.social.RelationshipData;
 import dev.livingcities.social.SocialService;
@@ -72,6 +78,9 @@ public final class PhoneCalls {
     private static final int OPT_POLICE_SURRENDER = 11;
     private static final int OPT_POLICE_PATROL = 12;
     private static final int OPT_AMBULANCE = 20;
+    private static final int OPT_JOB_APPLY = 30;
+    private static final int OPT_JOB_ROUTE = 31;
+    private static final int OPT_JOB_DETAILS = 32;
     private static final int OPT_TAXI = 100;
 
     private static final int RING_TICKS = 600;
@@ -87,6 +96,9 @@ public final class PhoneCalls {
     }
 
     private record Line(boolean mine, Component text) {
+    }
+
+    private record Vacancy(ResourceLocation id, JobDefinition job, @Nullable Workplace workplace) {
     }
 
     /** One side of a call. */
@@ -109,6 +121,8 @@ public final class PhoneCalls {
         boolean askedHelp;
         boolean askedMeet;
         boolean chatted;
+        @Nullable
+        Vacancy vacancy;
 
         Session(UUID owner, String key, Component name, boolean outgoing, long now) {
             this.owner = owner;
@@ -139,6 +153,8 @@ public final class PhoneCalls {
     }
 
     private static final Map<UUID, Session> SESSIONS = new HashMap<>();
+    // Each number serves multiple addresses. Remember only the last board per profession and player.
+    private static final Map<UUID, Map<ResourceLocation, Workplace>> BOARD_ADDRESSES = new HashMap<>();
     private static final List<Ride> RIDES = new ArrayList<>();
 
     private PhoneCalls() {
@@ -160,6 +176,20 @@ public final class PhoneCalls {
         long now = server.overworld().getGameTime();
         if (SESSIONS.containsKey(player.getUUID())) {
             PhoneService.feedback(player, Component.translatable(LCPhoneLang.CALL_ALREADY), false);
+            return;
+        }
+        ResourceLocation jobId = NoticeJob.dialedJob(key);
+        if (jobId != null) {
+            JobDefinition job = JobService.definition(server, jobId);
+            if (job == null || !job.listed()) {
+                PhoneService.feedback(player, Component.translatable(LCPhoneLang.CALL_UNAVAILABLE), false);
+                return;
+            }
+            Session session = new Session(player.getUUID(), key, job.name(), true, now);
+            session.vacancy = new Vacancy(jobId, job, vacancyAddress(player, jobId, job));
+            session.connectAt = now + 25;
+            SESSIONS.put(player.getUUID(), session);
+            sync(player, session);
             return;
         }
         Component name = PhoneContacts.name(player, key);
@@ -299,9 +329,102 @@ public final class PhoneCalls {
             case OPT_POLICE_SURRENDER -> policeSurrender(player, session);
             case OPT_POLICE_PATROL -> policePatrol(player, session);
             case OPT_AMBULANCE -> ambulance(player, session);
+            case OPT_JOB_APPLY, OPT_JOB_ROUTE, OPT_JOB_DETAILS -> vacancyOption(player, session, option.id());
             default -> citizenOption(player, session, option.id());
         }
         sync(player, session);
+    }
+
+    public static void rememberVacancy(ServerPlayer player, ResourceLocation id, Workplace workplace) {
+        BOARD_ADDRESSES.computeIfAbsent(player.getUUID(), ignored -> new HashMap<>()).put(id, workplace);
+    }
+
+    @Nullable
+    private static Workplace vacancyAddress(ServerPlayer player, ResourceLocation id, JobDefinition job) {
+        Workplace saved = BOARD_ADDRESSES.getOrDefault(player.getUUID(), Map.of()).get(id);
+        if (saved != null && saved.dimension() == player.level().dimension()) {
+            if (saved.city().isEmpty()) {
+                return saved;
+            }
+            CityRecord city = CityRegistry.get(player.server, saved.city().get());
+            PlotRecord plot = city == null ? null : city.plot(saved.plot());
+            if (plot != null && job.workplaces().contains(plot.type())) {
+                return Workplace.ofPlot(city, plot, LCGameplayConfig.JOBS.workAreaMargin.get());
+            }
+            return null;
+        }
+        Workplace nearby = JobService.nearestWorkplace(player, job);
+        return nearby.city().isPresent() ? nearby : null;
+    }
+
+    private static void vacancyMenu(ServerPlayer player, Session session, Vacancy vacancy) {
+        JobDefinition job = vacancy.job();
+        int rank = JobService.data(player.server).of(player.getUUID()).bestLevel(vacancy.id());
+        long wage = job.level(Math.clamp(rank, 0, job.maxLevel())).wage();
+        session.say(false, Component.translatable(LCPhoneLang.CALL_JOB_HELLO, job.name(), Money.text(wage, player),
+                GameCalendar.formatHour(job.shift().start()), GameCalendar.formatHour(job.shift().end())));
+        Workplace workplace = vacancy.workplace();
+        if (workplace == null) {
+            session.say(false, Component.translatable(LCPhoneLang.CALL_JOB_NO_ADDRESS));
+        } else {
+            int distance = (int) Math.round(Math.sqrt(workplace.anchor().distSqr(player.blockPosition())));
+            session.say(false, Component.translatable(LCLang.FURNITURE_NOTICE_JOB_PLACE,
+                    workplace.label(player.server, CitizenNames.languageOf(player)), distance));
+            if (LCGameplayConfig.PHONE.remoteJobApplications.get()) {
+                session.options.add(new Option(OPT_JOB_APPLY, Component.translatable(LCLang.CENTER_APPLY)));
+            } else {
+                session.say(false, Component.translatable(LCPhoneLang.UI_JOBS_REMOTE_OFF));
+            }
+            session.options.add(new Option(OPT_JOB_ROUTE, Component.translatable(LCPhoneLang.OPT_JOB_ROUTE)));
+        }
+        session.options.add(new Option(OPT_JOB_DETAILS, Component.translatable(LCPhoneLang.OPT_JOB_DETAILS)));
+        session.options.add(new Option(OPT_BYE, Component.translatable(LCPhoneLang.OPT_BYE)));
+    }
+
+    private static void vacancyOption(ServerPlayer player, Session session, int option) {
+        Vacancy vacancy = session.vacancy;
+        if (vacancy == null) {
+            return;
+        }
+        Workplace workplace = vacancy.workplace();
+        JobDefinition job = vacancy.job();
+        if (JobService.definition(player.server, vacancy.id()) != job
+                || workplace != null && workplace.dimension() != player.level().dimension()) {
+            session.say(false, Component.translatable(LCPhoneLang.CALL_UNAVAILABLE));
+            session.options.clear();
+            return;
+        }
+        if (option == OPT_JOB_DETAILS) {
+            session.say(false, job.description());
+            session.say(false, job.shift().schedule());
+            CityRef city = workplace == null ? CityLookup.cityAt(player.serverLevel(), player.blockPosition())
+                    : workplace.city().map(CityRef::new).orElseGet(() -> CityLookup.cityAt(player.serverLevel(), workplace.anchor()));
+            var checks = JobService.requirements(player, job, city);
+            session.say(false, Component.translatable(checks.isEmpty() ? LCLang.CENTER_NO_REQUIREMENTS : LCLang.CENTER_REQUIREMENTS));
+            for (var check : checks) {
+                session.say(false, Component.literal(check.met() ? "✓ " : "✗ ").append(check.text()));
+            }
+        } else if (workplace != null && option == OPT_JOB_ROUTE) {
+            Component label = job.name().copy().append(" — ").append(workplace.label(player.server, CitizenNames.languageOf(player)));
+            PhoneMap.routeTo(player, workplace.anchor(), label);
+            session.say(false, Component.translatable(LCLang.FURNITURE_NOTICE_WAYPOINT, job.name()));
+        } else if (workplace != null && option == OPT_JOB_APPLY) {
+            if (!LCGameplayConfig.PHONE.remoteJobApplications.get()) {
+                session.say(false, Component.translatable(LCPhoneLang.UI_JOBS_REMOTE_OFF));
+                return;
+            }
+            Component rejection = JobService.tryApply(player, vacancy.id(), job, workplace);
+            if (rejection != null) {
+                session.say(false, rejection);
+                return;
+            }
+            session.options.clear();
+            session.autoEndAt = player.server.overworld().getGameTime() + 60;
+            Component hired = Component.translatable(LCLang.JOB_CENTER_HIRED, job.name());
+            session.say(false, hired);
+            PhoneService.notify(player.server, player.getUUID(), Component.translatable(LCLang.JOB_TOAST_HIRED),
+                    hired, PhoneApp.JOBS, "");
+        }
     }
 
     private static void citizenOption(ServerPlayer player, Session session, int id) {
@@ -723,6 +846,13 @@ public final class PhoneCalls {
     private static void connect(ServerPlayer player, Session session, long now) {
         MinecraftServer server = player.server;
         RandomSource random = player.getRandom();
+        if (session.vacancy != null) {
+            session.state = STATE_ACTIVE;
+            session.answeredAt = now;
+            vacancyMenu(player, session, session.vacancy);
+            sync(player, session);
+            return;
+        }
         if (session.key.startsWith("svc:")) {
             session.state = STATE_ACTIVE;
             session.answeredAt = now;
@@ -820,6 +950,7 @@ public final class PhoneCalls {
     }
 
     public static void onLogout(ServerPlayer player) {
+        BOARD_ADDRESSES.remove(player.getUUID());
         Session session = SESSIONS.remove(player.getUUID());
         RIDES.removeIf(ride -> ride.player().equals(player.getUUID()));
         if (session != null && session.peer != null) {
@@ -837,6 +968,7 @@ public final class PhoneCalls {
     }
 
     public static void onServerStopped() {
+        BOARD_ADDRESSES.clear();
         SESSIONS.clear();
         RIDES.clear();
     }
@@ -915,6 +1047,7 @@ public final class PhoneCalls {
 
     /** Test helper: forgets the player's call and rides. */
     static void clearForTest(UUID player) {
+        BOARD_ADDRESSES.remove(player);
         SESSIONS.remove(player);
         RIDES.removeIf(ride -> ride.player().equals(player));
     }

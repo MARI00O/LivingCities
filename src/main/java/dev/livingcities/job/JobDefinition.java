@@ -6,10 +6,12 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import dev.livingcities.city.JobRole;
 import dev.livingcities.city.PlotType;
 import dev.livingcities.economy.Money;
+import dev.livingcities.lang.LCLang;
 import dev.livingcities.time.GameCalendar;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.ComponentSerialization;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 
@@ -86,6 +88,33 @@ public record JobDefinition(Component name, Component description, Item icon, Li
 
         public boolean worksOn(long day) {
             return days.isEmpty() || days.contains(GameCalendar.dayOfWeek(day));
+        }
+
+        /** "Mon–Fri", "Mon, Wed, Fri" or "every day". */
+        public Component daysText() {
+            List<Integer> days = days().stream().distinct().sorted().toList();
+            if (days.isEmpty() || days.size() == GameCalendar.DAYS_PER_WEEK) {
+                return Component.translatable(LCLang.WORK_EVERY_DAY);
+            }
+            boolean contiguous = days.get(days.size() - 1) - days.get(0) == days.size() - 1;
+            if (contiguous && days.size() > 2) {
+                return Component.translatable(LCLang.WEEKDAYS[days.get(0)]).append("–")
+                        .append(Component.translatable(LCLang.WEEKDAYS[days.get(days.size() - 1)]));
+            }
+            MutableComponent text = Component.empty();
+            for (int i = 0; i < days.size(); i++) {
+                if (i > 0) {
+                    text.append(", ");
+                }
+                text.append(Component.translatable(LCLang.WEEKDAYS[days.get(i)]));
+            }
+            return text;
+        }
+
+        /** "Shift: 08:00–16:00 · Mon–Sat". */
+        public Component schedule() {
+            return Component.translatable(LCLang.WORK_SCHEDULE, GameCalendar.formatHour(start()), GameCalendar.formatHour(end()),
+                    daysText());
         }
 
         /** Whether two shifts share any working hour on any weekday. */

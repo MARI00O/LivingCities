@@ -529,21 +529,30 @@ public final class JobService {
             return;
         }
         Workplace workplace = spots.get(spotIndex);
+        Component rejection = tryApply(player, id, definition, workplace);
+        if (rejection != null) {
+            feedback(player, rejection, false);
+            return;
+        }
+        openCenter(player, session.origin.pos());
+        feedback(player, Component.translatable(LCLang.JOB_CENTER_HIRED, definition.name()), true);
+    }
+
+    /** A direct application at a server-selected address. Returns the refusal reason, or null on hire. */
+    @Nullable
+    public static Component tryApply(ServerPlayer player, ResourceLocation id, JobDefinition definition, Workplace workplace) {
         Component blocker = blocker(player, id, definition);
         if (blocker != null) {
-            feedback(player, blocker, false);
-            return;
+            return blocker;
         }
         CityRef city = workplace.city().map(CityRef::new).orElseGet(() -> CityLookup.cityAt(player.serverLevel(), workplace.anchor()));
         for (Check check : requirements(player, definition, city)) {
             if (!check.met()) {
-                feedback(player, Component.translatable(LCLang.JOB_CENTER_REQUIREMENT_MISSING, check.text()), false);
-                return;
+                return Component.translatable(LCLang.JOB_CENTER_REQUIREMENT_MISSING, check.text());
             }
         }
         hire(player, id, definition, workplace, null);
-        openCenter(player, session.origin.pos());
-        feedback(player, Component.translatable(LCLang.JOB_CENTER_HIRED, definition.name()), true);
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------------ shifts

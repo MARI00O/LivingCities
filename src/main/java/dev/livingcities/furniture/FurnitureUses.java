@@ -1,8 +1,8 @@
 package dev.livingcities.furniture;
 
-import dev.livingcities.LivingCities;
 import dev.livingcities.city.CityRegistry;
 import dev.livingcities.city.PlotType;
+import dev.livingcities.city.data.CityRecord;
 import dev.livingcities.config.LCGameplayConfig;
 import dev.livingcities.economy.BankService;
 import dev.livingcities.economy.CashHelper;
@@ -17,6 +17,7 @@ import dev.livingcities.job.Workplace;
 import dev.livingcities.lang.LCLang;
 import dev.livingcities.network.LCNetwork;
 import dev.livingcities.network.s2c.WaypointPayload;
+import dev.livingcities.phone.PhoneCalls;
 import dev.livingcities.shop.ShopBlockEntity;
 import dev.livingcities.social.CityLookup;
 import dev.livingcities.social.CityRef;
@@ -29,7 +30,6 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -74,6 +74,7 @@ import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.*;
 
@@ -97,14 +98,6 @@ public final class FurnitureUses {
     private static final long TRAINING_COOLDOWN = 100L;
     private static final long TRAINING_TIMER = 2400L;
     private static final long WATER_COOLER_COOLDOWN = 200L;
-    private static final String[] NOTICE_JOBS = {
-            "janitor", "courier", "cook", "construction_worker",
-            "cashier", "medic", "police_officer", "farmer"
-    };
-    private static final String[] NOTICE_PHONES = {
-            "555-014", "555-027", "555-039", "555-051",
-            "555-064", "555-072", "555-091", "555-083"
-    };
     private static final Map<UUID, Long> COOLER_LAST_USE = new HashMap<>();
 
     public static void onLogout (UUID playerId) {
@@ -380,33 +373,43 @@ public final class FurnitureUses {
         return level.isRaining() ? 1 : 0;
     }
 
-    static int noticeFlyer(ServerLevel level) {
-        return Math.floorMod(GameCalendar.day(level.getServer()), NOTICE_JOBS.length);
+    static void syncNoticeBoard(ServerLevel level, BlockPos pos, BlockState state) {
+        syncNoticeBoard(level, pos, state, CityRegistry.cityAt(level, pos));
     }
 
-    static void syncNoticeBoard(ServerLevel level, BlockPos pos, BlockState state) {
+    @Nullable
+    private static NoticeJob syncNoticeBoard(ServerLevel level, BlockPos pos, BlockState state, Optional<CityRecord> city) {
         if (!state.hasProperty(FurnitureBlock.BOARD_WEATHER) || !state.hasProperty(FurnitureBlock.BOARD_FLYER)) {
-            return;
+            return null;
         }
+        MinecraftServer server = level.getServer();
+        NoticeJob offer = JobService.definitions(server).map(jobs -> NoticeJob.select(city.orElse(null), pos,
+                GameCalendar.day(server), jobs::get, JobService.data(server).all())).orElse(null);
         int weather = noticeWeather(level);
-        int flyer = noticeFlyer(level);
+        int flyer = offer == null ? state.getValue(FurnitureBlock.BOARD_FLYER) : offer.flyer();
         if (state.getValue(FurnitureBlock.BOARD_WEATHER) != weather || state.getValue(FurnitureBlock.BOARD_FLYER) != flyer) {
             level.setBlock(pos, state.setValue(FurnitureBlock.BOARD_WEATHER, weather).setValue(FurnitureBlock.BOARD_FLYER, flyer), Block.UPDATE_ALL);
         }
+        return offer;
     }
 
     private static void noticeBoard(ServerPlayer player, ServerLevel level, BlockPos pos, BlockState state) {
-        syncNoticeBoard(level, pos, state);
+        Optional<CityRecord> city = CityRegistry.cityAt(level, pos);
+        NoticeJob offer = syncNoticeBoard(level, pos, state, city);
         LCSounds.PAPER_TURN.play(level, pos, 0.30F);
         MinecraftServer server = level.getServer();
         int weather = noticeWeather(level);
-        int flyer = noticeFlyer(level);
-        ResourceLocation jobId = LivingCities.id(NOTICE_JOBS[flyer]);
-        JobDefinition job = JobService.definition(server, jobId);
-        Workplace workplace = job != null ? JobService.nearestWorkplace(player, job) : null;
+        Workplace workplace = offer != null && offer.plot() != null
+                ? Workplace.ofPlot(city.orElseThrow(), offer.plot(), LCGameplayConfig.JOBS.workAreaMargin.get()) : null;
+        if (offer != null) {
+            // Outside cities the Job Center hires around the board, never around the caller.
+            PhoneCalls.rememberVacancy(player, offer.jobId(), workplace != null ? workplace
+                    : Workplace.open(level.dimension(), pos, LCGameplayConfig.JOBS.openWorkplaceRadius.get()));
+        }
 
         if (player.isShiftKeyDown()) {
-            if (job != null && workplace != null) {
+            if (workplace != null) {
+                JobDefinition job = offer.job();
                 Component label = job.name().copy().append(" — ").append(workplace.label(server, player.getLanguage()));
                 LCNetwork.sendToPlayer(player, new WaypointPayload(workplace.anchor(), label, 20 * 120));
                 actionBar(player, Component.translatable(LCLang.FURNITURE_NOTICE_WAYPOINT, job.name()).withStyle(ChatFormatting.GREEN));
@@ -419,11 +422,11 @@ public final class FurnitureUses {
         List<Component> lines = new ArrayList<>();
         lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_HEADER).withStyle(ChatFormatting.GOLD));
 
-        CityRef cityRef = CityLookup.cityAt(level, pos);
-        Component cityName = CityLookup.name(server, cityRef, player.getLanguage());
-        var building = CityRegistry.cityAt(level, pos).flatMap(c -> c.plotAt(pos.getX(), pos.getZ()))
+        var cityName = CityLookup.name(server, city.map(CityRecord::ref).orElse(CityRef.DEFAULT), player.getLanguage()).copy();
+        city.flatMap(c -> c.districtAt(pos.getX(), pos.getZ())).ifPresent(d -> cityName.append(" · ").append(d.component()));
+        var building = city.flatMap(c -> c.plotAt(pos.getX(), pos.getZ()))
                 .filter(plot -> plot.type() == PlotType.APARTMENT_BUILDING);
-        var locLine = Component.translatable(LCLang.FURNITURE_NOTICE_DISTRICT, cityName.copy().withStyle(ChatFormatting.WHITE))
+        var locLine = Component.translatable(LCLang.FURNITURE_NOTICE_DISTRICT, cityName.withStyle(ChatFormatting.WHITE))
                 .withStyle(ChatFormatting.GRAY);
         building.ifPresent(plot -> locLine.append(
                 Component.translatable(LCLang.FURNITURE_NOTICE_BUILDING, plot.floors(), plot.units().size()).withStyle(ChatFormatting.DARK_GRAY)));
@@ -444,11 +447,12 @@ public final class FurnitureUses {
         };
         lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_WEATHER, weatherText).withStyle(ChatFormatting.GRAY));
 
-        if (job != null) {
+        if (offer != null) {
+            JobDefinition job = offer.job();
             long wage = job.levels().isEmpty() ? 0L : job.levels().getFirst().wage();
             lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB,
                     job.name().copy().withStyle(ChatFormatting.YELLOW),
-                    Component.literal(NOTICE_PHONES[flyer]).withStyle(ChatFormatting.GRAY)).withStyle(ChatFormatting.GOLD));
+                    Component.literal(offer.phone()).withStyle(ChatFormatting.GRAY)).withStyle(ChatFormatting.GOLD));
             String shiftStr = String.format("%02d:00–%02d:00", job.shift().start(), job.shift().end());
             lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB_PAY,
                     Money.text(wage, player).copy().withStyle(ChatFormatting.GREEN),
@@ -456,9 +460,12 @@ public final class FurnitureUses {
             if (workplace != null) {
                 int dist = (int) Math.round(Math.sqrt(pos.distSqr(workplace.anchor())));
                 lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_JOB_PLACE,
-                        workplace.label(server, player.getLanguage()).copy().withStyle(ChatFormatting.WHITE),
+                        workplace.label(server, player.getLanguage()).copy().append(" · ").append(offer.plot().district().component())
+                                .withStyle(ChatFormatting.WHITE),
                         dist).withStyle(ChatFormatting.GRAY));
             }
+        } else {
+            lines.add(Component.translatable(LCLang.CENTER_EMPTY).withStyle(ChatFormatting.GRAY));
         }
         lines.add(Component.translatable(LCLang.FURNITURE_NOTICE_HINT).withStyle(ChatFormatting.DARK_GRAY));
 

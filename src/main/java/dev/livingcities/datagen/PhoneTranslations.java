@@ -164,6 +164,12 @@ final class PhoneTranslations {
     private void calls() {
         add(LCPhoneLang.CALL_ALREADY, "You are already on a call.", "Вы уже разговариваете.");
         add(LCPhoneLang.CALL_UNKNOWN, "This number is not in service.", "Набранный номер не обслуживается.");
+        add(LCPhoneLang.CALL_JOB_HELLO, "Hello! We're hiring for the position of %s. We pay %s per hour. The shift runs from %s to %s.",
+                "Здравствуйте! У нас открыта вакансия «%s». Платим %s в час. Смена с %s до %s.");
+        add(LCPhoneLang.CALL_JOB_NO_ADDRESS, "We have no address nearby. Call again after reading a local job notice.",
+                "Рядом нет подходящего места работы. Найдите наше объявление на доске и перезвоните.");
+        add(LCPhoneLang.OPT_JOB_ROUTE, "Show on GPS", "Показать на GPS");
+        add(LCPhoneLang.OPT_JOB_DETAILS, "Job details", "Условия работы");
         add(LCPhoneLang.CALL_UNAVAILABLE, "The subscriber is unavailable.", "Абонент недоступен.");
         add(LCPhoneLang.CALL_BUSY, "The line is busy.", "Линия занята.");
         add(LCPhoneLang.CALL_DECLINED, "The call was declined.", "Вызов отклонён.");
